@@ -78,6 +78,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_survey.dds"
 	}
 	spriteType = {
+		name = "GFX_zone_xhk_worldark_sentientmetal_hull"
+		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_sentientmetal_hull.dds"
+	}
+	spriteType = {
 		name = "GFX_zone_xhk_worldark_orykta"
 		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_orykta.dds"
 	}

@@ -2193,7 +2193,7 @@ zone_xhk_worldark_sentientmetal = {
 }
 # hull increase
 zone_xhk_worldark_sentientmetal_hull = {
-	icon = GFX_district_specialization_ark_military
+	icon = GFX_zone_xhk_worldark_sentientmetal_hull
 	inline_script = {
 		script = xhk_worldark/zones/zone_common
 		NUM_BUILDINGS = 3
