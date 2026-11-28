@@ -48,7 +48,7 @@
 
  xhk_worldark_docs_expansion_misc: "$xhk_worldark_docs_expansion_misc_0$$xhk_worldark_docs_expansion_misc_1$$xhk_worldark_docs_expansion_misc_2$"
  xhk_worldark_docs_expansion_misc_0: "§l--OTHER-ACTIONS----------------------------------------§!\n"
- xhk_worldark_docs_expansion_misc_1: "Other Special Actions that can be used:"
+ xhk_worldark_docs_expansion_misc_1: "Other Special Actions that can be used:\n"
  xhk_worldark_docs_expansion_misc_2: "\n§I$xhk_worldark_eat_artifact$§! - §G+0.2 £minor_artifacts£$minor_artifacts$§! per month per use (§IRight Click§! on uninhabitable worlds with artifacts, requires §H$xhk_worldark_tier_7$§!)."
 
  ####################
@@ -288,7 +288,8 @@
  xhk_worldark_docs_ship_levels_t5_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §I$xhk_worldark_size_harvest$§! max £districtadd£District gain increases to $xhk_harvest_plus_large$"
  xhk_worldark_docs_ship_levels_t6: "\n§GLevel 6§!$TABBED_NEW_LINE$- §YStarbase:§! 20 Modules, $@xhk_worldark_shipstat_buildings_t6|0$ Buildings | §YBase Districts:§! 30$TABBED_NEW_LINE$- §YWeapons:§! 16 Hangar, 28 Point Defense, 20 Large$xhk_worldark_docs_ship_levels_t6_note$"
  xhk_worldark_docs_ship_levels_t6_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §GSecond $district_xhk_worldark_city$§! Specialization"
- xhk_worldark_docs_ship_levels_t7: "\n§GLevel 7§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t7|0$ Buildings | §YBase Districts:§! 34$TABBED_NEW_LINE$- §YWeapons:§! 18 Hangar, 30 Point Defense, 24 Large"
+ xhk_worldark_docs_ship_levels_t7: "\n§GLevel 7§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t7|0$ Buildings | §YBase Districts:§! 34$TABBED_NEW_LINE$- §YWeapons:§! 18 Hangar, 30 Point Defense, 24 Large$xhk_worldark_docs_ship_levels_t7_note$"
+ xhk_worldark_docs_ship_levels_t7_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §I$xhk_worldark_eat_artifact$§! arkship action"
  xhk_worldark_docs_ship_levels_t8: "\n§GLevel 8§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t8|0$ Buildings, 2 Spinal Mounts | §YBase Districts:§! 38$TABBED_NEW_LINE$- §YWeapons:§! 20 Hangar, 32 Point Defense, 30 Large"
  xhk_worldark_docs_ship_levels_t9: "\n§GLevel 9§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t9|0$ Buildings, 4 Spinal Mounts | §YBase Districts:§! 44$TABBED_NEW_LINE$- §YWeapons:§! 24 Hangar, 36 Point Defense, 36 Large$xhk_worldark_docs_ship_levels_t9_note$"
  xhk_worldark_docs_ship_levels_t9_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §G+1§! $MOD_PLANET_BUILDING_CAPACITY_ADD$"
