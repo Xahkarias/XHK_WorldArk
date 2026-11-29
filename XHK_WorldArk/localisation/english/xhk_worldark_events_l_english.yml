@@ -29,8 +29,11 @@
  ####################
  # EXPANSION
  xhk_worldark_docs_expansion: "A) Expansion"
- xhk_worldark_docs_expansion_desc: "$xhk_worldark_docs_expansion_desc_1$$xhk_worldark_docs_expansion_desc_2$$xhk_worldark_docs_expansion_desc_3$$xhk_worldark_docs_expansion_desc_4$$xhk_worldark_docs_expansion_desc_5$$xhk_worldark_docs_expansion_desc_6$$xhk_worldark_docs_expansion_desc_7$$xhk_worldark_docs_expansion_desc_8$$xhk_worldark_docs_expansion_desc_9$$xhk_worldark_docs_expansion_desc_10$$xhk_worldark_docs_expansion_desc_11$[owner.xhk_worldark_getVirtualDocumentation]"
- xhk_worldark_docs_expansion_desc_1: "The $xhk_pc_worldark$ expands through the dismantlement of other stellar objects. These are listed below:\n"
+ xhk_worldark_docs_expansion_desc: "$xhk_worldark_docs_expansion_size$\n\n$xhk_worldark_docs_expansion_misc$"
+
+ xhk_worldark_docs_expansion_size: "$xhk_worldark_docs_expansion_desc_0$$xhk_worldark_docs_expansion_desc_1$$xhk_worldark_docs_expansion_desc_2$$xhk_worldark_docs_expansion_desc_3$$xhk_worldark_docs_expansion_desc_4$$xhk_worldark_docs_expansion_desc_5$$xhk_worldark_docs_expansion_desc_6$$xhk_worldark_docs_expansion_desc_7$$xhk_worldark_docs_expansion_desc_8$$xhk_worldark_docs_expansion_desc_9$$xhk_worldark_docs_expansion_desc_10$$xhk_worldark_docs_expansion_desc_11$[owner.xhk_worldark_getVirtualDocumentation]"
+ xhk_worldark_docs_expansion_desc_0: "§l--DISTRICT-EXPANSION-----------------------------------§!"
+ xhk_worldark_docs_expansion_desc_1: "\nThe $xhk_pc_worldark$ expands through the dismantlement of other stellar objects. These are listed below:\n"
  xhk_worldark_docs_expansion_desc_2: "$TABBED_NEW_LINE$- $xhk_harvest_plus_small$ §G£districtadd£Districts§! from the special §I$xhk_worldark_size_harvest$§! arkship action, when used on a stellar body."
  xhk_worldark_docs_expansion_desc_3: "$TABBED_NEW_LINE$      Increases size gain after specific $xhk_pc_worldark$ Upgrades."
  xhk_worldark_docs_expansion_desc_4: "$TABBED_NEW_LINE$- §G+$@xhk_worldark_consume_ark_size|0$ £districtadd£Districts§! from each arkship claimed from another empire after a war, which are promptly dismantled."
@@ -42,6 +45,11 @@
  xhk_worldark_docs_expansion_desc_10: "$TABBED_NEW_LINE$- §G+$@xhk_worldark_alloy_build_size|0$ £districtadd£Districts§! per usage of §I$xhk_worldark_alloy_expansion_decision$§! decision (unlocked with §I$tech_mega_engineering$§!)."
  xhk_worldark_docs_expansion_desc_11: "\n\nThe §I$xhk_worldark_size_harvest$§! action should be taken frequently in order to continue to grow the $xhk_pc_worldark$."
  xhk_worldark_docs_expansion_desc_virt: "\n\nNote: For §IVirtual Empires§!, every built district §Rover 25§! counts as §R0.05 colonies§! for the purposes of the Virtual efficiency bonus."
+
+ xhk_worldark_docs_expansion_misc: "$xhk_worldark_docs_expansion_misc_0$$xhk_worldark_docs_expansion_misc_1$$xhk_worldark_docs_expansion_misc_2$"
+ xhk_worldark_docs_expansion_misc_0: "§l--OTHER-ACTIONS----------------------------------------§!\n"
+ xhk_worldark_docs_expansion_misc_1: "Other Special Actions that can be used:\n"
+ xhk_worldark_docs_expansion_misc_2: "\n§I$xhk_worldark_eat_artifact$§! - §G+0.2 £minor_artifacts£$minor_artifacts$§! per month per use (§IRight Click§! on uninhabitable worlds with artifacts, requires §H$xhk_worldark_tier_7$§!)."
 
  ####################
  # POPULATION
@@ -210,9 +218,12 @@
  xhk_worldark_docs_districts_desc_group_strategicresource_header: "\n\n§l------STRATEGIC-RESOURCES-------------------------------§!"
 
  # REFINERY
- xhk_worldark_docs_districts_desc_refinery: "$xhk_worldark_docs_districts_district_refinery$$xhk_worldark_docs_districts_zone_refinery$"
- xhk_worldark_docs_districts_district_refinery: "\n£strategic_resource£§G$district_xhk_worldark_refinery$§!:  Provides a balanced distribution of §I[GetTranslucer]§!, §I[GetChemist]§!, and §I[GetRefiner]§! jobs."
+ xhk_worldark_docs_districts_desc_refinery: "$xhk_worldark_docs_districts_district_refinery$$xhk_worldark_docs_districts_zone_refinery$$xhk_worldark_docs_districts_zone_refinery_motes$$xhk_worldark_docs_districts_zone_refinery_gases$$xhk_worldark_docs_districts_zone_refinery_crystals$"
+ xhk_worldark_docs_districts_district_refinery: "\n£strategic_resource£§G$district_xhk_worldark_refinery$§!:  Provides §I[GetTranslucer]§!, §I[GetChemist]§!, and §I[GetRefiner]§! jobs."
  xhk_worldark_docs_districts_zone_refinery: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_refinery$§!:  Adds §I[GetTranslucer]§!, §I[GetChemist]§!, and §I[GetRefiner]§! jobs."
+ xhk_worldark_docs_districts_zone_refinery_motes: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_refinery_motes$§!:  Adds §I[GetChemist]§! jobs."
+ xhk_worldark_docs_districts_zone_refinery_gases: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_refinery_gases$§!:  Adds §I[GetRefiner]§! jobs."
+ xhk_worldark_docs_districts_zone_refinery_crystals: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_refinery_crystals$§!:  Adds §I[GetTranslucer]§! jobs."
 
  # SUPERTENSILES
  xhk_worldark_docs_districts_desc_supertensiles: "$xhk_worldark_docs_districts_district_supertensiles$$xhk_worldark_docs_districts_zone_supertensiles$"
@@ -277,7 +288,8 @@
  xhk_worldark_docs_ship_levels_t5_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §I$xhk_worldark_size_harvest$§! max £districtadd£District gain increases to $xhk_harvest_plus_large$"
  xhk_worldark_docs_ship_levels_t6: "\n§GLevel 6§!$TABBED_NEW_LINE$- §YStarbase:§! 20 Modules, $@xhk_worldark_shipstat_buildings_t6|0$ Buildings | §YBase Districts:§! 30$TABBED_NEW_LINE$- §YWeapons:§! 16 Hangar, 28 Point Defense, 20 Large$xhk_worldark_docs_ship_levels_t6_note$"
  xhk_worldark_docs_ship_levels_t6_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §GSecond $district_xhk_worldark_city$§! Specialization"
- xhk_worldark_docs_ship_levels_t7: "\n§GLevel 7§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t7|0$ Buildings | §YBase Districts:§! 34$TABBED_NEW_LINE$- §YWeapons:§! 18 Hangar, 30 Point Defense, 24 Large"
+ xhk_worldark_docs_ship_levels_t7: "\n§GLevel 7§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t7|0$ Buildings | §YBase Districts:§! 34$TABBED_NEW_LINE$- §YWeapons:§! 18 Hangar, 30 Point Defense, 24 Large$xhk_worldark_docs_ship_levels_t7_note$"
+ xhk_worldark_docs_ship_levels_t7_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §I$xhk_worldark_eat_artifact$§! arkship action"
  xhk_worldark_docs_ship_levels_t8: "\n§GLevel 8§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t8|0$ Buildings, 2 Spinal Mounts | §YBase Districts:§! 38$TABBED_NEW_LINE$- §YWeapons:§! 20 Hangar, 32 Point Defense, 30 Large"
  xhk_worldark_docs_ship_levels_t9: "\n§GLevel 9§!$TABBED_NEW_LINE$- §YStarbase:§! 24 Modules, $@xhk_worldark_shipstat_buildings_t9|0$ Buildings, 4 Spinal Mounts | §YBase Districts:§! 44$TABBED_NEW_LINE$- §YWeapons:§! 24 Hangar, 36 Point Defense, 36 Large$xhk_worldark_docs_ship_levels_t9_note$"
  xhk_worldark_docs_ship_levels_t9_note: "$TABBED_NEW_LINE$- §BUnlocks:§! §G+1§! $MOD_PLANET_BUILDING_CAPACITY_ADD$"

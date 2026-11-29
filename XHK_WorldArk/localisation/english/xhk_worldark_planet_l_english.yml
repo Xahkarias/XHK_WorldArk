@@ -378,8 +378,8 @@
  zone_xhk_worldark_survey_desc: "Sensor arrays replace expanded harvesting equipment, amplifying our ability to search the unknown."
  zone_xhk_worldark_survey_decompressor: "Tachyon Resonators"
  zone_xhk_worldark_survey_decompressor_desc: "$zone_xhk_worldark_survey_desc$"
- zone_xhk_worldark_survey_tt:"§ISpecial Effect:§!\n- Per §Y100§! [GetHarvester] jobs: §G+$@xhk_worldark_survey_bonus_per_100|%1$§! $MOD_SHIP_ANOMALY_RESEARCH_SPEED$ and §G+$@xhk_worldark_survey_bonus_per_100|%1$§! $xhk_pc_worldark$ $MOD_SHIP_SCIENCE_SURVEY_SPEED$"
- zone_xhk_worldark_survey_dtt: "§IFrom Zone:§!$TABBED_NEW_LINE$ - Empire $MOD_SHIP_ANOMALY_RESEARCH_SPEED$: §G+[xhk_worldark_GetSurveyBonus]%§!$TABBED_NEW_LINE$ - $xhk_pc_worldark$ $MOD_SHIP_SCIENCE_SURVEY_SPEED$: §G+[xhk_worldark_GetSurveyBonus]%§!"
+ zone_xhk_worldark_survey_tt:"§ISpecial Effect:§!\n- Per §Y100§! [GetHarvester] jobs: §G+$@xhk_worldark_survey_bonus_per_100|%1$§! $MOD_SHIP_ANOMALY_RESEARCH_SPEED$ and §G+$@xhk_worldark_survey_speed_per_100|%1$§! $MOD_SHIP_SCIENCE_SURVEY_SPEED$"
+ zone_xhk_worldark_survey_dtt: "§IFrom Zone:§!$TABBED_NEW_LINE$ - Empire $MOD_SHIP_ANOMALY_RESEARCH_SPEED$: §G+[xhk_worldark_GetSurveyBonus]%§!$TABBED_NEW_LINE$ - Empire $MOD_SHIP_SCIENCE_SURVEY_SPEED$: §G+[xhk_worldark_GetSurveySpeedBonus]%§!"
 
  zone_xhk_worldark_farming: "Expanded Hydroponics"
  zone_xhk_worldark_farming_desc: "$zone_ark_food_desc$"
@@ -453,6 +453,15 @@
 
  zone_xhk_worldark_refinery: "Resource Crucible"
  zone_xhk_worldark_refinery_desc: "Advanced additions to the refinery allow us to produce more with less."
+ zone_xhk_worldark_refinery_chemist_tt: "Gains §I[GetChemist]§! jobs with §Y$tech_volatile_motes$§!."
+ zone_xhk_worldark_refinery_refiner_tt: "Gains §I[GetRefiner]§! jobs with §Y$tech_exotic_gases$§!."
+ zone_xhk_worldark_refinery_translucer_tt: "Gains §I[GetTranslucer]§! jobs with §Y$tech_rare_crystals$§!."
+ zone_xhk_worldark_refinery_motes: "Mote Condensers"
+ zone_xhk_worldark_refinery_motes_desc: "The crucible is retooled to emphasize volatile mote production."
+ zone_xhk_worldark_refinery_gases: "Gas Fractionators"
+ zone_xhk_worldark_refinery_gases_desc: "The crucible is retooled to emphasize exotic gas production."
+ zone_xhk_worldark_refinery_crystals: "Crystal Lattices"
+ zone_xhk_worldark_refinery_crystals_desc: "The crucible is retooled to emphasize rare crystal production."
 
  zone_xhk_worldark_ordinance_naval: "$zone_ark_shipwright$"
  zone_xhk_worldark_ordinance_naval_desc: "$zone_ark_shipwright_desc$"
