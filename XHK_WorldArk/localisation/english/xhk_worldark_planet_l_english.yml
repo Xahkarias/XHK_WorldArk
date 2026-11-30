@@ -292,6 +292,16 @@
  district_xhk_worldark_storage_effect_artifacts: "$TABBED_NEW_LINE$ - $mod_country_resource_max_minor_artifacts_add$: §G+[xhk_worldark_GetStorageMinorArtifacts]§!"
 
  ##################################################################
+ # MBRAIN
+ ##################################################################
+
+ district_xhk_worldark_mbrain: "Matrioshka Brain Node"
+ district_xhk_worldark_mbrain_plural: "Matrioshka Brain Nodes"
+ district_xhk_worldark_mbrain_desc: "As our $xhk_pc_worldark$ is larger than a standard $pc_ark$, extra computational capacity can simply be built into the hull."
+ flavor_xhk_worldark_mbrain_name: "Neural Hypernetwork"
+ district_xhk_worldark_mbrain_effect: "§IFrom Zone:§!$TABBED_NEW_LINE$ - Max ['building:building_giga_matrioshka_brain_uplink'] Buildings: §G+[xhk_worldark_GetMbrainUplinks]§!$TABBED_NEW_LINE$ - Grants §G+1§! per §Y8§! Districts"
+
+ ##################################################################
  # DEEP SLEEP
  ##################################################################
 
@@ -498,6 +508,9 @@
 
  zone_xhk_worldark_storage: "$district_xhk_worldark_storage$"
  zone_xhk_worldark_storage_desc: "$district_xhk_worldark_storage_desc$"
+
+ zone_xhk_worldark_mbrain: "$flavor_xhk_worldark_mbrain_name$"
+ zone_xhk_worldark_mbrain_desc: "$district_xhk_worldark_mbrain_desc$"
 
  zone_xhk_worldark_deep_sleep: "Hibernation Pods"
  zone_xhk_worldark_deep_sleep_desc: "Extensions to the original cryogenic pods, these allow us to put more beings into hibernation if necessary."

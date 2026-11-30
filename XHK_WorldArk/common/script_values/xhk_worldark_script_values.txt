@@ -257,6 +257,22 @@ xhk_worldark_deep_sleep_jobs_display = {
 	mult = value:xhk_worldark_deep_sleep_jobs_per_district
 }
 
+##### MBRAIN
+# planet scope
+# always at least one district's worth (zone only exists with 1+ districts, tooltip shows 1 min)
+xhk_worldark_mbrain_levels = {
+	base = 0
+	add = value:count_districts|TYPE|xhk_worldark_mbrain|
+	min = 1
+}
+# floor(num districts / 8), used by zone_xhk_worldark_mbrain and the tooltip
+xhk_worldark_mbrain_uplinks = {
+	base = 0
+	add = value:xhk_worldark_mbrain_levels
+	divide = 8
+	floor = yes
+}
+
 ##### STORAGE
 # loc only
 xhk_worldark_storage_levels = {

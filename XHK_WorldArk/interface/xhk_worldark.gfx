@@ -52,6 +52,13 @@ spriteTypes = {
 	}
 
 
+	##### TEXT ICONS
+	spriteType = {
+		name = "GFX_text_xhk_worldark_mbrain"
+		texturefile = "gfx/interface/icons/text_icons/xhk_worldark_mbrain.dds"
+	}
+
+
 	##### ZONE SPRITES
 	spriteType = {
 		name = "GFX_zone_xhk_worldark_infiltration_propaganda"

@@ -2558,6 +2558,67 @@ zone_xhk_worldark_storage = {
 
 }
 
+## MBRAIN
+###########################################################
+zone_xhk_worldark_mbrain = {
+	icon = GFX_district_specialization_research
+	base_buildtime = 360
+	potential = { # planet scope
+		is_planet_class = xhk_pc_worldark
+	}
+
+	unlock = { # planet scope
+		is_planet_class = xhk_pc_worldark
+	}
+
+	resources = {
+		category = planet_zones
+		cost = {
+			alloys = 500
+		}
+	}
+	max_buildings = 3
+	planet_modifier = {
+		zone_building_slots_add = 3
+	}
+	triggered_district_planet_modifier = {
+		planet_housing_add = -400
+	}
+
+	included_buildings = {
+		building_giga_matrioshka_brain_uplink
+		building_giga_matrioshka_brain_uplink_amalgamation
+		building_giga_matrioshka_brain_uplink_anti_deviancy
+		building_giga_matrioshka_brain_uplink_diplomacy
+		building_giga_matrioshka_brain_uplink_entertainment
+		building_giga_matrioshka_brain_uplink_factory
+		building_giga_matrioshka_brain_uplink_foundry
+		building_giga_matrioshka_brain_uplink_hell
+		building_giga_matrioshka_brain_uplink_livestock
+		building_giga_matrioshka_brain_uplink_refinery
+		building_giga_matrioshka_brain_uplink_research
+		building_giga_matrioshka_brain_uplink_robot
+		building_giga_matrioshka_brain_uplink_sanctuary
+		building_giga_matrioshka_brain_uplink_training
+		building_giga_matrioshka_brain_uplink_unity
+		building_giga_matrioshka_brain_uplink_virtual
+	}
+	included_building_sets = {
+		giga_mbrain
+	}
+
+	# floor(num districts / 8)
+	triggered_country_modifier = {
+		potential = { always = yes }
+		building_giga_matrioshka_brain_uplink_country_max = 1
+		multiplier = value:xhk_worldark_mbrain_uplinks
+	}
+
+	zone_sets = {
+		xhk_worldark_mbrain
+	}
+}
+
 ## CIVIC: DEEP SLEEP
 ###########################################################
 zone_xhk_worldark_deep_sleep = {

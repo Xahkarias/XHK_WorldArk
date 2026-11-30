@@ -85,8 +85,11 @@
  ####################
  # DISTRICTS + ZONES
  xhk_worldark_docs_districts: "C) Districts and Zones"
- xhk_worldark_docs_districts_desc: "$xhk_worldark_docs_districts_desc_1$$xhk_worldark_docs_districts_desc_group_city$$xhk_worldark_docs_districts_desc_group_manufactured$$xhk_worldark_docs_districts_desc_group_raw$$xhk_worldark_docs_districts_desc_group_intellectual$$xhk_worldark_docs_districts_desc_group_warfare$$xhk_worldark_docs_districts_desc_group_strategicresource$$xhk_worldark_docs_districts_desc_group_utility$$xhk_worldark_docs_districts_desc_group_civic$"
+ xhk_worldark_docs_districts_desc: "$xhk_worldark_docs_districts_desc_1$$xhk_worldark_docs_districts_desc_group_city$$xhk_worldark_docs_districts_desc_group_manufactured$$xhk_worldark_docs_districts_desc_group_raw$$xhk_worldark_docs_districts_desc_group_intellectual$$xhk_worldark_docs_districts_desc_group_warfare$"
  xhk_worldark_docs_districts_desc_1: "The $xhk_pc_worldark$ contains many different districts and zones. Note that almost all districts are housing negative. Some districts gain extra features from civics, listed in the civics section. Which ones are available to your empire are listed below (ignoring tech restrictions):"
+ xhk_worldark_docs_districts_2: "C2) Districts and Zones (continued)"
+ xhk_worldark_docs_districts_2_desc: "$xhk_worldark_docs_districts_2_desc_1$$xhk_worldark_docs_districts_desc_group_strategicresource$$xhk_worldark_docs_districts_desc_group_utility$$xhk_worldark_docs_districts_desc_group_civic$"
+ xhk_worldark_docs_districts_2_desc_1: ""
 
  ##########
  # HOUSING
@@ -249,12 +252,16 @@
 
  ##########
  # UTILITY
- xhk_worldark_docs_districts_desc_group_utility: "$xhk_worldark_docs_districts_desc_group_utility_header$$xhk_worldark_docs_districts_desc_storage$$xhk_worldark_docs_districts_desc_utilbay$"
+ xhk_worldark_docs_districts_desc_group_utility: "$xhk_worldark_docs_districts_desc_group_utility_header$$xhk_worldark_docs_districts_desc_storage$$xhk_worldark_docs_districts_desc_mbrain$$xhk_worldark_docs_districts_desc_utilbay$"
  xhk_worldark_docs_districts_desc_group_utility_header: "\n\n§l------UTILITY-------------------------------------------§!"
 
  # STORAGE
  xhk_worldark_docs_districts_desc_storage: "$xhk_worldark_docs_districts_district_storage$"
  xhk_worldark_docs_districts_district_storage: "\n£mod_country_resource_max_add£§G$district_xhk_worldark_storage$§!:  Provides §YMaximum Resource Storage§! and §Y$mod_situation_nomad_economy_max_progress_add$§!."
+
+ # MBRAIN
+ xhk_worldark_docs_districts_desc_mbrain: "$xhk_worldark_docs_districts_district_mbrain$"
+ xhk_worldark_docs_districts_district_mbrain: "\n£xhk_worldark_mbrain£§G$district_xhk_worldark_mbrain$§!:  Grants §YMax $building_giga_matrioshka_brain_uplink$§! buildings, can only build uplinks."
 
  # UTILITY BAY
  xhk_worldark_docs_districts_desc_utilbay: "$xhk_worldark_docs_districts_district_utilbay$"
