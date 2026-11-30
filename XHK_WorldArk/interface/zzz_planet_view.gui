@@ -4614,7 +4614,7 @@ guiTypes = {
 						shortcut = "T"
 					}
 				}
-				@pop_info_lines = 14
+				@pop_info_lines = 12
 				containerWindowType = {
 					name = "pop_job_info"
 					size = { width = -22 height = 270 }
@@ -4756,26 +4756,6 @@ guiTypes = {
 						font = "font_text_14"
 						text = "5 energy"
 						position = { x = 10 y = 220 }
-						maxWidth = 390
-						maxHeight = 16
-						fixedSize = yes
-						format = left
-					}
-					instantTextBoxType = {
-						name = "overlord_production"
-						font = "font_text_14"
-						text = "12 minerals"
-						position = { x = 10 y = 240 }
-						maxWidth = 390
-						maxHeight = 16
-						fixedSize = yes
-						format = left
-					}
-					instantTextBoxType = {
-						name = "overlord_upkeep"
-						font = "font_text_14"
-						text = "5 energy"
-						position = { x = 10 y = 260 }
 						maxWidth = 390
 						maxHeight = 16
 						fixedSize = yes
