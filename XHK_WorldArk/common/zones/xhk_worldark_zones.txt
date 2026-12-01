@@ -924,7 +924,7 @@ zone_xhk_worldark_vivarium = {
 			always = yes
 		}
 		modifier = {
-			planet_farmers_energy_upkeep_add = 0.20
+			planet_farmers_energy_upkeep_add = 0.10
 		}
 	}
 
