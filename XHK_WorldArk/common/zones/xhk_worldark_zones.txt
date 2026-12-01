@@ -595,7 +595,7 @@ zone_xhk_worldark_reactspeed_penrose = {
 
 # ship shield
 zone_xhk_worldark_reactshield = {
-    icon = GFX_district_specialization_exotic_gases
+    icon = GFX_zone_xhk_worldark_reactshield
     inline_script = {
         script = xhk_worldark/zones/zone_common
         NUM_BUILDINGS = 3
@@ -652,7 +652,7 @@ zone_xhk_worldark_reactshield = {
     ai_priority = 10
 }
 zone_xhk_worldark_reactshield_penrose = {
-	icon = GFX_district_specialization_exotic_gases
+	icon = GFX_zone_xhk_worldark_reactshield
 	inline_script = {
 		script = xhk_worldark/zones/zone_common
 		NUM_BUILDINGS = 3
@@ -2561,7 +2561,7 @@ zone_xhk_worldark_storage = {
 ## MBRAIN
 ###########################################################
 zone_xhk_worldark_mbrain = {
-	icon = GFX_district_specialization_research
+	icon = GFX_zone_xhk_worldark_mbrain
 	base_buildtime = 360
 	potential = { # planet scope
 		is_planet_class = xhk_pc_worldark

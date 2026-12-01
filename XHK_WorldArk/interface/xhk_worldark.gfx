@@ -101,6 +101,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_physma.dds"
 	}
 	spriteType = {
+		name = "GFX_zone_xhk_worldark_reactshield"
+		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_reactshield.dds"
+	}
+	spriteType = {
+		name = "GFX_zone_xhk_worldark_mbrain"
+		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_mbrain.dds"
+	}
+	spriteType = {
 		name = "GFX_zone_xhk_worldark_empty"
 		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_empty.dds"
 	}
