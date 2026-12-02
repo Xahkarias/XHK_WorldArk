@@ -2625,9 +2625,34 @@ zone_xhk_worldark_deep_sleep = {
 	icon = GFX_district_specialization_forever_cruise_city_passenger
 	inline_script = {
 		script = xhk_worldark/zones/zone_common
-		NUM_BUILDINGS = 0
+		NUM_BUILDINGS = 1
 		UNLOCK = ""
 		POTENTIAL = ""
+	}
+
+	# medical, cloning, and pop assembly buildings only
+	included_buildings = {
+		# medical
+		building_medical_1
+		building_medical_2
+		building_medical_3
+		building_fe_clinic_1
+		building_fe_clinic_2
+		# cloning
+		building_clone_vats
+		building_clone_army_clone_vat
+		# pop assembly
+		building_robot_assembly_plant
+		building_robot_assembly_complex
+		building_machine_assembly_plant
+		building_machine_assembly_complex
+		building_spawning_pool
+		building_offspring_nest
+		building_necrophage_elevation_chamber
+		building_necrophage_house_of_apotheosis
+		building_posthumous_employment_center
+		building_fe_assembly_1
+		building_fe_assembly_2
 	}
 
 	zone_sets = {
