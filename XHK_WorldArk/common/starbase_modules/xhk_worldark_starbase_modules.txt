@@ -737,6 +737,36 @@ xhk_worldark_corespinal_antisystem = {
 	}
 }
 
+xhk_worldark_corespinal_psionic = {
+	inline_script = {
+		script = xhk_worldark/starbase_modules/corespinal_psionic_module_shared
+		DLC = yes
+		TRADITION = tr_psionics_shroud_finish
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_SET
+		TOOLTIP = xhk_worldark_corespinal_psionic_tt
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_gestalt = yes }
+		}
+		job_telepath_drone_add = 300
+	}
+
+	country_modifier = {
+		psionic_aura_intensity_mult = 0.50
+	}
+}
+xhk_worldark_corespinal_psionic_nodlc = {
+	inline_script = {
+		script = xhk_worldark/starbase_modules/corespinal_psionic_module_shared
+		DLC = no
+		TRADITION = tr_psionics_finish
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_SET
+		TOOLTIP = xhk_worldark_corespinal_psionic_nodlc_tt
+	}
+}
+
 xhk_worldark_corespinal_shipyard = {
 	icon = "GFX_xhk_worldark_corespinal_shipyard_mount"
 	section = "XHK_ARKSHIP_CORESPINAL_SHIPYARD_SECTION"

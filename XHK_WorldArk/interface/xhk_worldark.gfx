@@ -210,6 +210,14 @@ spriteTypes = {
 		name = "GFX_xhk_worldark_antisystem_weapon"
 		texturefile = "gfx/interface/icons/ship_parts/nomads/xhk_ship_part_antisystem.dds"
 	}
+	spriteType = {
+		name = "GFX_xhk_worldark_lemegeton_weapon"
+		texturefile = "gfx/interface/icons/ship_parts/nomads/xhk_ship_part_lemegeton.dds"
+	}
+	spriteType = {
+		name = "GFX_xhk_worldark_lemegeton_aura"
+		texturefile = "gfx/interface/icons/ship_parts/nomads/xhk_ship_part_lemegeton_aura.dds"
+	}
 
 	####################################################################################################################
 	# STARBASE ICONS
@@ -274,6 +282,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_xhk_worldark_corespinal_shipyard_mount"
 		texturefile = "gfx/interface/icons/modules/xhk_worldark_corespinal_shipyard_mount.dds"
+	}
+	spriteType = {
+		name = "GFX_xhk_worldark_corespinal_psionic_mount"
+		texturefile = "gfx/interface/icons/modules/xhk_worldark_corespinal_psionic_mount.dds"
 	}
 
 

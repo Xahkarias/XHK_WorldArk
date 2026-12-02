@@ -35,6 +35,7 @@
  #   §G...§!                      Gain / positive value / bonus.
  #   §R...§!                      Drawback / restriction / warning.
  #   §g...§!                      Empty placeholder ("nothing here").
+ #   §U...§!                      DLC lock (mauve). Use as: §BNote:§! §URequires the <DLC name> DLC§!
 
  #note: stuff that is unlocked via civics should be listed in both the civics section and the other section: ie cryo district in both
 
@@ -411,7 +412,7 @@
  xhk_worldark_docs_spinal_1: "\n§H$sm_xhk_worldark_spinal_hunter_cannon$§!: §BRequires:§! §Y$tech_arkship_tier_3$§! (Tech)"
  xhk_worldark_docs_spinal_2: "\n§HIntegrated Colossus Weapons§!: §BRequires:§! the matching §YColossus§! weapon (Tech)"
 
- xhk_worldark_docs_core_spinal: "\n\n§l------ CORE SPINALS --------------------------------§!\n§gEvery core spinal is restricted behind its own tech.§!$xhk_worldark_docs_core_spinal_1$$xhk_worldark_docs_core_spinal_2$$xhk_worldark_docs_core_spinal_3$$xhk_worldark_docs_core_spinal_4$$xhk_worldark_docs_core_spinal_5$$xhk_worldark_docs_core_spinal_6$$xhk_worldark_docs_core_spinal_7$"
+ xhk_worldark_docs_core_spinal: "\n\n§l------ CORE SPINALS --------------------------------§!\n§gEvery core spinal is restricted behind its own tech.§!$xhk_worldark_docs_core_spinal_1$$xhk_worldark_docs_core_spinal_2$$xhk_worldark_docs_core_spinal_3$$xhk_worldark_docs_core_spinal_4$$xhk_worldark_docs_core_spinal_5$$xhk_worldark_docs_core_spinal_6$$xhk_worldark_docs_core_spinal_7$$xhk_worldark_docs_core_spinal_8$"
  xhk_worldark_docs_core_spinal_1: "\n§H$sm_xhk_worldark_corespinal_planetgun$§!: Mounted planetcraft main weapon."
  xhk_worldark_docs_core_spinal_2: "\n§H$sm_xhk_worldark_corespinal_blackhole$§!: Vastly increases number of §Y[GetTechnician]§! and §Y[GetHarvester]§! jobs."
  xhk_worldark_docs_core_spinal_3: "\n§H$sm_xhk_worldark_corespinal_planeteater$§!: Dismantle planets faster for §Gextra districts§! (and growth jobs).$TABBED_NEW_LINE$- §BNote:§! §GUnlocked by default§!."
@@ -419,6 +420,7 @@
  xhk_worldark_docs_core_spinal_5: "\n§H$sm_xhk_worldark_corespinal_virtual$§!: Reduces the Virtual penalty by §Ghalf§!.$TABBED_NEW_LINE$- §BAdditional Requirements:§! §Y$tr_virtuality_finish$§! (Tradition)"
  xhk_worldark_docs_core_spinal_6: "\n§H$sm_xhk_worldark_corespinal_nanite$§!: Creates temporary nanite ships when destroying fleets.$TABBED_NEW_LINE$- §BAdditional Requirements:§! §Y$tr_nanotech_finish$§! (Tradition)"
  xhk_worldark_docs_core_spinal_7: "\n§H$sm_xhk_worldark_corespinal_shipyard$§!: Allows nomad celestial construction directly from the shipyards."
+ xhk_worldark_docs_core_spinal_8: "\n§H$sm_xhk_worldark_corespinal_psionic$§!: Psionic artillery that arcs can §YTerrify§! its target. Also adds miscellaneous psionic buffs.$TABBED_NEW_LINE$- §BAdditional Requirements:§! §Y$tr_psionics_finish$§! (Tradition)"
 
  ####################
  # INTEGRATION
