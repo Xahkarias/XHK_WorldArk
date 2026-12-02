@@ -415,7 +415,7 @@ xhk_tech_worldark_science_nexus = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_science_nexus
 		}
 	}
 
@@ -479,7 +479,7 @@ xhk_tech_worldark_strategic_coordination = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_strategic_coordination
+			TECHNOLOGY = xhk_tech_worldark_strategic_coordination
 		}
 	}
 
@@ -539,7 +539,7 @@ xhk_tech_worldark_interstellar_assembly = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_interstellar_assembly
+			TECHNOLOGY = xhk_tech_worldark_interstellar_assembly
 		}
 	}
 
@@ -603,7 +603,7 @@ xhk_tech_worldark_art_installation = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_mega_art
+			TECHNOLOGY = xhk_tech_worldark_art_installation
 		}
 	}
 
@@ -661,7 +661,7 @@ xhk_tech_worldark_corespinal_planetgun = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_corespinal_planetgun
 		}
 	}
 
@@ -715,7 +715,7 @@ xhk_tech_worldark_corespinal_blackhole = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_corespinal_blackhole
 		}
 	}
 
@@ -770,7 +770,7 @@ xhk_tech_worldark_corespinal_nanite = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_corespinal_nanite
 		}
 	}
 
@@ -825,7 +825,7 @@ xhk_tech_worldark_corespinal_virtual = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_corespinal_virtual
 		}
 	}
 
@@ -879,7 +879,7 @@ xhk_tech_worldark_corespinal_antisystem = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_corespinal_antisystem
 		}
 	}
 
@@ -937,7 +937,7 @@ xhk_tech_worldark_corespinal_psionic = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_corespinal_psionic
 		}
 	}
 
@@ -997,7 +997,7 @@ xhk_tech_worldark_corespinal_shipyard = {
 		}
 		inline_script = {
 			script = technologies/rare_technologies_weight_modifiers
-			TECHNOLOGY = tech_science_nexus
+			TECHNOLOGY = xhk_tech_worldark_corespinal_shipyard
 		}
 	}
 
