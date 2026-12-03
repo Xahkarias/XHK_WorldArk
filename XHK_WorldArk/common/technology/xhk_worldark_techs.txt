@@ -435,7 +435,7 @@ xhk_tech_worldark_strategic_coordination = {
 	is_rare = yes
 
 	potential = {
-		has_megacorp = yes
+		has_megacorp_dlc = yes
 		is_nomadic = yes
 		xhk_has_worldark_origin = yes
 	}
@@ -499,7 +499,7 @@ xhk_tech_worldark_interstellar_assembly = {
 	is_rare = yes
 
 	potential = {
-		has_megacorp = yes
+		has_megacorp_dlc = yes
 		is_nomadic = yes
 		xhk_has_worldark_origin = yes
 	}
@@ -559,7 +559,7 @@ xhk_tech_worldark_art_installation = {
 	is_rare = yes
 
 	potential = {
-		has_megacorp = yes
+		has_megacorp_dlc = yes
 		is_nomadic = yes
 		xhk_has_worldark_origin = yes
 	}
