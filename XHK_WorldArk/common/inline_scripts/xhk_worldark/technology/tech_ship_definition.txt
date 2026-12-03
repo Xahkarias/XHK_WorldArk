@@ -1,3 +1,5 @@
+is_custom_tech_1 = yes
+
 potential = {
     is_nomadic = yes
     has_origin = origin_xhk_worldark
