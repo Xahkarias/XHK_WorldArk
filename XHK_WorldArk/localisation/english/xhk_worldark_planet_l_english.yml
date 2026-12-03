@@ -253,13 +253,13 @@
  zone_xhk_worldark_research: "$zone_research$"
  zone_xhk_worldark_research_desc: "$zone_research_desc$"
 
- zone_xhk_worldark_physics: "$zone_research_physics$"
+ zone_xhk_worldark_physics: "$district_ark_generator_physics_name$"
  zone_xhk_worldark_physics_desc: "$zone_research_physics_desc$"
 
- zone_xhk_worldark_society: "$zone_research_society$"
+ zone_xhk_worldark_society: "$district_ark_basic_society_name$"
  zone_xhk_worldark_society_desc: "$zone_research_society_desc$"
 
- zone_xhk_worldark_engineering: "$zone_research_engineering$"
+ zone_xhk_worldark_engineering: "$district_ark_military_engineering_name$"
  zone_xhk_worldark_engineering_desc: "$zone_research_engineering_desc$"
 
  ##################################################################
