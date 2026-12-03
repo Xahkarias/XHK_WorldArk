@@ -1,0 +1,72 @@
+
+icon = "GFX_xhk_worldark_corespinal_psionic_mount"
+section = "XHK_ARKSHIP_CORESPINAL_PSIONIC_SECTION"
+construction_days = @[arkship_spinal_mount_build_time * 2]
+starbase_type = arkship
+category = sm_corespinal_cat
+
+potential = {
+	owner? = {
+		has_technology = xhk_tech_worldark_corespinal_psionic
+		has_shroud_dlc = $DLC$
+		has_tradition = $TRADITION$
+	}
+	inline_script = {
+		script = xhk_worldark/starbase_modules/starbase_potential_shipsize
+	}
+}
+
+show_in_tech = "xhk_tech_worldark_corespinal_psionic"
+show_tech_unlock_if = { has_shroud_dlc = $DLC$ }
+
+fits_on_slots = { spinal_mount_7 }
+
+resources = {
+	category = starbase_arkship_upgrades
+	cost = {
+		alloys = @[arkship_cost_alloys_5000 * 8]
+		sr_zro = @[arkship_cost_strategic_500 * 6]
+		unity = @[arkship_cost_unity_500 * 3]
+		influence = 300
+	}
+
+	upkeep = {
+		energy = 200
+		sr_zro = 30
+	}
+}
+
+# 300 telepaths (non-gestalt; gestalt telepath drones are added by the DLC module only)
+triggered_planet_modifier = {
+	potential = {
+		owner? = {
+			is_gestalt = no
+			NOT = { has_valid_civic = civic_dystopian_society }
+		}
+	}
+	job_telepath_add = 300
+}
+triggered_planet_modifier = {
+	potential = {
+		owner? = {
+			is_gestalt = no
+			has_valid_civic = civic_dystopian_society
+		}
+	}
+	job_dystopian_telepath_add = 300
+}
+
+planet_modifier = {
+	telepath_jobs_bonus_workforce_mult = 0.10
+}
+
+component_set = $COMPONENT_SET$
+show_component_tooltips = yes
+custom_tooltip_with_modifiers = $TOOLTIP$
+
+ai_weight = {
+	weight = 100 #use same weight here - ai weighting is done in starbase_types.txt
+}
+
+on_finished = { hidden_effect = { colony = { validate_planet_buildings_and_districts = yes } } }
+on_destroyed = { hidden_effect = { colony = { validate_planet_buildings_and_districts = yes } } }

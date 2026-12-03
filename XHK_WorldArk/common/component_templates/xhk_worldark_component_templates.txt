@@ -150,3 +150,62 @@ weapon_component_template = {
 	}
 
 }
+
+weapon_component_template = {
+	inline_script = {
+		script = xhk_worldark/component_templates/corespinal_psionic_weapon_shared
+		KEY = XHK_ARKSHIP_CORESPINAL_PSIONIC_WEAPON
+		DLC = yes
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_SET
+	}
+
+	# primary target only
+	on_hit = {
+		hidden_effect = {
+			if = {
+				limit = {
+					exists = this
+					is_civilian = no
+					NOT = { is_ship_class = shipclass_starbase }
+				}
+				random = {
+					chance = value:ship_terrify_chance
+					set_terrified_by = root.from
+					set_ship_flag = is_terrified
+					ship_event = {
+						id = shroud.5
+						days = value:ship_terrify_duration
+					}
+				}
+			}
+		}
+		custom_tooltip = "ship_terrify_tt"
+	}
+}
+weapon_component_template = {
+	inline_script = {
+		script = xhk_worldark/component_templates/corespinal_psionic_weapon_shared
+		KEY = XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_WEAPON
+		DLC = no
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_SET
+	}
+}
+
+######### CORE SPINAL AURAS #########
+# component can only belong to one set omega lull
+utility_component_template = {
+	inline_script = {
+		script = xhk_worldark/component_templates/corespinal_psionic_aura_shared
+		KEY = XHK_ARKSHIP_CORESPINAL_PSIONIC_AURA
+		DLC = yes
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_SET
+	}
+}
+utility_component_template = {
+	inline_script = {
+		script = xhk_worldark/component_templates/corespinal_psionic_aura_shared
+		KEY = XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_AURA
+		DLC = no
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_SET
+	}
+}

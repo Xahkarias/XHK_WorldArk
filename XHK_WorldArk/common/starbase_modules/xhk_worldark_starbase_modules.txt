@@ -47,367 +47,66 @@ xhk_worldark_spinal_hunter_cannon = {
 
 # COLOSSUS BS
 xhk_worldark_spinal_pk_cracker = {
-    icon = "GFX_xhk_worldark_pk_world_cracker"
-    section = "XHK_ARKSHIP_SPINAL_PK_CRACKER_SECTION"
-    construction_days = @arkship_spinal_mount_build_time
-    starbase_type = arkship
-    category = sm_spinal_cat
-
-    potential = {
-        owner? = {
-            has_technology = tech_pk_cracker
-			has_ascension_perk = ap_colossus
-        }
-		has_apocalypse_dlc = yes
-        xhk_is_worldark_starbase = yes
-    }
-
-	possible = {
-		xhk_has_colossus_integrated = no
+	inline_script = {
+		script = xhk_worldark/starbase_modules/colossus_spinal_module_shared
+		ICON = GFX_xhk_worldark_pk_world_cracker
+		SECTION = XHK_ARKSHIP_SPINAL_PK_CRACKER_SECTION
+		TECH = tech_pk_cracker
+		TOOLTIP = xhk_worldark_spinal_planet_cracker_tt
 	}
-
-	starbase_limit = {
-		base = 1
-	}
-
-    show_in_tech = "tech_pk_cracker"
-
-    show_tech_unlock_if = {
-		xhk_has_worldark_origin = yes
-    }
-
-    fits_on_slots = { spinal_mount_1 spinal_mount_2 spinal_mount_3 spinal_mount_4 spinal_mount_5 spinal_mount_6 }
-
-    resources = {
-        category = starbase_arkship_upgrades
-        cost = {
-            alloys = @arkship_cost_alloys_5000
-            volatile_motes = @arkship_cost_strategic_500
-            unity = @arkship_cost_unity_500
-        }
-
-        upkeep = {
-            energy = @arkship_upkeep_energy_5
-            volatile_motes = @arkship_upkeep_strategic_1
-        }
-    }
-
-    custom_tooltip = xhk_worldark_spinal_planet_cracker_tt
-
-    ai_weight = {
-        weight = 10
-    }
 }
 xhk_worldark_spinal_pk_shielder = {
-	icon = "GFX_xhk_worldark_pk_global_pacifier"
-	section = "XHK_ARKSHIP_SPINAL_PK_SHIELDER_SECTION"
-	construction_days = @arkship_spinal_mount_build_time
-	starbase_type = arkship
-	category = sm_spinal_cat
-
-	potential = {
-		owner? = {
-			has_technology = tech_pk_shielder
-			has_ascension_perk = ap_colossus
-		}
-		has_apocalypse_dlc = yes
-		xhk_is_worldark_starbase = yes
-	}
-
-	possible = {
-		xhk_has_colossus_integrated = no
-	}
-
-	starbase_limit = {
-		base = 1
-	}
-
-	show_in_tech = "tech_pk_shielder"
-
-	show_tech_unlock_if = {
-		xhk_has_worldark_origin = yes
-	}
-
-	fits_on_slots = { spinal_mount_1 spinal_mount_2 spinal_mount_3 spinal_mount_4 spinal_mount_5 spinal_mount_6 }
-
-	resources = {
-		category = starbase_arkship_upgrades
-		cost = {
-			alloys = @arkship_cost_alloys_5000
-			volatile_motes = @arkship_cost_strategic_500
-			unity = @arkship_cost_unity_500
-		}
-
-		upkeep = {
-			energy = @arkship_upkeep_energy_5
-			volatile_motes = @arkship_upkeep_strategic_1
-		}
-	}
-
-	custom_tooltip = xhk_worldark_spinal_planet_shielder_tt
-
-	ai_weight = {
-		weight = 10
+	inline_script = {
+		script = xhk_worldark/starbase_modules/colossus_spinal_module_shared
+		ICON = GFX_xhk_worldark_pk_global_pacifier
+		SECTION = XHK_ARKSHIP_SPINAL_PK_SHIELDER_SECTION
+		TECH = tech_pk_shielder
+		TOOLTIP = xhk_worldark_spinal_planet_shielder_tt
 	}
 }
 xhk_worldark_spinal_pk_neutron = {
-	icon = "GFX_xhk_worldark_pk_neutron_sweep"
-	section = "XHK_ARKSHIP_SPINAL_PK_NEUTRON_SECTION"
-	construction_days = @arkship_spinal_mount_build_time
-	starbase_type = arkship
-	category = sm_spinal_cat
-
-	potential = {
-		owner? = {
-			has_technology = tech_pk_neutron
-			has_ascension_perk = ap_colossus
-		}
-		has_apocalypse_dlc = yes
-		xhk_is_worldark_starbase = yes
-	}
-
-	possible = {
-		xhk_has_colossus_integrated = no
-	}
-
-	starbase_limit = {
-		base = 1
-	}
-
-	show_in_tech = "tech_pk_neutron"
-
-	show_tech_unlock_if = {
-		xhk_has_worldark_origin = yes
-	}
-
-	fits_on_slots = { spinal_mount_1 spinal_mount_2 spinal_mount_3 spinal_mount_4 spinal_mount_5 spinal_mount_6 }
-
-	resources = {
-		category = starbase_arkship_upgrades
-		cost = {
-			alloys = @arkship_cost_alloys_5000
-			volatile_motes = @arkship_cost_strategic_500
-			unity = @arkship_cost_unity_500
-		}
-
-		upkeep = {
-			energy = @arkship_upkeep_energy_5
-			volatile_motes = @arkship_upkeep_strategic_1
-		}
-	}
-
-	custom_tooltip = xhk_worldark_spinal_planet_neutron_tt
-
-	ai_weight = {
-		weight = 10
+	inline_script = {
+		script = xhk_worldark/starbase_modules/colossus_spinal_module_shared
+		ICON = GFX_xhk_worldark_pk_neutron_sweep
+		SECTION = XHK_ARKSHIP_SPINAL_PK_NEUTRON_SECTION
+		TECH = tech_pk_neutron
+		TOOLTIP = xhk_worldark_spinal_planet_neutron_tt
 	}
 }
 xhk_worldark_spinal_pk_godray = {
-	icon = "GFX_xhk_worldark_pk_divine_enforcer"
-	section = "XHK_ARKSHIP_SPINAL_PK_GODRAY_SECTION"
-	construction_days = @arkship_spinal_mount_build_time
-	starbase_type = arkship
-	category = sm_spinal_cat
-
-	potential = {
-		owner? = {
-			has_technology = tech_pk_godray
-			has_ascension_perk = ap_colossus
-		}
-		has_apocalypse_dlc = yes
-		xhk_is_worldark_starbase = yes
-	}
-
-	possible = {
-		xhk_has_colossus_integrated = no
-	}
-
-	starbase_limit = {
-		base = 1
-	}
-
-	show_in_tech = "tech_pk_godray"
-
-	show_tech_unlock_if = {
-		xhk_has_worldark_origin = yes
-	}
-
-	fits_on_slots = { spinal_mount_1 spinal_mount_2 spinal_mount_3 spinal_mount_4 spinal_mount_5 spinal_mount_6 }
-
-	resources = {
-		category = starbase_arkship_upgrades
-		cost = {
-			alloys = @arkship_cost_alloys_5000
-			volatile_motes = @arkship_cost_strategic_500
-			unity = @arkship_cost_unity_500
-		}
-
-		upkeep = {
-			energy = @arkship_upkeep_energy_5
-			volatile_motes = @arkship_upkeep_strategic_1
-		}
-	}
-
-	custom_tooltip = xhk_worldark_spinal_planet_godray_tt
-
-	ai_weight = {
-		weight = 10
+	inline_script = {
+		script = xhk_worldark/starbase_modules/colossus_spinal_module_shared
+		ICON = GFX_xhk_worldark_pk_divine_enforcer
+		SECTION = XHK_ARKSHIP_SPINAL_PK_GODRAY_SECTION
+		TECH = tech_pk_godray
+		TOOLTIP = xhk_worldark_spinal_planet_godray_tt
 	}
 }
 xhk_worldark_spinal_pk_nanobots = {
-	icon = "GFX_xhk_worldark_pk_nanobot_diffuser"
-	section = "XHK_ARKSHIP_SPINAL_PK_NANOBOTS_SECTION"
-	construction_days = @arkship_spinal_mount_build_time
-	starbase_type = arkship
-	category = sm_spinal_cat
-
-	potential = {
-		owner? = {
-			has_technology = tech_pk_nanobots
-			has_ascension_perk = ap_colossus
-		}
-		has_apocalypse_dlc = yes
-		xhk_is_worldark_starbase = yes
-	}
-
-	possible = {
-		xhk_has_colossus_integrated = no
-	}
-
-	starbase_limit = {
-		base = 1
-	}
-
-	show_in_tech = "tech_pk_nanobots"
-
-	show_tech_unlock_if = {
-		xhk_has_worldark_origin = yes
-	}
-
-	fits_on_slots = { spinal_mount_1 spinal_mount_2 spinal_mount_3 spinal_mount_4 spinal_mount_5 spinal_mount_6 }
-
-	resources = {
-		category = starbase_arkship_upgrades
-		cost = {
-			alloys = @arkship_cost_alloys_5000
-			volatile_motes = @arkship_cost_strategic_500
-			unity = @arkship_cost_unity_500
-		}
-
-		upkeep = {
-			energy = @arkship_upkeep_energy_5
-			volatile_motes = @arkship_upkeep_strategic_1
-		}
-	}
-
-	custom_tooltip = xhk_worldark_spinal_planet_nanobots_tt
-
-	ai_weight = {
-		weight = 10
+	inline_script = {
+		script = xhk_worldark/starbase_modules/colossus_spinal_module_shared
+		ICON = GFX_xhk_worldark_pk_nanobot_diffuser
+		SECTION = XHK_ARKSHIP_SPINAL_PK_NANOBOTS_SECTION
+		TECH = tech_pk_nanobots
+		TOOLTIP = xhk_worldark_spinal_planet_nanobots_tt
 	}
 }
 xhk_worldark_spinal_pk_devolution = {
-	icon = "GFX_xhk_worldark_pk_devolution_beam"
-	section = "XHK_ARKSHIP_SPINAL_PK_DEVOLUTION_SECTION"
-	construction_days = @arkship_spinal_mount_build_time
-	starbase_type = arkship
-	category = sm_spinal_cat
-
-	potential = {
-		owner? = {
-			has_technology = tech_archaeo_pk_devolving_beam
-			has_ascension_perk = ap_colossus
-		}
-		has_apocalypse_dlc = yes
-		xhk_is_worldark_starbase = yes
-	}
-
-	possible = {
-		xhk_has_colossus_integrated = no
-	}
-
-	starbase_limit = {
-		base = 1
-	}
-
-	show_in_tech = "tech_archaeo_pk_devolving_beam"
-
-	show_tech_unlock_if = {
-		xhk_has_worldark_origin = yes
-	}
-
-	fits_on_slots = { spinal_mount_1 spinal_mount_2 spinal_mount_3 spinal_mount_4 spinal_mount_5 spinal_mount_6 }
-
-	resources = {
-		category = starbase_arkship_upgrades
-		cost = {
-			alloys = @arkship_cost_alloys_5000
-			volatile_motes = @arkship_cost_strategic_500
-			unity = @arkship_cost_unity_500
-		}
-
-		upkeep = {
-			energy = @arkship_upkeep_energy_5
-			volatile_motes = @arkship_upkeep_strategic_1
-		}
-	}
-
-	custom_tooltip = xhk_worldark_spinal_planet_devolver_tt
-
-	ai_weight = {
-		weight = 10
+	inline_script = {
+		script = xhk_worldark/starbase_modules/colossus_spinal_module_shared
+		ICON = GFX_xhk_worldark_pk_devolution_beam
+		SECTION = XHK_ARKSHIP_SPINAL_PK_DEVOLUTION_SECTION
+		TECH = tech_archaeo_pk_devolving_beam
+		TOOLTIP = xhk_worldark_spinal_planet_devolver_tt
 	}
 }
 xhk_worldark_spinal_pk_smelter = {
-	icon = "GFX_xhk_worldark_pk_planet_smelter"
-	section = "XHK_ARKSHIP_SPINAL_PK_SMELTER_SECTION"
-	construction_days = @arkship_spinal_mount_build_time
-	starbase_type = arkship
-	category = sm_spinal_cat
-
-	potential = {
-		owner? = {
-			has_technology = tech_pk_smelter
-			has_ascension_perk = ap_colossus
-		}
-		has_apocalypse_dlc = yes
-		xhk_is_worldark_starbase = yes
-	}
-
-	possible = {
-		xhk_has_colossus_integrated = no
-	}
-
-	starbase_limit = {
-		base = 1
-	}
-
-	show_in_tech = "tech_pk_smelter"
-
-	show_tech_unlock_if = {
-		xhk_has_worldark_origin = yes
-	}
-
-	fits_on_slots = { spinal_mount_1 spinal_mount_2 spinal_mount_3 spinal_mount_4 spinal_mount_5 spinal_mount_6 }
-
-	resources = {
-		category = starbase_arkship_upgrades
-		cost = {
-			alloys = @arkship_cost_alloys_5000
-			volatile_motes = @arkship_cost_strategic_500
-			unity = @arkship_cost_unity_500
-		}
-
-		upkeep = {
-			energy = @arkship_upkeep_energy_5
-			volatile_motes = @arkship_upkeep_strategic_1
-		}
-	}
-
-	custom_tooltip = xhk_worldark_spinal_planet_smelter_tt
-
-	ai_weight = {
-		weight = 10
+	inline_script = {
+		script = xhk_worldark/starbase_modules/colossus_spinal_module_shared
+		ICON = GFX_xhk_worldark_pk_planet_smelter
+		SECTION = XHK_ARKSHIP_SPINAL_PK_SMELTER_SECTION
+		TECH = tech_pk_smelter
+		TOOLTIP = xhk_worldark_spinal_planet_smelter_tt
 	}
 }
 
@@ -734,6 +433,36 @@ xhk_worldark_corespinal_antisystem = {
 
 	ai_weight = {
 		weight = 100 #use same weight here - ai weighting is done in starbase_types.txt
+	}
+}
+
+xhk_worldark_corespinal_psionic = {
+	inline_script = {
+		script = xhk_worldark/starbase_modules/corespinal_psionic_module_shared
+		DLC = yes
+		TRADITION = tr_psionics_shroud_finish
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_SET
+		TOOLTIP = xhk_worldark_corespinal_psionic_tt
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_gestalt = yes }
+		}
+		job_telepath_drone_add = 300
+	}
+
+	country_modifier = {
+		psionic_aura_intensity_mult = 0.50
+	}
+}
+xhk_worldark_corespinal_psionic_nodlc = {
+	inline_script = {
+		script = xhk_worldark/starbase_modules/corespinal_psionic_module_shared
+		DLC = no
+		TRADITION = tr_psionics_finish
+		COMPONENT_SET = XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_SET
+		TOOLTIP = xhk_worldark_corespinal_psionic_nodlc_tt
 	}
 }
 

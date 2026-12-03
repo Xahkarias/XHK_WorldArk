@@ -131,6 +131,12 @@ defined_text = {
 	value = value:xhk_worldark_deep_sleep_jobs_display
 }
 
+# mbrain tooltip
+defined_text = {
+	name = xhk_worldark_GetMbrainUplinks
+	value = value:xhk_worldark_mbrain_uplinks
+}
+
 # storage tooltip
 defined_text = {
 	name = xhk_worldark_GetStorageResourceMax

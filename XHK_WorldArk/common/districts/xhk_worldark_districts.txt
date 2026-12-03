@@ -1651,6 +1651,74 @@ district_xhk_worldark_storage = {
     }
 }
 
+# MBRAIN
+district_xhk_worldark_mbrain = {
+	base_buildtime = @xhk_base_buildtime
+	icon = district_xhk_worldark_mbrain
+	district_background = district_arcology_research
+	gridbox = district_arcology_research
+	is_uncapped = { always = yes }
+	exempt_from_ai_planet_specialization = yes
+	overlay_icon = GFX_xhk_worldark_mbrain_spec
+
+	zone_slots = {
+		slot_xhk_worldark_mbrain
+	}
+
+	inline_script = {
+		script = xhk_worldark/districts/district_common
+		POTENTIAL = "
+			exists = owner
+			owner = {
+				has_technology = giga_tech_nomad_matrioshka_brain
+			}
+		"
+	}
+
+	prerequisites = { giga_tech_nomad_matrioshka_brain }
+	show_tech_unlock_if = { xhk_has_worldark_origin = yes }
+
+	resources = {
+		category = planet_districts
+		cost = {
+			minerals = 200
+			alloys = 4000
+		}
+		upkeep = {
+			energy = 50
+			alloys = 12
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = { is_gestalt = no }
+		}
+		modifier = {
+			job_clerk_add = 25
+		}
+	}
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = { is_gestalt = yes }
+		}
+		modifier = {
+			job_evaluator_add = 25
+		}
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = district_xhk_worldark_mbrain_effect
+	}
+
+	triggered_name = {
+		text = flavor_xhk_worldark_mbrain_name
+	}
+}
+
 # deep sleep only
 district_xhk_worldark_deep_sleep = {
 	base_buildtime = @xhk_base_buildtime
@@ -1758,11 +1826,12 @@ district_xhk_worldark_utilbay = {
 	base_buildtime = @xhk_base_buildtime
 	icon = district_xhk_worldark_utilbay
 	gridbox = district_arcology_fortress
+	custom_gui = xhk_worldark_planet_district_entry_utilbay
 	is_uncapped = {
 		always = no
 	}
-	base_cap_amount = 1
-	overlay_icon = GFX_district_housing
+	base_cap_amount = 12
+	overlay_icon = GFX_xhk_worldark_utilbay_spec
 
 	zone_slots = {
 		slot_xhk_worldark_utilbay
@@ -1784,14 +1853,39 @@ district_xhk_worldark_utilbay = {
 	resources = {
 		category = planet_districts
 		cost = {
-			alloys = @xhk_district_base_cost
+			alloys = 750
 		}
 		upkeep = {
-			energy = 1
+			energy = 2
 		}
 	}
 
-	triggered_name = {
-		text = flavor_xhk_worldark_utilbay_name
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_gestalt = no}
+		}
+		job_clerk_add = 50
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_gestalt = yes }
+		}
+		job_technician_drone_add = 50
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = district_xhk_worldark_utilbay_dtt
+	}
+	triggered_desc = {
+		trigger = {
+			num_districts = { type = district_xhk_worldark_utilbay value < 2 }
+		}
+		text = district_xhk_worldark_utilbay_warning_dtt
+	}
+
+	inline_script = {
+		script = xhk_worldark/districts/district_utilbay_triggered_name
 	}
 }

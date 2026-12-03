@@ -1,0 +1,33 @@
+key = "$KEY$"
+size = aux
+icon = "GFX_xhk_worldark_lemegeton_aura"
+icon_frame = 1
+power = 0
+component_set = "$COMPONENT_SET$"
+prerequisites = { "xhk_tech_worldark_corespinal_psionic" }
+potential = {
+	xhk_worldark_has_corespinal = yes
+	from = { has_shroud_dlc = $DLC$ }
+}
+show_tech_unlock_if = { has_shroud_dlc = $DLC$ }
+
+hostile_aura = {
+	name = "aura_xhk_lemegeton_dread"
+	radius = 80
+	apply_on = ships
+
+	stack_info = {
+		id = hostile_xhk_lemegeton_dread
+		priority = 10
+	}
+
+	modifier = {
+		ship_shield_hardening_add = -0.50
+		ship_armor_hardening_add = -0.50
+		ship_fire_rate_mult = -0.05
+	}
+}
+
+ai_weight = {
+	weight = 0
+}

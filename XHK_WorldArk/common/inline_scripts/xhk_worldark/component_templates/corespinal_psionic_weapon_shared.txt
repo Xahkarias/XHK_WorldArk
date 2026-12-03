@@ -1,0 +1,50 @@
+key = "$KEY$"
+size = titanic
+entity = "invisible_turret_entity"
+type = instant
+icon = "GFX_xhk_worldark_lemegeton_weapon"
+icon_frame = 1
+power = -5000
+component_set = "$COMPONENT_SET$"
+projectile_gfx = "psionic_arc_emitter"
+prerequisites = { "xhk_tech_worldark_corespinal_psionic" }
+tags = { weapon_type_energy weapon_type_psionic weapon_role_artillery t_slot }
+potential = {
+	xhk_worldark_has_corespinal = yes
+	from = { has_shroud_dlc = $DLC$ }
+}
+show_tech_unlock_if = { has_shroud_dlc = $DLC$ }
+ai_tags = { weapon_role_artillery artillery }
+ai_tag_weight = 0
+
+firing_arc = 60
+min_range = 10.0
+
+damage = { min = 60000 max = 90000 }
+windup = { min = 145 max = 150 }
+range = 250
+tracking = 0
+accuracy = 0.85
+total_fire_time = 75
+shield_damage = 1.0
+armor_damage = 1.0
+hull_damage = 1.0
+shield_penetration = 0.5
+armor_penetration = 0.5
+ship_limit = 1
+
+chain_damage = { min = 25000 max = 40000 }
+chain_range = 60
+chain_count = 10
+
+resources = {
+	category = ship_components
+	cost = {
+		alloys = @titanic_t7_cost
+		rare_crystals = @titanic_t7_rare
+	}
+	upkeep = {
+		alloys = @titanic_t7_upkeep_alloys
+		energy = @titanic_t7_upkeep_energy
+	}
+}

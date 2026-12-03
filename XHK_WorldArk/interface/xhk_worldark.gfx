@@ -12,7 +12,7 @@ spriteTypes = {
     spriteType = {
         name = GFX_xhk_district_resources_sprite_sheet
         textureFile = gfx/interface/icons/resources/xhk_worldark_district_resources.dds
-        noOfFrames = 7
+        noOfFrames = 8
     }
     spriteType = { # not used, we use the gigas one
         name = GFX_xhk_worldark_dark_matter_spec
@@ -49,6 +49,18 @@ spriteTypes = {
 		name = GFX_xhk_worldark_specimen_spec
 		sprite_sheet_sprite_type = GFX_xhk_district_resources_sprite_sheet
 		default_frame = 7
+	}
+	spriteType = {
+		name = GFX_xhk_worldark_utilbay_spec
+		sprite_sheet_sprite_type = GFX_xhk_district_resources_sprite_sheet
+		default_frame = 8
+	}
+
+
+	##### TEXT ICONS
+	spriteType = {
+		name = "GFX_text_xhk_worldark_mbrain"
+		texturefile = "gfx/interface/icons/text_icons/xhk_worldark_mbrain.dds"
 	}
 
 
@@ -92,6 +104,14 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_zone_xhk_worldark_physma"
 		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_physma.dds"
+	}
+	spriteType = {
+		name = "GFX_zone_xhk_worldark_reactshield"
+		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_reactshield.dds"
+	}
+	spriteType = {
+		name = "GFX_zone_xhk_worldark_mbrain"
+		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_mbrain.dds"
 	}
 	spriteType = {
 		name = "GFX_zone_xhk_worldark_empty"
@@ -195,6 +215,14 @@ spriteTypes = {
 		name = "GFX_xhk_worldark_antisystem_weapon"
 		texturefile = "gfx/interface/icons/ship_parts/nomads/xhk_ship_part_antisystem.dds"
 	}
+	spriteType = {
+		name = "GFX_xhk_worldark_lemegeton_weapon"
+		texturefile = "gfx/interface/icons/ship_parts/nomads/xhk_ship_part_lemegeton.dds"
+	}
+	spriteType = {
+		name = "GFX_xhk_worldark_lemegeton_aura"
+		texturefile = "gfx/interface/icons/ship_parts/nomads/xhk_ship_part_lemegeton_aura.dds"
+	}
 
 	####################################################################################################################
 	# STARBASE ICONS
@@ -259,6 +287,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_xhk_worldark_corespinal_shipyard_mount"
 		texturefile = "gfx/interface/icons/modules/xhk_worldark_corespinal_shipyard_mount.dds"
+	}
+	spriteType = {
+		name = "GFX_xhk_worldark_corespinal_psionic_mount"
+		texturefile = "gfx/interface/icons/modules/xhk_worldark_corespinal_psionic_mount.dds"
 	}
 
 

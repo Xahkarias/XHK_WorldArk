@@ -595,7 +595,7 @@ zone_xhk_worldark_reactspeed_penrose = {
 
 # ship shield
 zone_xhk_worldark_reactshield = {
-    icon = GFX_district_specialization_exotic_gases
+    icon = GFX_zone_xhk_worldark_reactshield
     inline_script = {
         script = xhk_worldark/zones/zone_common
         NUM_BUILDINGS = 3
@@ -652,7 +652,7 @@ zone_xhk_worldark_reactshield = {
     ai_priority = 10
 }
 zone_xhk_worldark_reactshield_penrose = {
-	icon = GFX_district_specialization_exotic_gases
+	icon = GFX_zone_xhk_worldark_reactshield
 	inline_script = {
 		script = xhk_worldark/zones/zone_common
 		NUM_BUILDINGS = 3
@@ -924,7 +924,7 @@ zone_xhk_worldark_vivarium = {
 			always = yes
 		}
 		modifier = {
-			planet_farmers_energy_upkeep_add = 0.20
+			planet_farmers_energy_upkeep_add = 0.10
 		}
 	}
 
@@ -2558,15 +2558,101 @@ zone_xhk_worldark_storage = {
 
 }
 
+## MBRAIN
+###########################################################
+zone_xhk_worldark_mbrain = {
+	icon = GFX_zone_xhk_worldark_mbrain
+	base_buildtime = 360
+	potential = { # planet scope
+		is_planet_class = xhk_pc_worldark
+	}
+
+	unlock = { # planet scope
+		is_planet_class = xhk_pc_worldark
+	}
+
+	resources = {
+		category = planet_zones
+		cost = {
+			alloys = 500
+		}
+	}
+	max_buildings = 3
+	planet_modifier = {
+		zone_building_slots_add = 3
+	}
+	triggered_district_planet_modifier = {
+		planet_housing_add = -400
+	}
+
+	included_buildings = {
+		building_giga_matrioshka_brain_uplink
+		building_giga_matrioshka_brain_uplink_amalgamation
+		building_giga_matrioshka_brain_uplink_anti_deviancy
+		building_giga_matrioshka_brain_uplink_diplomacy
+		building_giga_matrioshka_brain_uplink_entertainment
+		building_giga_matrioshka_brain_uplink_factory
+		building_giga_matrioshka_brain_uplink_foundry
+		building_giga_matrioshka_brain_uplink_hell
+		building_giga_matrioshka_brain_uplink_livestock
+		building_giga_matrioshka_brain_uplink_refinery
+		building_giga_matrioshka_brain_uplink_research
+		building_giga_matrioshka_brain_uplink_robot
+		building_giga_matrioshka_brain_uplink_sanctuary
+		building_giga_matrioshka_brain_uplink_training
+		building_giga_matrioshka_brain_uplink_unity
+		building_giga_matrioshka_brain_uplink_virtual
+	}
+	included_building_sets = {
+		giga_mbrain
+	}
+
+	# floor(num districts / 8)
+	triggered_country_modifier = {
+		potential = { always = yes }
+		building_giga_matrioshka_brain_uplink_country_max = 1
+		multiplier = value:xhk_worldark_mbrain_uplinks
+	}
+
+	zone_sets = {
+		xhk_worldark_mbrain
+	}
+}
+
 ## CIVIC: DEEP SLEEP
 ###########################################################
 zone_xhk_worldark_deep_sleep = {
 	icon = GFX_district_specialization_forever_cruise_city_passenger
 	inline_script = {
 		script = xhk_worldark/zones/zone_common
-		NUM_BUILDINGS = 0
+		NUM_BUILDINGS = 1
 		UNLOCK = ""
 		POTENTIAL = ""
+	}
+
+	# medical, cloning, and pop assembly buildings only
+	included_buildings = {
+		# medical
+		building_medical_1
+		building_medical_2
+		building_medical_3
+		building_fe_clinic_1
+		building_fe_clinic_2
+		# cloning
+		building_clone_vats
+		building_clone_army_clone_vat
+		# pop assembly
+		building_robot_assembly_plant
+		building_robot_assembly_complex
+		building_machine_assembly_plant
+		building_machine_assembly_complex
+		building_spawning_pool
+		building_offspring_nest
+		building_necrophage_elevation_chamber
+		building_necrophage_house_of_apotheosis
+		building_posthumous_employment_center
+		building_fe_assembly_1
+		building_fe_assembly_2
 	}
 
 	zone_sets = {
@@ -2578,25 +2664,38 @@ zone_xhk_worldark_deep_sleep = {
 ###########################################################
 zone_xhk_worldark_utilbay = {
 	icon = GFX_zone_xhk_worldark_utilbay
-	inline_script = {
-		script = xhk_worldark/zones/zone_common
-		NUM_BUILDINGS = 3
-		UNLOCK = ""
-		POTENTIAL = ""
+	base_buildtime = @zone_buildtime
+	potential = { # planet scope
+		is_planet_class = xhk_pc_worldark
 	}
 
-	triggered_district_planet_modifier = {
-		potential = {
-			owner? = { is_gestalt = no}
-		}
-		job_clerk_add = 400
+	unlock = { # planet scope
+		is_planet_class = xhk_pc_worldark
 	}
-	triggered_district_planet_modifier = {
-		potential = {
-			owner? = { is_gestalt = yes }
+
+	resources = {
+		category = planet_zones
+		cost = {
+			alloys = 500
 		}
-		job_evaluator_add = 200
-		job_technician_drone_add = 200
+	}
+
+	max_buildings = 6
+	districts_per_building = 2.0
+
+	# cosmetic tooltip only
+	triggered_planet_modifier = {
+		potential = { always = yes }
+		zone_building_slots_add = 1
+		multiplier = value:xhk_worldark_utilbay_building_slots
+	}
+	## this shit doesnt work
+	# district_planet_modifier = {
+	# 	zone_building_slots_add = 0.5
+	# }
+
+	inline_script = {
+		script = zones/shared_city_non_urban_zone_modifiers
 	}
 
 	included_buildings = {

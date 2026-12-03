@@ -1,0 +1,20 @@
+# 5 or 6
+triggered_name = {
+	trigger = {
+		num_districts = { type = district_xhk_worldark_utilbay value > 9 }
+	}
+	text = flavor_xhk_worldark_utilbay_name_3
+}
+
+# 3 or 4
+triggered_name = {
+	trigger = {
+		num_districts = { type = district_xhk_worldark_utilbay value > 5 }
+	}
+	text = flavor_xhk_worldark_utilbay_name_2
+}
+
+# 0, 1, 2
+triggered_name = {
+	text = flavor_xhk_worldark_utilbay_name
+}

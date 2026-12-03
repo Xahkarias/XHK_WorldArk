@@ -3,10 +3,7 @@
 # population
 defined_text = {
 	name = xhk_worldark_getPopulationDocumentation
-	text = {
-		trigger = { is_synthetic_empire = yes }
-		localization_key = xhk_worldark_docs_population_desc_indiv_machine
-	}
+	#gestalt checks first: is_synthetic_empire also matches gestalt machines
 	text = {
 		trigger = { is_machine_empire = yes }
 		localization_key = xhk_worldark_docs_population_desc_machine
@@ -14,6 +11,10 @@ defined_text = {
 	text = {
 		trigger = { is_hive_empire = yes }
 		localization_key = xhk_worldark_docs_population_desc_hive
+	}
+	text = {
+		trigger = { is_synthetic_empire = yes }
+		localization_key = xhk_worldark_docs_population_desc_indiv_machine
 	}
 	default = xhk_worldark_docs_population_desc_norm
 }
