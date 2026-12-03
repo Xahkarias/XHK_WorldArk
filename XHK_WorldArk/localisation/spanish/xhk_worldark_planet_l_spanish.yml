@@ -23,6 +23,12 @@
   
   flavor_xhk_worldark_mindlink:99 "Transference Central"
   
+  zone_xhk_unavailable_tier3:99 "£arkship£§Y$xhk_worldark_tier_3$§! Upgrade"
+  zone_xhk_unavailable_tier6:99 "£arkship£§Y$xhk_worldark_tier_6$§! Upgrade"
+  
+  zone_xhk_worldark_urban:99 "Deck Expansion"
+  zone_xhk_worldark_urban_desc:99 "A labyrinth of housing units, integrated into the decks for maximum space efficiency."
+  
   ##################################################################
   # Foundry
   ##################################################################
@@ -32,6 +38,12 @@
   district_xhk_worldark_foundry_desc:99 "Geared towards military industries, these decks filled with the roar of smelters and the clang of metallurgists."
   
   flavor_xhk_worldark_foundry_name:99 "Blast Furnace Arrays"
+  
+  zone_xhk_worldark_foundry:99 "$zone_foundry$"
+  zone_xhk_worldark_foundry_desc:99 "$zone_foundry_desc$"
+  
+  zone_xhk_worldark_voidforge:99 "$zone_ark_military_eco$"
+  zone_xhk_worldark_voidforge_desc:99 "$zone_ark_military_eco_desc$"
   
   ##################################################################
   # Factory
@@ -43,6 +55,24 @@
   
   flavor_xhk_worldark_factory_name:99 "Retail Factories"
   
+  zone_xhk_worldark_factory:99 "$zone_factory$"
+  zone_xhk_worldark_factory_desc:99 "$zone_factory_desc$"
+  
+  zone_xhk_worldark_infiltration:99 "Obscura Manufactorum"
+  zone_xhk_worldark_infiltration_desc:99 "Workshops that turn out forged papers, bugged goods, and software with backdoors alongside their usual wares."
+  zone_xhk_worldark_infiltration_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetArtisanPlural]: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$ and §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$"
+  zone_xhk_worldark_infiltration_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationBonus]%§!"
+  
+  zone_xhk_worldark_propaganda:99 "Propaganda Mills"
+  zone_xhk_worldark_propaganda_desc:99 "Workshops that stamp the state's message onto every product, poster, and broadcast leaving the line, in subtle or blatant ways."
+  zone_xhk_worldark_propaganda_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetArtisanPlural]: §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
+  zone_xhk_worldark_propaganda_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationBonus]%§!"
+  
+  zone_xhk_worldark_infiltration_propaganda:99 "Subversion Works"
+  zone_xhk_worldark_infiltration_propaganda_desc:99 "Workshops whose wares carry both the state's message and a hidden payload of backdoors."
+  zone_xhk_worldark_infiltration_propaganda_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetArtisanPlural]: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$, §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$, and §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
+  zone_xhk_worldark_infiltration_propaganda_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationBonus]%§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationBonus]%§!"
+  
   ##################################################################
   # Trade
   ##################################################################
@@ -50,7 +80,14 @@
   district_xhk_worldark_trade:99 "$district_ark_waystation_trade$"
   district_xhk_worldark_trade_plural:99 "$district_ark_waystation_trade_plural$"
   district_xhk_worldark_trade_desc:99 "$district_ark_waystation_trade_flavor_desc$"
+  
   flavor_xhk_worldark_waystation_trade_name:99 "Network Logistics"
+  
+  zone_xhk_worldark_trade:99 "$zone_trade$"
+  zone_xhk_worldark_trade_desc:99 "$zone_trade_desc$"
+  
+  zone_xhk_worldark_waylogi:99 "$zone_ark_waystation_trade$"
+  zone_xhk_worldark_waylogi_desc:99 "$zone_ark_waystation_trade_desc$"
   
   ##################################################################
   # Generator
@@ -67,6 +104,19 @@
   district_xhk_worldark_generator_shield:99 "$district_ark_shield_overloader$"
   district_xhk_worldark_generator_shield_plural:99 "$district_ark_shield_overloader_plural$"
   district_xhk_worldark_generator_shield_desc:99 "$district_ark_shield_overloader_desc$"
+  
+  zone_xhk_worldark_generator:99 "$zone_energy$"
+  zone_xhk_worldark_generator_desc:99 "$zone_energy_desc$"
+  
+  zone_xhk_worldark_reactspeed:99 "$zone_ark_engine_bypass$"
+  zone_xhk_worldark_reactspeed_desc:99 "$zone_ark_engine_bypass_desc$"
+  zone_xhk_worldark_reactspeed_penrose:99 "$xhk_worldark_penrose_speed_subtitle$"
+  zone_xhk_worldark_reactspeed_penrose_desc:99 "$district_xhk_worldark_penrose_speed_desc$"
+  
+  zone_xhk_worldark_reactshield:99 "$zone_ark_shield_overloader$"
+  zone_xhk_worldark_reactshield_desc:99 "$zone_ark_shield_overloader_desc$"
+  zone_xhk_worldark_reactshield_penrose:99 "$xhk_worldark_penrose_shield_subtitle$"
+  zone_xhk_worldark_reactshield_penrose_desc:99 "$district_xhk_worldark_penrose_shield_desc$"
   
   ##################################################################
   # Penrose
@@ -99,6 +149,16 @@
   district_xhk_worldark_harvest_survey_plural:99 "$district_xhk_worldark_minerals_plural$"
   district_xhk_worldark_harvest_survey_desc:99 "$district_xhk_worldark_minerals_desc$"
   
+  zone_xhk_worldark_mining:99 "Extraction Siphons"
+  zone_xhk_worldark_mining_desc:99 "$zone_ark_harvest_desc$"
+  
+  zone_xhk_worldark_survey:99 "Survey Arrays"
+  zone_xhk_worldark_survey_desc:99 "Sensor arrays replace expanded harvesting equipment, amplifying our ability to search the unknown."
+  zone_xhk_worldark_survey_decompressor:99 "Tachyon Resonators"
+  zone_xhk_worldark_survey_decompressor_desc:99 "$zone_xhk_worldark_survey_desc$"
+  zone_xhk_worldark_survey_tt:"§ISpecial Effect:§!\n- Per §Y100§! [GetHarvester] jobs: §G+$@xhk_worldark_survey_bonus_per_100|%1$§! $MOD_SHIP_ANOMALY_RESEARCH_SPEED$ and §G+$@xhk_worldark_survey_speed_per_100|%1$§! $MOD_SHIP_SCIENCE_SURVEY_SPEED$"
+  zone_xhk_worldark_survey_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - Empire $MOD_SHIP_ANOMALY_RESEARCH_SPEED$: §G+[xhk_worldark_GetSurveyBonus]%§!$TABBED_NEW_LINE$ - Empire $MOD_SHIP_SCIENCE_SURVEY_SPEED$: §G+[xhk_worldark_GetSurveySpeedBonus]%§!"
+  
   ##################################################################
   # Decompressor
   ##################################################################
@@ -119,6 +179,13 @@
   district_xhk_worldark_farming:99 "$district_ark_food$"
   district_xhk_worldark_farming_plural:99 "$district_ark_food_plural$"
   district_xhk_worldark_farming_desc:99 "$district_ark_food_desc$"
+  
+  zone_xhk_worldark_farming:99 "Expanded Hydroponics"
+  zone_xhk_worldark_farming_desc:99 "$zone_ark_food_desc$"
+  
+  zone_xhk_worldark_vivarium:99 "Biosphere Holds"
+  zone_xhk_worldark_vivarium_desc:99 "Climate-sealed habitat decks raise crops alongside captive space fauna, kept alive by large amounts of tender care."
+  zone_xhk_worldark_vivarium_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_COUNTRY_VIVARIUM_MAX_CAPACITY_ADD$: §G+[xhk_worldark_GetVivariumCapacity]§!"
   
   ##################################################################
   # Unity
@@ -145,6 +212,24 @@
   district_xhk_worldark_unity_servitor_plural:99 "$district_nexus_organic_housing_plural$"
   district_xhk_worldark_unity_servitor_desc:99 "$city_unity_bio_trophy_machine_1_desc$"
   
+  zone_xhk_worldark_unity:99 "$zone_unity$"
+  zone_xhk_worldark_unity_desc:99 "$zone_unity_desc$"
+  
+  zone_xhk_worldark_spiritualist:99 "$zone_unity_spiritualist$"
+  zone_xhk_worldark_spiritualist_desc:99 "$zone_unity_spiritualist_desc$"
+  
+  zone_xhk_worldark_servitor:99 "$zone_unity_bio_trophy$"
+  zone_xhk_worldark_servitor_desc:99 "$zone_unity_bio_trophy_desc$"
+  
+  zone_xhk_worldark_museum_gestalt:99 "Memory Vaults"
+  zone_xhk_worldark_museum_gestalt_desc:99 "Sealed vaults deep within the hull where every specimen we have gathered is preserved and studied, each detail woven into our collective memory."
+  zone_xhk_worldark_museum_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetBureaucratPlural]: §G+$@xhk_worldark_museum_gestalt_specimen_per_100|%2$§! $mod_specimens_produces_mult$"
+  zone_xhk_worldark_museum_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumGestaltSpecimenBonus]%§!"
+  
+  zone_xhk_worldark_museum_servitor:99 "Heritage Galleries"
+  zone_xhk_worldark_museum_servitor_desc:99 "Galleries where our cherished organics may marvel at the specimens gathered from the galaxy, each exhibit kept in perfect condition."
+  zone_xhk_worldark_museum_servitor_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumServitorSpecimenBonus]%§!"
+  
   ##################################################################
   # Research
   ##################################################################
@@ -164,6 +249,18 @@
   district_xhk_worldark_research_engineering:99 "$district_xhk_worldark_research$"
   district_xhk_worldark_research_engineering_plural:99 "$district_xhk_worldark_research_plural$"
   district_xhk_worldark_research_engineering_desc:99 "$district_xhk_worldark_research_desc$"
+  
+  zone_xhk_worldark_research:99 "$zone_research$"
+  zone_xhk_worldark_research_desc:99 "$zone_research_desc$"
+  
+  zone_xhk_worldark_physics:99 "$zone_research_physics$"
+  zone_xhk_worldark_physics_desc:99 "$zone_research_physics_desc$"
+  
+  zone_xhk_worldark_society:99 "$zone_research_society$"
+  zone_xhk_worldark_society_desc:99 "$zone_research_society_desc$"
+  
+  zone_xhk_worldark_engineering:99 "$zone_research_engineering$"
+  zone_xhk_worldark_engineering_desc:99 "$zone_research_engineering_desc$"
   
   ##################################################################
   # Amenities
@@ -186,12 +283,45 @@
   district_xhk_worldark_amenities_museum_dystopian_plural:99 "$district_xhk_worldark_amenities_dystopian_plural$"
   district_xhk_worldark_amenities_museum_dystopian_desc:99 "$district_xhk_worldark_amenities_dystopian_desc$"
   
+  zone_xhk_worldark_amenities:99 "$zone_resort$"
+  zone_xhk_worldark_amenities_desc:99 "$zone_resort_desc$"
+  
+  zone_xhk_worldark_amenities_dystopian:99 "Elite Resorts"
+  zone_xhk_worldark_amenities_dystopian_desc:99 "A place for the deserving to unwind and relax, surrounded by the opulence befitting their station."
+  
+  zone_xhk_worldark_museum:99 "Exhibition Halls"
+  zone_xhk_worldark_museum_desc:99 "Vast galleries display the wonders gathered on our travels, with guides and performers bringing each specimen's story to life."
+  zone_xhk_worldark_museum_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_entertainer_plural$: §G+$@xhk_worldark_museum_specimen_per_100|%1$§! $mod_specimens_produces_mult$"
+  zone_xhk_worldark_museum_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumSpecimenBonus]%§!"
+  
+  zone_xhk_worldark_museum_dystopian:99 "Private Collections"
+  zone_xhk_worldark_museum_dystopian_desc:99 "The finest specimens in the galaxy, curated for the eyes of those who have earned the privilege."
+  zone_xhk_worldark_museum_dystopian_dtt:99 "\n§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumDystopianSpecimenBonus]%§!"
+  
   ##################################################################
   # Security
   ##################################################################
   district_xhk_worldark_enforcer:99 "Security Center"
   district_xhk_worldark_enforcer_plural:99 "Security Centers"
   district_xhk_worldark_enforcer_desc:99 "Security forces operate from these specialized facilities, making sure that disruptive elements do not impede station functions."
+  
+  zone_xhk_worldark_enforcer:99 "Enforcement Centers"
+  zone_xhk_worldark_enforcer_desc:99 "Extra enforcement stations scattered around the $xhk_pc_worldark$ to enforce discipline."
+  
+  zone_xhk_worldark_infiltration_gestalt:99 "Espionage Nodes"
+  zone_xhk_worldark_infiltration_gestalt_desc:99 "Dedicated nodes created to study deviancy reduction protocols, and offensive espionage techniques."
+  zone_xhk_worldark_infiltration_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_patrol_drone_plural$: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$ and §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$"
+  zone_xhk_worldark_infiltration_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!"
+  
+  zone_xhk_worldark_propaganda_gestalt:99 "Indoctrination Relays"
+  zone_xhk_worldark_propaganda_gestalt_desc:99 "Relay stations that project our Will far beyond our hull."
+  zone_xhk_worldark_propaganda_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_patrol_drone_plural$: §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
+  zone_xhk_worldark_propaganda_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!"
+  
+  zone_xhk_worldark_infiltration_propaganda_gestalt:99 "Dissonance Arrays"
+  zone_xhk_worldark_infiltration_propaganda_gestalt_desc:99 "Propaganda arrays that seed dissonance in foreign networks, unravelling their certainty so our Will may take root in what remains."
+  zone_xhk_worldark_infiltration_propaganda_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_patrol_drone_plural$: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$, §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$, and §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
+  zone_xhk_worldark_infiltration_propaganda_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!"
   
   ##################################################################
   # Refinery
@@ -200,6 +330,7 @@
   district_xhk_worldark_refinery:99 "Refinery Complex"
   district_xhk_worldark_refinery_plural:99 "Refinery Complexes"
   district_xhk_worldark_refinery_desc:99 "Nestled deep in the bowels of the $xhk_pc_worldark$, these specialized refineries allow for creation of specialized resources we would otherwise have to search the void for."
+  
   flavor_xhk_worldark_refinery_name:99 "$zone_xhk_worldark_refinery$"
   
   district_xhk_worldark_refinery_motes:99 "Refinery Complex - Chemical Plants"
@@ -211,6 +342,21 @@
   district_xhk_worldark_refinery_crystals:99 "Refinery Complex - Synthetic Crystal Plants"
   district_xhk_worldark_refinery_crystals_plural:99 "Refinery Complex - Synthetic Crystal Plants"
   district_xhk_worldark_refinery_crystals_desc:99 "Grants access to the $district_xhk_worldark_refinery$, with jobs that produce $rare_crystals$"
+  
+  zone_xhk_worldark_refinery:99 "Resource Crucible"
+  zone_xhk_worldark_refinery_desc:99 "Advanced additions to the refinery allow us to produce more with less."
+  zone_xhk_worldark_refinery_chemist_tt:99 "Gains §I[GetChemist]§! jobs with §Y$tech_volatile_motes$§!."
+  zone_xhk_worldark_refinery_refiner_tt:99 "Gains §I[GetRefiner]§! jobs with §Y$tech_exotic_gases$§!."
+  zone_xhk_worldark_refinery_translucer_tt:99 "Gains §I[GetTranslucer]§! jobs with §Y$tech_rare_crystals$§!."
+  
+  zone_xhk_worldark_refinery_motes:99 "Mote Condensers"
+  zone_xhk_worldark_refinery_motes_desc:99 "The crucible is retooled to emphasize volatile mote production."
+  
+  zone_xhk_worldark_refinery_gases:99 "Gas Fractionators"
+  zone_xhk_worldark_refinery_gases_desc:99 "The crucible is retooled to emphasize exotic gas production."
+  
+  zone_xhk_worldark_refinery_crystals:99 "Crystal Lattices"
+  zone_xhk_worldark_refinery_crystals_desc:99 "The crucible is retooled to emphasize rare crystal production."
   
   ##################################################################
   # Ordinance
@@ -244,216 +390,6 @@
   district_xhk_worldark_full_batteries_plural:99 "$district_xhk_worldark_ordinance_plural$"
   district_xhk_worldark_full_batteries_desc:99 "$district_xhk_worldark_ordinance_desc$"
   
-  ##################################################################
-  # Supertensiles
-  ##################################################################
-  
-  district_xhk_worldark_supertensiles:99 "Molecular Fabricator"
-  district_xhk_worldark_supertensiles_plural:99 "Molecular Fabricators"
-  district_xhk_worldark_supertensiles_desc:99 "Molecular synthesis arrays fill these decks, producing the highly specialized materials required for large-scale orbital construction projects."
-  flavor_xhk_worldark_supertensiles_name:99 "Megaconstruction Nexus"
-  
-  ##################################################################
-  # Dark Matter
-  ##################################################################
-  
-  district_xhk_worldark_darkmatter:99 "Dark Matter Trawler"
-  district_xhk_worldark_darkmatter_plural:99 "Dark Matter Trawlers"
-  district_xhk_worldark_darkmatter_desc:99 "Creating special monofilament nets and having them trail behind the $xhk_pc_worldark$ allows for the collection of trace amounts of $sr_dark_matter$."
-  flavor_xhk_worldark_darkmatter_name:99 "Non-Baryonic Sieve"
-  
-  ##################################################################
-  # Negative Mass
-  ##################################################################
-  
-  district_xhk_worldark_negativemass:99 "Negative Mass Lattice"
-  district_xhk_worldark_negativemass_plural:99 "Negative Mass Lattices"
-  district_xhk_worldark_negativemass_desc:99 "$building_negative_mass_factory_2_desc$"
-  flavor_xhk_worldark_negativemass_name:99 "Transmutation Array"
-  
-  ##################################################################
-  # Sentient Metal
-  ##################################################################
-  
-  district_xhk_worldark_sentientmetal:99 "Assimilator Field"
-  district_xhk_worldark_sentientmetal_plural:99 "Assimilator Fields"
-  district_xhk_worldark_sentientmetal_desc:99 "$building_ehof_sm_forge_1_desc$"
-  flavor_xhk_worldark_sentientmetal_name:99 "Cultivation Furnaces"
-  
-  ##################################################################
-  # Storage
-  ##################################################################
-  
-  district_xhk_worldark_storage:99 "Storage Hold"
-  district_xhk_worldark_storage_plural:99 "Storage Holds"
-  district_xhk_worldark_storage_desc:99 "A large storage complex that would take up the size of a city on a terrestrial planet."
-  flavor_xhk_worldark_storage_name:99 "Deep Warehouses"
-  district_xhk_worldark_storage_effect:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - Resource Storage Capacity: §G+[xhk_worldark_GetStorageResourceMax]§!$TABBED_NEW_LINE$ - $mod_situation_nomad_economy_max_progress_add$: §G+[xhk_worldark_GetStorageNomadReserves]§![xhk_worldark_GetStorageMinorArtifactsLine]"
-  district_xhk_worldark_storage_effect_artifacts:99 "$TABBED_NEW_LINE$ - $mod_country_resource_max_minor_artifacts_add$: §G+[xhk_worldark_GetStorageMinorArtifacts]§!"
-  
-  ##################################################################
-  # DEEP SLEEP
-  ##################################################################
-  
-  district_xhk_worldark_deep_sleep:99 "Cryogenic Bay"
-  district_xhk_worldark_deep_sleep_plural:99 "Cryogenic Bays"
-  district_xhk_worldark_deep_sleep_desc:99 "Rows and rows of hibernation facilities which allow us to put a portion of our population to sleep."
-  flavor_xhk_worldark_deep_sleep_name:99 "Hibernation Zones"
-  district_xhk_worldark_deep_sleep_effect:99 "\n§ISpecial Effects:§!$TABBED_NEW_LINE$ - Per §IDistrict§!: §G+§![xhk_worldark_deepsleep_getNumCryo] ['concept_job_deep_sleep', $mod_job_ark_deep_sleep_add$], only while §I$planet_deep_sleep$§! is active.[xhk_worldark_deepsleep_getLevelScaling]"
-  district_xhk_worldark_deep_sleep_effect_scaling:99 "$TABBED_NEW_LINE$ - Gains §G+$@xhk_worldark_deep_sleep_jobs_per_level|0$§! more at §I$xhk_pc_worldark$ Levels§! §H3§!, §H5§!, §H7§! and §H9§!."
-  district_xhk_worldark_deep_sleep_total:99 "§IFrom Districts:§!$TABBED_NEW_LINE$ - ['concept_job_deep_sleep', $mod_job_ark_deep_sleep_add$]: §G+[xhk_worldark_GetDeepSleepJobsTotal]§! while §I$planet_deep_sleep$§! is active"
-  district_xhk_worldark_deep_sleep_warning:99 "§RWarning:§! All ['concept_job_deep_sleep', $mod_job_ark_deep_sleep_add$] from districts will be §Rremoved§! once §I$planet_deep_sleep$§! expires."
-  district_xhk_worldark_deep_sleep_effect_9:99 "§G1500§!"
-  district_xhk_worldark_deep_sleep_effect_7:99 "§G1250§!"
-  district_xhk_worldark_deep_sleep_effect_5:99 "§G1000§!"
-  district_xhk_worldark_deep_sleep_effect_3:99 "§G750§!"
-  district_xhk_worldark_deep_sleep_effect_d:99 "§G500§!"
-  
-  ##################################################################
-  # Util Bay
-  ##################################################################
-  
-  district_xhk_worldark_utilbay:99 "Utility Bay"
-  district_xhk_worldark_utilbay_plural:99 "Utility Bays"
-  district_xhk_worldark_utilbay_desc:99 "Large bays that are relatively close to most areas on the $xhk_pc_worldark$. Makes for a natural crossroads between sections."
-  flavor_xhk_worldark_utilbay_name:99 "Auxiliary Complex"
-  
-  #########################################################################################################################################################################
-  # ZONES
-  #########################################################################################################################################################################
-  
-  zone_xhk_unavailable_tier3:99 "£arkship£§Y$xhk_worldark_tier_3$§! Upgrade"
-  zone_xhk_unavailable_tier6:99 "£arkship£§Y$xhk_worldark_tier_6$§! Upgrade"
-  
-  zone_xhk_worldark_urban:99 "Deck Expansion"
-  zone_xhk_worldark_urban_desc:99 "A labyrinth of housing units, integrated into the decks for maximum space efficiency."
-  
-  zone_xhk_worldark_foundry:99 "$zone_foundry$"
-  zone_xhk_worldark_foundry_desc:99 "$zone_foundry_desc$"
-  
-  zone_xhk_worldark_voidforge:99 "$zone_ark_military_eco$"
-  zone_xhk_worldark_voidforge_desc:99 "$zone_ark_military_eco_desc$"
-  
-  zone_xhk_worldark_factory:99 "$zone_factory$"
-  zone_xhk_worldark_factory_desc:99 "$zone_factory_desc$"
-  
-  zone_xhk_worldark_infiltration:99 "Obscura Manufactorum"
-  zone_xhk_worldark_infiltration_desc:99 "Workshops that turn out forged papers, bugged goods, and software with backdoors alongside their usual wares."
-  zone_xhk_worldark_infiltration_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetArtisanPlural]: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$ and §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$"
-  zone_xhk_worldark_infiltration_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationBonus]%§!"
-  
-  zone_xhk_worldark_propaganda:99 "Propaganda Mills"
-  zone_xhk_worldark_propaganda_desc:99 "Workshops that stamp the state's message onto every product, poster, and broadcast leaving the line, in subtle or blatant ways."
-  zone_xhk_worldark_propaganda_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetArtisanPlural]: §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
-  zone_xhk_worldark_propaganda_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationBonus]%§!"
-  
-  zone_xhk_worldark_infiltration_propaganda:99 "Subversion Works"
-  zone_xhk_worldark_infiltration_propaganda_desc:99 "Workshops whose wares carry both the state's message and a hidden payload of backdoors."
-  zone_xhk_worldark_infiltration_propaganda_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetArtisanPlural]: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$, §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$, and §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
-  zone_xhk_worldark_infiltration_propaganda_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationBonus]%§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationBonus]%§!"
-  
-  zone_xhk_worldark_trade:99 "$zone_trade$"
-  zone_xhk_worldark_trade_desc:99 "$zone_trade_desc$"
-  
-  zone_xhk_worldark_waylogi:99 "$zone_ark_waystation_trade$"
-  zone_xhk_worldark_waylogi_desc:99 "$zone_ark_waystation_trade_desc$"
-  
-  zone_xhk_worldark_generator:99 "$zone_energy$"
-  zone_xhk_worldark_generator_desc:99 "$zone_energy_desc$"
-  
-  zone_xhk_worldark_reactspeed:99 "$zone_ark_engine_bypass$"
-  zone_xhk_worldark_reactspeed_desc:99 "$zone_ark_engine_bypass_desc$"
-  zone_xhk_worldark_reactspeed_penrose:99 "$xhk_worldark_penrose_speed_subtitle$"
-  zone_xhk_worldark_reactspeed_penrose_desc:99 "$district_xhk_worldark_penrose_speed_desc$"
-  
-  zone_xhk_worldark_reactshield:99 "$zone_ark_shield_overloader$"
-  zone_xhk_worldark_reactshield_desc:99 "$zone_ark_shield_overloader_desc$"
-  zone_xhk_worldark_reactshield_penrose:99 "$xhk_worldark_penrose_shield_subtitle$"
-  zone_xhk_worldark_reactshield_penrose_desc:99 "$district_xhk_worldark_penrose_shield_desc$"
-  
-  zone_xhk_worldark_mining:99 "Extraction Siphons"
-  zone_xhk_worldark_mining_desc:99 "$zone_ark_harvest_desc$"
-  
-  zone_xhk_worldark_survey:99 "Survey Arrays"
-  zone_xhk_worldark_survey_desc:99 "Sensor arrays replace expanded harvesting equipment, amplifying our ability to search the unknown."
-  zone_xhk_worldark_survey_decompressor:99 "Tachyon Resonators"
-  zone_xhk_worldark_survey_decompressor_desc:99 "$zone_xhk_worldark_survey_desc$"
-  zone_xhk_worldark_survey_tt:"§ISpecial Effect:§!\n- Per §Y100§! [GetHarvester] jobs: §G+$@xhk_worldark_survey_bonus_per_100|%1$§! $MOD_SHIP_ANOMALY_RESEARCH_SPEED$ and §G+$@xhk_worldark_survey_bonus_per_100|%1$§! $xhk_pc_worldark$ $MOD_SHIP_SCIENCE_SURVEY_SPEED$"
-  zone_xhk_worldark_survey_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - Empire $MOD_SHIP_ANOMALY_RESEARCH_SPEED$: §G+[xhk_worldark_GetSurveyBonus]%§!$TABBED_NEW_LINE$ - $xhk_pc_worldark$ $MOD_SHIP_SCIENCE_SURVEY_SPEED$: §G+[xhk_worldark_GetSurveyBonus]%§!"
-  
-  zone_xhk_worldark_farming:99 "Expanded Hydroponics"
-  zone_xhk_worldark_farming_desc:99 "$zone_ark_food_desc$"
-  
-  zone_xhk_worldark_vivarium:99 "Biosphere Holds"
-  zone_xhk_worldark_vivarium_desc:99 "Climate-sealed habitat decks raise crops alongside captive space fauna, kept alive by large amounts of tender care."
-  zone_xhk_worldark_vivarium_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_COUNTRY_VIVARIUM_MAX_CAPACITY_ADD$: §G+[xhk_worldark_GetVivariumCapacity]§!"
-  
-  zone_xhk_worldark_unity:99 "$zone_unity$"
-  zone_xhk_worldark_unity_desc:99 "$zone_unity_desc$"
-  
-  zone_xhk_worldark_spiritualist:99 "$zone_unity_spiritualist$"
-  zone_xhk_worldark_spiritualist_desc:99 "$zone_unity_spiritualist_desc$"
-  
-  zone_xhk_worldark_servitor:99 "$zone_unity_bio_trophy$"
-  zone_xhk_worldark_servitor_desc:99 "$zone_unity_bio_trophy_desc$"
-  
-  zone_xhk_worldark_museum_gestalt:99 "Memory Vaults"
-  zone_xhk_worldark_museum_gestalt_desc:99 "Sealed vaults deep within the hull where every specimen we have gathered is preserved and studied, each detail woven into our collective memory."
-  zone_xhk_worldark_museum_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! [GetBureaucratPlural]: §G+$@xhk_worldark_museum_gestalt_specimen_per_100|%2$§! $mod_specimens_produces_mult$"
-  zone_xhk_worldark_museum_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumGestaltSpecimenBonus]%§!"
-  
-  zone_xhk_worldark_museum_servitor:99 "Heritage Galleries"
-  zone_xhk_worldark_museum_servitor_desc:99 "Galleries where our cherished organics may marvel at the specimens gathered from the galaxy, each exhibit kept in perfect condition."
-  zone_xhk_worldark_museum_servitor_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumServitorSpecimenBonus]%§!"
-  
-  zone_xhk_worldark_research:99 "$zone_research$"
-  zone_xhk_worldark_research_desc:99 "$zone_research_desc$"
-  
-  zone_xhk_worldark_physics:99 "$zone_research_physics$"
-  zone_xhk_worldark_physics_desc:99 "$zone_research_physics_desc$"
-  
-  zone_xhk_worldark_society:99 "$zone_research_society$"
-  zone_xhk_worldark_society_desc:99 "$zone_research_society_desc$"
-  
-  zone_xhk_worldark_engineering:99 "$zone_research_engineering$"
-  zone_xhk_worldark_engineering_desc:99 "$zone_research_engineering_desc$"
-  
-  zone_xhk_worldark_amenities:99 "$zone_resort$"
-  zone_xhk_worldark_amenities_desc:99 "$zone_resort_desc$"
-  
-  zone_xhk_worldark_amenities_dystopian:99 "Elite Resorts"
-  zone_xhk_worldark_amenities_dystopian_desc:99 "A place for the deserving to unwind and relax, surrounded by the opulence befitting their station."
-  
-  zone_xhk_worldark_museum:99 "Exhibition Halls"
-  zone_xhk_worldark_museum_desc:99 "Vast galleries display the wonders gathered on our travels, with guides and performers bringing each specimen's story to life."
-  zone_xhk_worldark_museum_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_entertainer_plural$: §G+$@xhk_worldark_museum_specimen_per_100|%1$§! $mod_specimens_produces_mult$"
-  zone_xhk_worldark_museum_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumSpecimenBonus]%§!"
-  
-  zone_xhk_worldark_museum_dystopian:99 "Private Collections"
-  zone_xhk_worldark_museum_dystopian_desc:99 "The finest specimens in the galaxy, curated for the eyes of those who have earned the privilege."
-  zone_xhk_worldark_museum_dystopian_dtt:99 "\n§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_specimens_produces_mult$: §G+[xhk_worldark_GetMuseumDystopianSpecimenBonus]%§!"
-  
-  zone_xhk_worldark_enforcer:99 "Enforcement Centers"
-  zone_xhk_worldark_enforcer_desc:99 "Extra enforcement stations scattered around the $xhk_pc_worldark$ to enforce discipline."
-  
-  zone_xhk_worldark_infiltration_gestalt:99 "Espionage Nodes"
-  zone_xhk_worldark_infiltration_gestalt_desc:99 "Dedicated nodes created to study deviancy reduction protocols, and offensive espionage techniques."
-  zone_xhk_worldark_infiltration_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_patrol_drone_plural$: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$ and §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$"
-  zone_xhk_worldark_infiltration_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!"
-  
-  zone_xhk_worldark_propaganda_gestalt:99 "Indoctrination Relays"
-  zone_xhk_worldark_propaganda_gestalt_desc:99 "Relay stations that project our Will far beyond our hull."
-  zone_xhk_worldark_propaganda_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_patrol_drone_plural$: §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
-  zone_xhk_worldark_propaganda_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!"
-  
-  zone_xhk_worldark_infiltration_propaganda_gestalt:99 "Dissonance Arrays"
-  zone_xhk_worldark_infiltration_propaganda_gestalt_desc:99 "Propaganda arrays that seed dissonance in foreign networks, unravelling their certainty so our Will may take root in what remains."
-  zone_xhk_worldark_infiltration_propaganda_gestalt_tt:99 "§ISpecial Effect:§!\n- Per §Y100§! $job_patrol_drone_plural$: §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_SPY_NETWORK_DAILY_VALUE_ADD$, §G+$@xhk_worldark_infiltration_per_100|%1$§! $MOD_ESPIONAGE_OPERATION_SPEED_MULT$, and §G+$@xhk_worldark_infiltration_per_100|%1$§! $mod_colony_ideological_reach_mult$"
-  zone_xhk_worldark_infiltration_propaganda_gestalt_dtt:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - $MOD_SPY_NETWORK_DAILY_VALUE_ADD$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!$TABBED_NEW_LINE$ - $MOD_ESPIONAGE_OPERATION_SPEED_MULT$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetInfiltrationGestaltBonus]%§!"
-  
-  zone_xhk_worldark_refinery:99 "Resource Crucible"
-  zone_xhk_worldark_refinery_desc:99 "Advanced additions to the refinery allow us to produce more with less."
-  
   zone_xhk_worldark_ordinance_naval:99 "$zone_ark_shipwright$"
   zone_xhk_worldark_ordinance_naval_desc:99 "$zone_ark_shipwright_desc$"
   
@@ -472,14 +408,54 @@
   zone_xhk_worldark_ordinance_full_batteries:99 "Massed Armaments"
   zone_xhk_worldark_ordinance_full_batteries_desc:99 "A specific focus on one weapon type results in potential deficiencies, instead focus on a holistic weapon loadout, at the cost of more resources."
   
+  ##################################################################
+  # Supertensiles
+  ##################################################################
+  
+  district_xhk_worldark_supertensiles:99 "Molecular Fabricator"
+  district_xhk_worldark_supertensiles_plural:99 "Molecular Fabricators"
+  district_xhk_worldark_supertensiles_desc:99 "Molecular synthesis arrays fill these decks, producing the highly specialized materials required for large-scale orbital construction projects."
+  
+  flavor_xhk_worldark_supertensiles_name:99 "Megaconstruction Nexus"
+  
   zone_xhk_worldark_supertensiles:99 "$flavor_xhk_worldark_supertensiles_name$"
   zone_xhk_worldark_supertensiles_desc:99 "$building_giga_megaworkshop_hub_desc$"
+  
+  ##################################################################
+  # Dark Matter
+  ##################################################################
+  
+  district_xhk_worldark_darkmatter:99 "Dark Matter Trawler"
+  district_xhk_worldark_darkmatter_plural:99 "Dark Matter Trawlers"
+  district_xhk_worldark_darkmatter_desc:99 "Creating special monofilament nets and having them trail behind the $xhk_pc_worldark$ allows for the collection of trace amounts of $sr_dark_matter$."
+  
+  flavor_xhk_worldark_darkmatter_name:99 "Non-Baryonic Sieve"
   
   zone_xhk_worldark_darkmatter:99 "$flavor_xhk_worldark_darkmatter_name$"
   zone_xhk_worldark_darkmatter_desc:99 "$district_xhk_worldark_darkmatter_desc$"
   
+  ##################################################################
+  # Negative Mass
+  ##################################################################
+  
+  district_xhk_worldark_negativemass:99 "Negative Mass Lattice"
+  district_xhk_worldark_negativemass_plural:99 "Negative Mass Lattices"
+  district_xhk_worldark_negativemass_desc:99 "$building_negative_mass_factory_2_desc$"
+  
+  flavor_xhk_worldark_negativemass_name:99 "Transmutation Array"
+  
   zone_xhk_worldark_negativemass:99 "$flavor_xhk_worldark_negativemass_name$"
   zone_xhk_worldark_negativemass_desc:99 "$district_xhk_worldark_negativemass_desc$"
+  
+  ##################################################################
+  # Sentient Metal
+  ##################################################################
+  
+  district_xhk_worldark_sentientmetal:99 "Assimilator Field"
+  district_xhk_worldark_sentientmetal_plural:99 "Assimilator Fields"
+  district_xhk_worldark_sentientmetal_desc:99 "$building_ehof_sm_forge_1_desc$"
+  
+  flavor_xhk_worldark_sentientmetal_name:99 "Cultivation Furnaces"
   
   zone_xhk_worldark_sentientmetal:99 "$flavor_xhk_worldark_sentientmetal_name$"
   zone_xhk_worldark_sentientmetal_desc:99 "$district_xhk_worldark_sentientmetal_desc$"
@@ -487,13 +463,72 @@
   zone_xhk_worldark_sentientmetal_hull:99 "Living Bulkheads"
   zone_xhk_worldark_sentientmetal_hull_desc:99 "Living metal is integrated straight into the ark's outer plating, where it slowly knits itself into the hull and increases its durability."
   
+  ##################################################################
+  # Storage
+  ##################################################################
+  
+  district_xhk_worldark_storage:99 "Storage Hold"
+  district_xhk_worldark_storage_plural:99 "Storage Holds"
+  district_xhk_worldark_storage_desc:99 "A large storage complex that would take up the size of a city on a terrestrial planet."
+  district_xhk_worldark_storage_effect:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - Resource Storage Capacity: §G+[xhk_worldark_GetStorageResourceMax]§!$TABBED_NEW_LINE$ - $mod_situation_nomad_economy_max_progress_add$: §G+[xhk_worldark_GetStorageNomadReserves]§![xhk_worldark_GetStorageMinorArtifactsLine]"
+  district_xhk_worldark_storage_effect_artifacts:99 "$TABBED_NEW_LINE$ - $mod_country_resource_max_minor_artifacts_add$: §G+[xhk_worldark_GetStorageMinorArtifacts]§!"
+  
+  flavor_xhk_worldark_storage_name:99 "Deep Warehouses"
+  
   zone_xhk_worldark_storage:99 "$district_xhk_worldark_storage$"
   zone_xhk_worldark_storage_desc:99 "$district_xhk_worldark_storage_desc$"
+  
+  ##################################################################
+  # MBRAIN
+  ##################################################################
+  
+  district_xhk_worldark_mbrain:99 "Matrioshka Brain Node"
+  district_xhk_worldark_mbrain_plural:99 "Matrioshka Brain Nodes"
+  district_xhk_worldark_mbrain_desc:99 "As our $xhk_pc_worldark$ is larger than a standard $pc_ark$, extra computational capacity can simply be built into the hull."
+  district_xhk_worldark_mbrain_effect:99 "§IFrom Zone:§!$TABBED_NEW_LINE$ - Max ['building:building_giga_matrioshka_brain_uplink'] Buildings: §G+[xhk_worldark_GetMbrainUplinks]§!$TABBED_NEW_LINE$ - Grants §G+1§! per §Y8§! Districts"
+  
+  flavor_xhk_worldark_mbrain_name:99 "Neural Hypernetwork"
+  
+  zone_xhk_worldark_mbrain:99 "$flavor_xhk_worldark_mbrain_name$"
+  zone_xhk_worldark_mbrain_desc:99 "$district_xhk_worldark_mbrain_desc$"
+  
+  ##################################################################
+  # DEEP SLEEP
+  ##################################################################
+  
+  district_xhk_worldark_deep_sleep:99 "Cryogenic Bay"
+  district_xhk_worldark_deep_sleep_plural:99 "Cryogenic Bays"
+  district_xhk_worldark_deep_sleep_desc:99 "Rows and rows of hibernation facilities which allow us to put a portion of our population to sleep."
+  district_xhk_worldark_deep_sleep_effect:99 "\n§ISpecial Effects:§!$TABBED_NEW_LINE$ - Per §IDistrict§!: §G+§![xhk_worldark_deepsleep_getNumCryo] ['concept_job_deep_sleep', $mod_job_ark_deep_sleep_add$], only while §I$planet_deep_sleep$§! is active.[xhk_worldark_deepsleep_getLevelScaling]"
+  district_xhk_worldark_deep_sleep_effect_scaling:99 "$TABBED_NEW_LINE$ - Gains §G+$@xhk_worldark_deep_sleep_jobs_per_level|0$§! more at §I$xhk_pc_worldark$ Levels§! §H3§!, §H5§!, §H7§! and §H9§!."
+  district_xhk_worldark_deep_sleep_total:99 "§IFrom Districts:§!$TABBED_NEW_LINE$ - ['concept_job_deep_sleep', $mod_job_ark_deep_sleep_add$]: §G+[xhk_worldark_GetDeepSleepJobsTotal]§! while §I$planet_deep_sleep$§! is active"
+  district_xhk_worldark_deep_sleep_warning:99 "§RWarning:§! All ['concept_job_deep_sleep', $mod_job_ark_deep_sleep_add$] from districts will be §Rremoved§! once §I$planet_deep_sleep$§! expires."
+  district_xhk_worldark_deep_sleep_effect_9:99 "§G1500§!"
+  district_xhk_worldark_deep_sleep_effect_7:99 "§G1250§!"
+  district_xhk_worldark_deep_sleep_effect_5:99 "§G1000§!"
+  district_xhk_worldark_deep_sleep_effect_3:99 "§G750§!"
+  district_xhk_worldark_deep_sleep_effect_d:99 "§G500§!"
+  
+  flavor_xhk_worldark_deep_sleep_name:99 "Hibernation Zones"
   
   zone_xhk_worldark_deep_sleep:99 "Hibernation Pods"
   zone_xhk_worldark_deep_sleep_desc:99 "Extensions to the original cryogenic pods, these allow us to put more beings into hibernation if necessary."
   
-  zone_xhk_worldark_utilbay:99 "$district_xhk_worldark_utilbay$"
+  ##################################################################
+  # Util Bay
+  ##################################################################
+  
+  district_xhk_worldark_utilbay:99 "Utility Bay"
+  district_xhk_worldark_utilbay_plural:99 "Utility Bays"
+  district_xhk_worldark_utilbay_desc:99 "Large bays that can be retooled to do a variety of things. A bit expensive to expand due to their scattered locations throughout the vessel."
+  district_xhk_worldark_utilbay_dtt:99 "Gains §G1 Building Slot§! per §Y2§! $district_xhk_worldark_utilbay_plural$, up to §G6§!."
+  district_xhk_worldark_utilbay_warning_dtt:99 "\n§RA single $district_xhk_worldark_utilbay$ provides no Building Slots. Build at least 2.§!"
+  
+  flavor_xhk_worldark_utilbay_name:99 "Scattered Bays"
+  flavor_xhk_worldark_utilbay_name_2:99 "Junction Hub"
+  flavor_xhk_worldark_utilbay_name_3:99 "Auxiliary Nexus"
+  
+  zone_xhk_worldark_utilbay:99 "$flavor_xhk_worldark_utilbay_name_3$"
   zone_xhk_worldark_utilbay_desc:99 "$district_xhk_worldark_utilbay_desc$"
   
   #########################################################################################################################################################################

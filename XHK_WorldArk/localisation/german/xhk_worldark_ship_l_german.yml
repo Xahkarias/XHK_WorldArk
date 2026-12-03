@@ -84,6 +84,31 @@
   XHK_TOAST_CONSUME_HABITAT_COMPLETE_DESC:99 "The §Y$FLEET$§! has expanded its size by dismantling an $pc_habitat$."
   
   ##############################################
+  # ARTIFACT HARVEST
+  xhk_worldark_eat_artifact:99 "Extract Artifacts"
+  xhk_worldark_eat_artifact_desc:99 "§LThe $xhk_pc_worldark$ can strip the ancient artifacts from a world and stow them in its own vaults.§!"
+  xhk_worldark_eat_artifact_effect:99 "$XHK_EAT_ARTIFACT_EFFECTS_HEADER$ $xhk_worldark_eat_artifact_base_effect$ $xhk_worldark_eat_artifact_planet_effect$"
+  XHK_EAT_ARTIFACT_EFFECTS_HEADER:99 "§E£arkship£§!§Y$xhk_worldark_eat_artifact$§! Effects:"
+  xhk_worldark_eat_artifact_base_effect:99 "$TABBED_NEW_LINE$- §Y$d_xhk_worldark_artifact_pile$§! on the §I$xhk_pc_worldark$§!: §G+0.2§! £minor_artifacts£ $minor_artifacts$ per extraction"
+  xhk_worldark_eat_artifact_planet_effect:99 "$DOUBLE_NEW_LINE$ $PLANET_EFFECTS_HEADER$ $TABBED_NEW_LINE$- §Y$xhk_worldark_eat_artifact_extracted$§! modifier added: $TABBED_NEW_LINE$$t$ §R-50%§! £minor_artifacts£ $minor_artifacts$ from deposits $TABBED_NEW_LINE$- Opinion of the system owner: §R-100§!"
+  xhk_worldark_eat_artifact_ship_button:99 "$xhk_worldark_eat_artifact_effect$\n\n$xhk_worldark_eat_artifact_desc$"
+  xhk_worldark_eat_artifact_activity_key:99 "Extracting Artifacts"
+  xhk_worldark_eat_artifact_progress_activity_key:99 "Extracting Artifacts (§Y$PROGRESS$%§!)"
+  xhk_worldark_eat_artifact_required_progress_key:99 "£time£ 180 §WDays§!"
+  xhk_worldark_eat_artifact_tier_fail_tt:99 "$TRIGGER_FAIL$Requires §H$xhk_worldark_tier_7$§! or higher"
+  xhk_worldark_eat_artifact_no_relics_fail_tt:99 "$TRIGGER_FAIL$Target has no §HMinor Artifacts§! deposit"
+  xhk_worldark_eat_artifact_already_fail_tt:99 "$TRIGGER_FAIL$Target's artifacts have already been §Hplundered§!"
+  
+  XHK_TOAST_EAT_ARTIFACT_COMPLETE_TITLE:99 "Artifacts Plundered"
+  XHK_TOAST_EAT_ARTIFACT_COMPLETE_DESC:99 "The §Y$FLEET$§! has stowed the ancient relics of §Y$TARGET_PLANET$§!."
+  
+  xhk_worldark_eat_artifact_extracted:99 "Artifacts Plundered"
+  xhk_worldark_eat_artifact_extracted_desc:99 "Most of the ancient artifacts on this world have been carted off by a $xhk_pc_worldark$."
+  d_xhk_worldark_artifact_pile:99 "Artifact Reserve"
+  d_xhk_worldark_artifact_pile_desc:99 "Vaults of ancient relics taken from across the galaxy."
+  opinion_xhk_worldark_eat_artifact:99 "Plundered Relics"
+  
+  ##############################################
   # PLANET KILLER
   xhk_pk_world_cracker_activity_key:99 "Firing $PLANET_KILLER_CRACKER$"
   xhk_pk_world_cracker:99 "Integrated $PLANET_KILLER_CRACKER$"
@@ -303,6 +328,31 @@
   XHK_ARKSHIP_CORESPINAL_ANTISYSTEM_SET_DESC:99 "$xhk_worldark_corespinal_antisystem_desc$"
   xhk_tech_worldark_corespinal_antisystem:99 "$xhk_worldark_corespinal_antisystem$"
   xhk_tech_worldark_corespinal_antisystem_desc:99 "$xhk_worldark_corespinal_antisystem_desc$"
+  
+  sm_xhk_worldark_corespinal_psionic:99 "Lemegeton Dread Projector"
+  sm_xhk_worldark_corespinal_psionic_desc:99 "A choir of telepaths is connected into a lens the size of a city. When it fires, it does not burn its target so much as unmake the minds of everyone aboard."
+  xhk_worldark_corespinal_psionic:99 "$sm_xhk_worldark_corespinal_psionic$"
+  xhk_worldark_corespinal_psionic_desc:99 "$sm_xhk_worldark_corespinal_psionic_desc$"
+  xhk_worldark_corespinal_psionic_tt:99 "\n$ARKSHIP_COMPONENTS$\n$t$$ADDS_ARKSHIP_T_SLOTS$\n$t$This Spinal Mount is equipped with a §Y$XHK_ARKSHIP_CORESPINAL_PSIONIC_WEAPON$§!.\n\n§ICombat Effect:§!\nArcs to §G10§! nearby hostile ships after each hit and has a chance to §YTerrify§! its primary target.\n\n§IAura:§! Enemy ships nearby suffer §R-50%§! Shield and Armor Hardening and §R-5%§! Fire Rate."
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_WEAPON:99 "$sm_xhk_worldark_corespinal_psionic$"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_SET:99 "$sm_xhk_worldark_corespinal_psionic$"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_SET_DESC:99 "$sm_xhk_worldark_corespinal_psionic_desc$"
+  xhk_tech_worldark_corespinal_psionic:99 "$sm_xhk_worldark_corespinal_psionic$"
+  xhk_tech_worldark_corespinal_psionic_desc:99 "$sm_xhk_worldark_corespinal_psionic_desc$"
+  AURA_XHK_LEMEGETON_DREAD:99 "Lemegeton Dread Field"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_AURA:99 "$AURA_XHK_LEMEGETON_DREAD$"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_AURA_DESC:99 "$sm_xhk_worldark_corespinal_psionic_desc$"
+  aura_xhk_lemegeton_dread:99 "$aura_category_offensive$"
+  
+  # No-DLC
+  sm_xhk_worldark_corespinal_psionic_nodlc:99 "$sm_xhk_worldark_corespinal_psionic$"
+  sm_xhk_worldark_corespinal_psionic_nodlc_desc:99 "$sm_xhk_worldark_corespinal_psionic_desc$"
+  xhk_worldark_corespinal_psionic_nodlc_tt:99 "\n$ARKSHIP_COMPONENTS$\n$t$$ADDS_ARKSHIP_T_SLOTS$\n$t$This Spinal Mount is equipped with a §Y$XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_WEAPON$§!.\n\n§ICombat Effect:§!\nArcs to §G10§! nearby hostile ships after each hit.\n\n§IAura:§! Enemy ships nearby suffer §R-50%§! Shield and Armor Hardening and §R-5%§! Fire Rate."
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_WEAPON:99 "$XHK_ARKSHIP_CORESPINAL_PSIONIC_WEAPON$"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_SET:99 "$XHK_ARKSHIP_CORESPINAL_PSIONIC_SET$"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_SET_DESC:99 "$XHK_ARKSHIP_CORESPINAL_PSIONIC_SET_DESC$"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_AURA:99 "$XHK_ARKSHIP_CORESPINAL_PSIONIC_AURA$"
+  XHK_ARKSHIP_CORESPINAL_PSIONIC_NODLC_AURA_DESC:99 "$XHK_ARKSHIP_CORESPINAL_PSIONIC_AURA_DESC$"
   
   sm_xhk_worldark_corespinal_shipyard:99 "Daedalus Megascale Fabricator"
   sm_xhk_worldark_corespinal_shipyard_desc:99 "A massive shipyard brimming with construction nodes and forges, able to produce vast fleets, or singular massive warships."
