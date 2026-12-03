@@ -2664,25 +2664,32 @@ zone_xhk_worldark_deep_sleep = {
 ###########################################################
 zone_xhk_worldark_utilbay = {
 	icon = GFX_zone_xhk_worldark_utilbay
-	inline_script = {
-		script = xhk_worldark/zones/zone_common
-		NUM_BUILDINGS = 3
-		UNLOCK = ""
-		POTENTIAL = ""
+	base_buildtime = @zone_buildtime
+	potential = { # planet scope
+		is_planet_class = xhk_pc_worldark
 	}
 
-	triggered_district_planet_modifier = {
-		potential = {
-			owner? = { is_gestalt = no}
-		}
-		job_clerk_add = 400
+	unlock = { # planet scope
+		is_planet_class = xhk_pc_worldark
 	}
-	triggered_district_planet_modifier = {
-		potential = {
-			owner? = { is_gestalt = yes }
+
+	resources = {
+		category = planet_zones
+		cost = {
+			alloys = 500
 		}
-		job_evaluator_add = 200
-		job_technician_drone_add = 200
+	}
+
+	max_buildings = 6
+	districts_per_building = 2.0
+
+	# cosmetic tooltip only
+	district_planet_modifier = {
+		zone_building_slots_add = 0.5
+	}
+
+	inline_script = {
+		script = zones/shared_city_non_urban_zone_modifiers
 	}
 
 	included_buildings = {

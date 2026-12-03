@@ -284,7 +284,7 @@
  # UTILITY BAY
  xhk_worldark_docs_districts_desc_utilbay: "$xhk_worldark_docs_districts_district_utilbay$$xhk_worldark_docs_districts_zone_utilbay$"
  xhk_worldark_docs_districts_district_utilbay: "\n£housing£§H$district_xhk_worldark_utilbay$§!: Provides extra §GUnlocked Building Slots§!."
- xhk_worldark_docs_districts_zone_utilbay: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_utilbay$§!: Adds §G3 Building Slots§! that can hold almost any building."
+ xhk_worldark_docs_districts_zone_utilbay: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_utilbay$§!: Adds §G1 Building Slot§! per §Y2§! districts, up to §G6§!. Can hold almost any building."
 
  ##########
  # CIVIC UNLOCKED

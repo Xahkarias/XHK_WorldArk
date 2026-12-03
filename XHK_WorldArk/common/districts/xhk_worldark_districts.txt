@@ -1826,10 +1826,11 @@ district_xhk_worldark_utilbay = {
 	base_buildtime = @xhk_base_buildtime
 	icon = district_xhk_worldark_utilbay
 	gridbox = district_arcology_fortress
+	custom_gui = xhk_worldark_planet_district_entry_utilbay
 	is_uncapped = {
 		always = no
 	}
-	base_cap_amount = 1
+	base_cap_amount = 12
 	overlay_icon = GFX_district_housing
 
 	zone_slots = {
@@ -1852,14 +1853,39 @@ district_xhk_worldark_utilbay = {
 	resources = {
 		category = planet_districts
 		cost = {
-			alloys = @xhk_district_base_cost
+			alloys = 750
 		}
 		upkeep = {
-			energy = 1
+			energy = 2
 		}
 	}
 
-	triggered_name = {
-		text = flavor_xhk_worldark_utilbay_name
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_gestalt = no}
+		}
+		job_clerk_add = 50
+	}
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_gestalt = yes }
+		}
+		job_technician_drone_add = 50
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = district_xhk_worldark_utilbay_dtt
+	}
+	triggered_desc = {
+		trigger = {
+			num_districts = { type = district_xhk_worldark_utilbay value < 2 }
+		}
+		text = district_xhk_worldark_utilbay_warning_dtt
+	}
+
+	inline_script = {
+		script = xhk_worldark/districts/district_utilbay_triggered_name
 	}
 }

@@ -520,11 +520,15 @@
 
  district_xhk_worldark_utilbay: "Utility Bay"
  district_xhk_worldark_utilbay_plural: "Utility Bays"
- district_xhk_worldark_utilbay_desc: "Large bays that are relatively close to most areas on the $xhk_pc_worldark$. Makes for a natural crossroads between sections."
+ district_xhk_worldark_utilbay_desc: "Large bays that can be retooled to do a variety of things. A bit expensive to expand due to their scattered locations throughout the vessel."
+ district_xhk_worldark_utilbay_dtt: "Gains §G1 Building Slot§! per §Y2§! $district_xhk_worldark_utilbay_plural$, up to §G6§!."
+ district_xhk_worldark_utilbay_warning_dtt: "\n§RA single $district_xhk_worldark_utilbay$ provides no Building Slots. Build at least 2.§!"
 
- flavor_xhk_worldark_utilbay_name: "Auxiliary Complex"
+ flavor_xhk_worldark_utilbay_name: "Scattered Bays"
+ flavor_xhk_worldark_utilbay_name_2: "Junction Hub"
+ flavor_xhk_worldark_utilbay_name_3: "Auxiliary Nexus"
 
- zone_xhk_worldark_utilbay: "$district_xhk_worldark_utilbay$"
+ zone_xhk_worldark_utilbay: "$flavor_xhk_worldark_utilbay_name_3$"
  zone_xhk_worldark_utilbay_desc: "$district_xhk_worldark_utilbay_desc$"
 
  #########################################################################################################################################################################
