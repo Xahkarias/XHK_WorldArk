@@ -340,6 +340,20 @@ xhk_worldark_survey_speed_display = {
 	mult = 100
 }
 
+# UTILITY BAY
+# literally just for cosmetic
+xhk_worldark_utilbay_building_slots = {
+	base = 0
+	complex_trigger_modifier = {
+		trigger = num_districts
+		parameters = {
+			type = district_xhk_worldark_utilbay
+		}
+		mode = add
+	}
+	divide = 2
+}
+
 ##### COMPENSATION
 # Militia Conscription
 xhk_worldark_compensation_militia_hull = {
@@ -349,3 +363,5 @@ xhk_worldark_compensation_militia_hull = {
 	mult = owner.modifier:tenet_militia_conscription_arkship_hull_modifier
 	mult = 0.95
 }
+
+
