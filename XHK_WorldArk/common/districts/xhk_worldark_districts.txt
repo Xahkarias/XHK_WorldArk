@@ -1831,7 +1831,7 @@ district_xhk_worldark_utilbay = {
 		always = no
 	}
 	base_cap_amount = 12
-	overlay_icon = GFX_district_housing
+	overlay_icon = GFX_xhk_worldark_utilbay_spec
 
 	zone_slots = {
 		slot_xhk_worldark_utilbay

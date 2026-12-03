@@ -12,7 +12,7 @@ spriteTypes = {
     spriteType = {
         name = GFX_xhk_district_resources_sprite_sheet
         textureFile = gfx/interface/icons/resources/xhk_worldark_district_resources.dds
-        noOfFrames = 7
+        noOfFrames = 8
     }
     spriteType = { # not used, we use the gigas one
         name = GFX_xhk_worldark_dark_matter_spec
@@ -49,6 +49,11 @@ spriteTypes = {
 		name = GFX_xhk_worldark_specimen_spec
 		sprite_sheet_sprite_type = GFX_xhk_district_resources_sprite_sheet
 		default_frame = 7
+	}
+	spriteType = {
+		name = GFX_xhk_worldark_utilbay_spec
+		sprite_sheet_sprite_type = GFX_xhk_district_resources_sprite_sheet
+		default_frame = 8
 	}
 
 
