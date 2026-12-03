@@ -283,7 +283,7 @@
   
   # UTILITY BAY
   xhk_worldark_docs_districts_desc_utilbay:99 "$xhk_worldark_docs_districts_district_utilbay$$xhk_worldark_docs_districts_zone_utilbay$"
-  xhk_worldark_docs_districts_district_utilbay:99 "\n£housing£§H$district_xhk_worldark_utilbay$§!: Provides extra §GUnlocked Building Slots§!."
+  xhk_worldark_docs_districts_district_utilbay:99 "\n£mod_planet_max_buildings_add£§H$district_xhk_worldark_utilbay$§!: Provides extra §GUnlocked Building Slots§!."
   xhk_worldark_docs_districts_zone_utilbay:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_utilbay$§!: Adds §G1 Building Slot§! per §Y2§! districts, up to §G6§!. Can hold almost any building."
   
   ##########
