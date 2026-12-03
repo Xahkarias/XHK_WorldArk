@@ -5,7 +5,11 @@ icon_frame = 1
 power = 0
 component_set = "$COMPONENT_SET$"
 prerequisites = { "xhk_tech_worldark_corespinal_psionic" }
-potential = { xhk_worldark_has_corespinal = yes }
+potential = {
+	xhk_worldark_has_corespinal = yes
+	from = { has_shroud_dlc = $DLC$ }
+}
+show_tech_unlock_if = { has_shroud_dlc = $DLC$ }
 
 hostile_aura = {
 	name = "aura_xhk_lemegeton_dread"

@@ -9,7 +9,11 @@ component_set = "$COMPONENT_SET$"
 projectile_gfx = "psionic_arc_emitter"
 prerequisites = { "xhk_tech_worldark_corespinal_psionic" }
 tags = { weapon_type_energy weapon_type_psionic weapon_role_artillery t_slot }
-potential = { xhk_worldark_has_corespinal = yes }
+potential = {
+	xhk_worldark_has_corespinal = yes
+	from = { has_shroud_dlc = $DLC$ }
+}
+show_tech_unlock_if = { has_shroud_dlc = $DLC$ }
 ai_tags = { weapon_role_artillery artillery }
 ai_tag_weight = 0
 

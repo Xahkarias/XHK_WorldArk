@@ -17,6 +17,7 @@ potential = {
 }
 
 show_in_tech = "xhk_tech_worldark_corespinal_psionic"
+show_tech_unlock_if = { has_shroud_dlc = $DLC$ }
 
 fits_on_slots = { spinal_mount_7 }
 
