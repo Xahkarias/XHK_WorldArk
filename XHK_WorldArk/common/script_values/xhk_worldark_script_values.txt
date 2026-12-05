@@ -213,6 +213,18 @@ xhk_worldark_museum_servitor_specimen_display = {
 	mult = 100
 }
 
+##### PILGRIM ZONE
+xhk_worldark_pilgrim_reach_bonus = {
+	base = 0
+	add = value:count_owned_job_workforce|JOB|bureaucrat|
+	mult = @xhk_worldark_pilgrim_reach_per_100
+}
+xhk_worldark_pilgrim_reach_display = {
+	base = 0
+	add = value:xhk_worldark_pilgrim_reach_bonus
+	mult = 100
+}
+
 # vivarium zone totals, for loc
 xhk_worldark_vivarium_districts = {
 	base = 0

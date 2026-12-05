@@ -721,6 +721,11 @@ district_xhk_worldark_unity_spiritualist = {
         AMOUNT = 200
     }
 
+	triggered_desc = {
+		trigger = { xhk_worldark_is_pilgrim_zone = yes }
+		text = zone_xhk_worldark_pilgrim_dtt
+	}
+
 	inline_script = {
 		script = xhk_worldark/district_flavor/unity_spirit_flavor
 	}

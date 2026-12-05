@@ -218,6 +218,11 @@
  zone_xhk_worldark_spiritualist: "$zone_unity_spiritualist$"
  zone_xhk_worldark_spiritualist_desc: "$zone_unity_spiritualist_desc$"
 
+ zone_xhk_worldark_pilgrim: "Pilgrim Quarters"
+ zone_xhk_worldark_pilgrim_desc: "Let it be known that our halls are always open for those willing to spread our word."
+ zone_xhk_worldark_pilgrim_tt: "§ISpecial Effect:§!\n- Per §Y100§! [GetBureaucratPlural]: §G+$@xhk_worldark_pilgrim_reach_per_100|%2$§! $mod_colony_ideological_reach_mult$"
+ zone_xhk_worldark_pilgrim_dtt: "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetPilgrimReachBonus]%§!"
+
  zone_xhk_worldark_servitor: "$zone_unity_bio_trophy$"
  zone_xhk_worldark_servitor_desc: "$zone_unity_bio_trophy_desc$"
 

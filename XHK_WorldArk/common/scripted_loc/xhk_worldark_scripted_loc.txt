@@ -118,6 +118,10 @@ defined_text = {
 	name = xhk_worldark_GetMuseumServitorSpecimenBonus
 	value = value:xhk_worldark_museum_servitor_specimen_display
 }
+defined_text = {
+	name = xhk_worldark_GetPilgrimReachBonus
+	value = value:xhk_worldark_pilgrim_reach_display
+}
 
 # vivarium tooltip
 defined_text = {

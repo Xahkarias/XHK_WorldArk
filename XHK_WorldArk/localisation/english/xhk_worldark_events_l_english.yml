@@ -172,7 +172,7 @@
 
  # UNITY
  xhk_worldark_docs_districts_desc_admn: "$xhk_worldark_docs_districts_district_admn$$xhk_worldark_docs_districts_zone_unity$"
- xhk_worldark_docs_districts_desc_spir: "$xhk_worldark_docs_districts_district_spir$$xhk_worldark_docs_districts_zone_spiritualist$"
+ xhk_worldark_docs_districts_desc_spir: "$xhk_worldark_docs_districts_district_spir$$xhk_worldark_docs_districts_zone_spiritualist$$xhk_worldark_docs_districts_zone_pilgrim$"
  xhk_worldark_docs_districts_desc_hive: "$xhk_worldark_docs_districts_district_hive$$xhk_worldark_docs_districts_zone_unity$$xhk_worldark_docs_districts_zone_museum_gestalt$"
  xhk_worldark_docs_districts_desc_mach: "$xhk_worldark_docs_districts_district_mach$$xhk_worldark_docs_districts_zone_unity$$xhk_worldark_docs_districts_zone_museum_gestalt$"
  xhk_worldark_docs_districts_desc_serv: "$xhk_worldark_docs_districts_district_serv$$xhk_worldark_docs_districts_zone_servitor$$xhk_worldark_docs_districts_zone_museum_servitor$"
@@ -183,6 +183,7 @@
  xhk_worldark_docs_districts_district_serv: "\n£unity£§H$district_xhk_worldark_unity_servitor$§!: Provides §Y$job_bio_trophy$§! jobs."
  xhk_worldark_docs_districts_zone_unity: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_unity$§!: Adds §Y[GetBureaucrat]§! jobs."
  xhk_worldark_docs_districts_zone_spiritualist: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_spiritualist$§!: Adds §Y[GetPriest]§! jobs."
+ xhk_worldark_docs_districts_zone_pilgrim: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_pilgrim$§!: Adds §G$mod_colony_ideological_reach_mult$§! per §Y[GetPriest]§!."
  xhk_worldark_docs_districts_zone_servitor: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_servitor$§!: Adds §Y$job_bio_trophy$§! jobs."
  xhk_worldark_docs_districts_zone_museum_servitor: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_museum_servitor$§!: Adds §Y$job_bio_trophy$§! jobs and §G$mod_specimens_produces_mult$§! per district."
  xhk_worldark_docs_districts_zone_museum_gestalt: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_museum_gestalt$§!: Adds §Y[GetBureaucrat]§! jobs and §G$mod_specimens_produces_mult$§! per §Y[GetBureaucrat]§!."

@@ -1047,6 +1047,70 @@ zone_xhk_worldark_servitor = {
     ai_weight_coefficient = 0.5
     ai_priority = 10
 }
+# spiritualist only, ideology stuff
+zone_xhk_worldark_pilgrim = {
+	icon = GFX_district_specialization_ark_pilgrimage
+	inline_script = {
+		script = xhk_worldark/zones/zone_empty_potential
+		NUM_BUILDINGS = 3
+		POTENTIAL = "
+            owner? = {
+                is_gestalt = no
+                is_spiritualist = yes
+                has_technology = tech_galactic_halls
+            }
+        "
+	}
+
+	inline_script = {
+		script = zones/shared_city_non_urban_zone_modifiers
+	}
+
+	show_in_tech = tech_galactic_halls
+	show_tech_unlock_if = {
+		xhk_has_worldark_origin = yes
+	}
+
+	included_building_sets = {
+		unity
+		urban_automation
+	}
+
+	# doubled
+	inline_script = {
+		script = jobs/zone_unity_jobs_add
+		AMOUNT = 75
+	}
+
+	triggered_country_modifier = {
+		potential = {
+			always = yes
+		}
+		colony_ideological_reach_mult = 1
+		mult = value:xhk_worldark_pilgrim_reach_bonus
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			always = yes
+		}
+		modifier = {
+			planet_bureaucrats_consumer_goods_upkeep_add = 0.5
+		}
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_pilgrim_tt
+	}
+
+	zone_sets = {
+		xhk_worldark_unity
+	}
+
+	ai_weight_coefficient = 0.5
+	ai_priority = 5
+}
 # gestalt museum
 zone_xhk_worldark_museum_gestalt = {
     icon = GFX_district_specialization_culture_worker
