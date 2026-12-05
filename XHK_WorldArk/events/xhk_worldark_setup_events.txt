@@ -11,10 +11,11 @@ country_event = {
     }
 
     immediate = {
-        give_technology = {
-            tech = xhk_tech_worldark_1
-            message = no
-        }
+        ## given from start_tech now
+        # give_technology = {
+        #     tech = xhk_tech_worldark_1
+        #     message = no
+        # }
 		set_country_flag = giga_one_planet_origin
 
         ################################################################################################################
@@ -598,6 +599,17 @@ country_event = {
         start_situation = {
             type = xhk_worldark_situation_main
             target = capital_scope
+        }
+
+        # NUKE THE OLD ARK
+		# if its there on day 0 it will crash the game
+		# only appeared post 4.5.2
+		if = {
+            limit = { exists = event_target:xhk_old_arkcap_ship }
+            delete_ship = {
+                target = event_target:xhk_old_arkcap_ship
+                kill_leader = no
+            }
         }
     }
 }

@@ -17,6 +17,11 @@ xhk_tech_worldark_1 = {
     prerequisites = {
         "tech_arkship_construction"
     }
+
+    start_tech = yes
+    starting_potential = {
+        has_origin = origin_xhk_worldark
+    }
 }
 
 xhk_tech_worldark_2 = {
