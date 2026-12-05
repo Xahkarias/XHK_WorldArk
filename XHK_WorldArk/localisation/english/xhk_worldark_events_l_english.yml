@@ -275,7 +275,7 @@
  # STORAGE
  xhk_worldark_docs_districts_desc_storage: "$xhk_worldark_docs_districts_district_storage$$xhk_worldark_docs_districts_zone_storage$"
  xhk_worldark_docs_districts_district_storage: "\n£mod_country_resource_max_add£§H$district_xhk_worldark_storage$§!: Provides §GMaximum Resource Storage§! and §G$mod_situation_nomad_economy_max_progress_add$§!."
- xhk_worldark_docs_districts_zone_storage: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_storage$§!: Holds storage buildings. With the §YFE silo§! techs, also adds §G£minor_artifacts£$minor_artifacts$ Storage§!."
+ xhk_worldark_docs_districts_zone_storage: "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_storage$§!: §RCan only hold§! storage buildings. With §YFE silo§! techs, adds §G$minor_artifacts$ Storage§!."
 
  # MBRAIN
  xhk_worldark_docs_districts_desc_mbrain: "$xhk_worldark_docs_districts_district_mbrain$$xhk_worldark_docs_districts_zone_mbrain$"

@@ -2580,11 +2580,29 @@ zone_xhk_worldark_darkmatter = {
 ###########################################################
 zone_xhk_worldark_storage = {
     icon = GFX_district_specialization_industrial
+    base_buildtime = @zone_buildtime
+    potential = { # planet scope
+        is_planet_class = xhk_pc_worldark
+    }
+
+    unlock = { # planet scope
+        is_planet_class = xhk_pc_worldark
+    }
+
+    resources = {
+        category = planet_zones
+        cost = {
+            alloys = 500
+        }
+    }
+    max_buildings = 3
+    districts_per_building = 4
+    planet_modifier = {
+        zone_building_slots_add = 3
+    }
+
     inline_script = {
-        script = xhk_worldark/zones/zone_common
-        NUM_BUILDINGS = 1
-        UNLOCK = ""
-        POTENTIAL = ""
+        script = zones/shared_city_non_urban_zone_modifiers
     }
 
     triggered_district_country_modifier = {
@@ -2746,7 +2764,7 @@ zone_xhk_worldark_utilbay = {
 	}
 
 	max_buildings = 6
-	districts_per_building = 2.0
+	districts_per_building = 2
 
 	# cosmetic tooltip only
 	triggered_planet_modifier = {

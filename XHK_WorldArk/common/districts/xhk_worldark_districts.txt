@@ -1650,6 +1650,10 @@ district_xhk_worldark_storage = {
     inline_script = {
 		script = xhk_worldark/districts/district_storage_triggered_desc
 	}
+	triggered_desc = {
+		trigger = { always = yes }
+		text = district_xhk_worldark_storage_dtt
+	}
 
     triggered_name = {
         text = flavor_xhk_worldark_storage_name
