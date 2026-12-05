@@ -248,7 +248,7 @@ zone_xhk_worldark_infiltration = {
 }
 # ideological reach
 zone_xhk_worldark_propaganda = {
-    icon = GFX_district_specialization_ark_pilgrimage
+    icon = GFX_zone_xhk_worldark_propaganda
     inline_script = {
         script = xhk_worldark/zones/zone_common
         NUM_BUILDINGS = 3
@@ -1079,7 +1079,7 @@ zone_xhk_worldark_pilgrim = {
 	# doubled
 	inline_script = {
 		script = jobs/zone_unity_jobs_add
-		AMOUNT = 75
+		AMOUNT = 50
 	}
 
 	triggered_country_modifier = {
@@ -1722,7 +1722,7 @@ zone_xhk_worldark_infiltration_gestalt = {
     ai_priority = 10
 }
 zone_xhk_worldark_propaganda_gestalt = {
-    icon = GFX_district_specialization_ark_pilgrimage
+    icon = GFX_zone_xhk_worldark_propaganda
     inline_script = {
         script = xhk_worldark/zones/zone_common
         NUM_BUILDINGS = 3
