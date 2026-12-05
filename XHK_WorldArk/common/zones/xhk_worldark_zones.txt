@@ -1069,6 +1069,7 @@ zone_xhk_worldark_pilgrim = {
 	show_in_tech = tech_galactic_halls
 	show_tech_unlock_if = {
 		xhk_has_worldark_origin = yes
+		is_spiritualist = yes
 	}
 
 	included_building_sets = {
