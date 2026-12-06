@@ -18,6 +18,9 @@
   xhk_worldark_situation_main_approach:99 "Standard Approach"
   xhk_worldark_situation_main_approach_tt:99 "We roam the void."
   xhk_worldark_alert_expansion_ready:99 "§I$xhk_worldark_size_harvest$§! is available."
+  xhk_worldark_situation_main_finisher_desc:99 "[Owner.xhk_worldark_getExpansionFinisherDesc]"
+  xhk_worldark_finisher_expansion_ready:99 "§I$xhk_worldark_size_harvest$§! IS §GAVAILABLE§!.\n§RUSE IT BECAUSE IT HAS A LONG COOLDOWN.§!"
+  xhk_worldark_finisher_expansion_cooldown:99 "§I$xhk_worldark_size_harvest$§! is on cooldown."
   
   #######################################################################################################################
   #######################################################################################################################
