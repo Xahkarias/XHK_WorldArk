@@ -588,9 +588,8 @@
 
  xhk_worldark_alloy_expansion_decision: "Expand $xhk_pc_worldark$ with Alloys"
  xhk_worldark_alloy_expansion_decision_desc: "Expand the $xhk_pc_worldark$ with the tried and true method of building stuff in space: with alloys."
- xhk_worldark_alloy_expansion_tt: "§G+$@xhk_worldark_alloy_build_size|0$§! £districtadd£Maximum Districts §R(No increase in growth jobs)§!\n\nCost §RIncreases§! per use:[xhk_worldark_alloyExpansion_GetScalingCost]\n\nUpkeep §RIncreases§! per use:[xhk_worldark_alloyExpansion_GetScalingUpkeep]"
- xhk_worldark_alloy_expansion_tt_cost_normal:  "$TABBED_NEW_LINE$+250 £alloys£§IAlloys§!"
- xhk_worldark_alloy_expansion_tt_cost_tensile: "$TABBED_NEW_LINE$+200 £alloys£§IAlloys§!$TABBED_NEW_LINE$+5 £giga_sr_amb_megaconstruction£§ISupertensile Materials§!"
+ xhk_worldark_alloy_expansion_tt: "§G+$@xhk_worldark_alloy_build_size|0$§! £districtadd£Maximum Districts §R(No increase in growth jobs)§!\n\nCost §RIncreases§! per use:$xhk_worldark_alloy_expansion_tt_cost$\n\nUpkeep §RIncreases§! per use:[xhk_worldark_alloyExpansion_GetScalingUpkeep]"
+ xhk_worldark_alloy_expansion_tt_cost:  "$TABBED_NEW_LINE$+200 £alloys£§IAlloys§!"
  xhk_worldark_alloy_expansion_tt_upkeep_normal:  "$TABBED_NEW_LINE$+1.5 £alloys£§IAlloys§!"
  xhk_worldark_alloy_expansion_tt_upkeep_tensile: "$TABBED_NEW_LINE$+0.25 £giga_sr_amb_megaconstruction£§ISupertensile Materials§!"
 

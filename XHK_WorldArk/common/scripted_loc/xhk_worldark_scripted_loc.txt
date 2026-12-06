@@ -26,14 +26,6 @@ defined_text = {
 
 # alloy expansion tt
 defined_text = {
-	name = xhk_worldark_alloyExpansion_GetScalingCost
-	text = {
-		trigger = { has_global_flag = @giga_amb_flag }
-		localization_key = xhk_worldark_alloy_expansion_tt_cost_tensile
-	}
-	default = xhk_worldark_alloy_expansion_tt_cost_normal
-}
-defined_text = {
 	name = xhk_worldark_alloyExpansion_GetScalingUpkeep
 	text = {
 		trigger = { has_global_flag = @giga_amb_flag }
