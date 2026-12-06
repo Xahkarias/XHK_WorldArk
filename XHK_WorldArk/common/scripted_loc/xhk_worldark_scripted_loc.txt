@@ -26,20 +26,29 @@ defined_text = {
 
 # alloy expansion tt
 defined_text = {
-	name = xhk_worldark_alloyExpansion_GetScalingCost
-	text = {
-		trigger = { has_global_flag = @giga_amb_flag }
-		localization_key = xhk_worldark_alloy_expansion_tt_cost_tensile
-	}
-	default = xhk_worldark_alloy_expansion_tt_cost_normal
-}
-defined_text = {
 	name = xhk_worldark_alloyExpansion_GetScalingUpkeep
 	text = {
 		trigger = { has_global_flag = @giga_amb_flag }
 		localization_key = xhk_worldark_alloy_expansion_tt_upkeep_tensile
 	}
 	default = xhk_worldark_alloy_expansion_tt_upkeep_normal
+}
+
+# main situation finisher panel
+defined_text = {
+	name = xhk_worldark_getExpansionFinisherDesc
+	text = {
+		trigger = {
+			capital_scope.carrier.starbase? = {
+				xhk_is_worldark_starbase = yes
+				fleet = {
+					NOT = { has_fleet_flag = xhk_expand_harvest_cooldown }
+				}
+			}
+		}
+		localization_key = xhk_worldark_finisher_expansion_ready
+	}
+	default = xhk_worldark_finisher_expansion_cooldown
 }
 
 ##############################
@@ -117,6 +126,10 @@ defined_text = {
 defined_text = {
 	name = xhk_worldark_GetMuseumServitorSpecimenBonus
 	value = value:xhk_worldark_museum_servitor_specimen_display
+}
+defined_text = {
+	name = xhk_worldark_GetPilgrimReachBonus
+	value = value:xhk_worldark_pilgrim_reach_display
 }
 
 # vivarium tooltip

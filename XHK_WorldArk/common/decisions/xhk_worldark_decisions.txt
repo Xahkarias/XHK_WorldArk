@@ -73,20 +73,6 @@ xhk_worldark_alloy_expansion_decision = {
 			alloys = 200
 			multiplier = xhk_worldark_alloy_expansions
 		}
-		cost = {
-			trigger = {
-				has_global_flag = @giga_amb_flag
-			}
-			giga_sr_amb_megaconstruction = 5
-			multiplier = xhk_worldark_alloy_expansions
-		}
-		cost = {
-			trigger = {
-				NOT = { has_global_flag = @giga_amb_flag }
-			}
-			alloys = 50
-			multiplier = xhk_worldark_alloy_expansions
-		}
 	}
 
 	potential = {

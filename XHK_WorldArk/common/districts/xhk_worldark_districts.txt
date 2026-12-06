@@ -139,6 +139,21 @@ district_xhk_worldark_city = {
 		}
 	}
 
+	# imperious architecture
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+				is_worker_coop_empire = no
+				has_tradition = tr_domination_imperious_architecture
+			}
+		}
+		modifier = {
+			job_politician_add = 25
+		}
+	}
+
     inline_script = {
         script = xhk_worldark/district_flavor/urban_flavor
     }
@@ -720,6 +735,11 @@ district_xhk_worldark_unity_spiritualist = {
         script = jobs/unity_jobs_add
         AMOUNT = 200
     }
+
+	triggered_desc = {
+		trigger = { xhk_worldark_is_pilgrim_zone = yes }
+		text = zone_xhk_worldark_pilgrim_dtt
+	}
 
 	inline_script = {
 		script = xhk_worldark/district_flavor/unity_spirit_flavor
@@ -1644,6 +1664,10 @@ district_xhk_worldark_storage = {
 
     inline_script = {
 		script = xhk_worldark/districts/district_storage_triggered_desc
+	}
+	triggered_desc = {
+		trigger = { always = yes }
+		text = district_xhk_worldark_storage_dtt
 	}
 
     triggered_name = {

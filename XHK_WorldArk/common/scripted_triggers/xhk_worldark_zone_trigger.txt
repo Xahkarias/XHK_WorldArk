@@ -50,3 +50,7 @@ xhk_worldark_is_museum_zone_gestalt = {
 xhk_worldark_is_museum_zone_servitor = {
 	has_zone = { zone = zone_xhk_worldark_museum_servitor }
 }
+
+xhk_worldark_is_pilgrim_zone = {
+	has_zone = { zone = zone_xhk_worldark_pilgrim }
+}

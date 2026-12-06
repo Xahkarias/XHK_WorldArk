@@ -221,7 +221,7 @@ zone_xhk_worldark_infiltration = {
 			industrial_jobs_are_catalytic_trigger = no
 		}
 		modifier = {
-			planet_artisans_minerals_upkeep_add = 0.5
+			planet_artisans_minerals_upkeep_add = 1
 		}
 	}
 	# Catalytic Processing empires pay it in food instead, at the same 1.5x ratio the base job uses when swapping minerals for food
@@ -230,7 +230,7 @@ zone_xhk_worldark_infiltration = {
 			industrial_jobs_are_catalytic_trigger = yes
 		}
 		modifier = {
-			planet_artisans_food_upkeep_add = 0.75
+			planet_artisans_food_upkeep_add = 1.5
 		}
 	}
 
@@ -248,7 +248,7 @@ zone_xhk_worldark_infiltration = {
 }
 # ideological reach
 zone_xhk_worldark_propaganda = {
-    icon = GFX_district_specialization_ark_pilgrimage
+    icon = GFX_zone_xhk_worldark_propaganda
     inline_script = {
         script = xhk_worldark/zones/zone_common
         NUM_BUILDINGS = 3
@@ -288,7 +288,7 @@ zone_xhk_worldark_propaganda = {
 			industrial_jobs_are_catalytic_trigger = no
 		}
 		modifier = {
-			planet_artisans_minerals_upkeep_add = 0.5
+			planet_artisans_minerals_upkeep_add = 1
 		}
 	}
 	# Catalytic Processing empires pay it in food instead, at the same 1.5x ratio the base job uses when swapping minerals for food
@@ -297,7 +297,7 @@ zone_xhk_worldark_propaganda = {
 			industrial_jobs_are_catalytic_trigger = yes
 		}
 		modifier = {
-			planet_artisans_food_upkeep_add = 0.75
+			planet_artisans_food_upkeep_add = 1.5
 		}
 	}
 
@@ -350,7 +350,7 @@ zone_xhk_worldark_infiltration_propaganda = {
 			industrial_jobs_are_catalytic_trigger = no
 		}
 		modifier = {
-			planet_artisans_minerals_upkeep_add = 1
+			planet_artisans_minerals_upkeep_add = 2
 		}
 	}
 	# Catalytic Processing empires pay it in food instead
@@ -359,7 +359,7 @@ zone_xhk_worldark_infiltration_propaganda = {
 			industrial_jobs_are_catalytic_trigger = yes
 		}
 		modifier = {
-			planet_artisans_food_upkeep_add = 1.5
+			planet_artisans_food_upkeep_add = 3
 		}
 	}
 
@@ -924,7 +924,7 @@ zone_xhk_worldark_vivarium = {
 			always = yes
 		}
 		modifier = {
-			planet_farmers_energy_upkeep_add = 0.10
+			planet_farmers_energy_upkeep_add = 0.25
 		}
 	}
 
@@ -1047,6 +1047,71 @@ zone_xhk_worldark_servitor = {
     ai_weight_coefficient = 0.5
     ai_priority = 10
 }
+# spiritualist only, ideology stuff
+zone_xhk_worldark_pilgrim = {
+	icon = GFX_district_specialization_ark_pilgrimage
+	inline_script = {
+		script = xhk_worldark/zones/zone_empty_potential
+		NUM_BUILDINGS = 3
+		POTENTIAL = "
+            owner? = {
+                is_gestalt = no
+                is_spiritualist = yes
+                has_technology = tech_galactic_halls
+            }
+        "
+	}
+
+	inline_script = {
+		script = zones/shared_city_non_urban_zone_modifiers
+	}
+
+	show_in_tech = tech_galactic_halls
+	show_tech_unlock_if = {
+		xhk_has_worldark_origin = yes
+		is_spiritualist = yes
+	}
+
+	included_building_sets = {
+		unity
+		urban_automation
+	}
+
+	# doubled
+	inline_script = {
+		script = jobs/zone_unity_jobs_add
+		AMOUNT = 50
+	}
+
+	triggered_country_modifier = {
+		potential = {
+			always = yes
+		}
+		colony_ideological_reach_mult = 1
+		mult = value:xhk_worldark_pilgrim_reach_bonus
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			always = yes
+		}
+		modifier = {
+			planet_bureaucrats_consumer_goods_upkeep_add = 0.5
+		}
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_pilgrim_tt
+	}
+
+	zone_sets = {
+		xhk_worldark_unity
+	}
+
+	ai_weight_coefficient = 0.5
+	ai_priority = 5
+}
 # gestalt museum
 zone_xhk_worldark_museum_gestalt = {
     icon = GFX_district_specialization_culture_worker
@@ -1101,7 +1166,7 @@ zone_xhk_worldark_museum_gestalt = {
             always = yes
         }
         modifier = {
-            planet_bureaucrats_energy_upkeep_add = 0.15
+            planet_bureaucrats_energy_upkeep_add = 0.25
         }
     }
 
@@ -1396,7 +1461,7 @@ zone_xhk_worldark_museum = {
             always = yes
         }
         modifier = {
-            planet_entertainers_consumer_goods_upkeep_add = 0.25
+            planet_entertainers_consumer_goods_upkeep_add = 0.5
         }
     }
 
@@ -1641,7 +1706,7 @@ zone_xhk_worldark_infiltration_gestalt = {
 			always = yes
 		}
 		modifier = {
-			planet_jobs_patrol_drone_energy_upkeep_add = 0.5
+			planet_jobs_patrol_drone_energy_upkeep_add = 1
 		}
 	}
 
@@ -1658,7 +1723,7 @@ zone_xhk_worldark_infiltration_gestalt = {
     ai_priority = 10
 }
 zone_xhk_worldark_propaganda_gestalt = {
-    icon = GFX_district_specialization_ark_pilgrimage
+    icon = GFX_zone_xhk_worldark_propaganda
     inline_script = {
         script = xhk_worldark/zones/zone_common
         NUM_BUILDINGS = 3
@@ -1741,7 +1806,7 @@ zone_xhk_worldark_propaganda_gestalt = {
 			always = yes
 		}
 		modifier = {
-			planet_jobs_patrol_drone_energy_upkeep_add = 0.5
+			planet_jobs_patrol_drone_energy_upkeep_add = 1
 		}
 	}
 
@@ -1831,7 +1896,7 @@ zone_xhk_worldark_infiltration_propaganda_gestalt = {
 			always = yes
 		}
 		modifier = {
-			planet_jobs_patrol_drone_energy_upkeep_add = 1
+			planet_jobs_patrol_drone_energy_upkeep_add = 2
 		}
 	}
 
@@ -2515,11 +2580,29 @@ zone_xhk_worldark_darkmatter = {
 ###########################################################
 zone_xhk_worldark_storage = {
     icon = GFX_district_specialization_industrial
+    base_buildtime = @zone_buildtime
+    potential = { # planet scope
+        is_planet_class = xhk_pc_worldark
+    }
+
+    unlock = { # planet scope
+        is_planet_class = xhk_pc_worldark
+    }
+
+    resources = {
+        category = planet_zones
+        cost = {
+            alloys = 500
+        }
+    }
+    max_buildings = 3
+    districts_per_building = 4
+    planet_modifier = {
+        zone_building_slots_add = 3
+    }
+
     inline_script = {
-        script = xhk_worldark/zones/zone_common
-        NUM_BUILDINGS = 1
-        UNLOCK = ""
-        POTENTIAL = ""
+        script = zones/shared_city_non_urban_zone_modifiers
     }
 
     triggered_district_country_modifier = {
@@ -2550,6 +2633,9 @@ zone_xhk_worldark_storage = {
         building_resource_silo
         building_fe_silo_1
         building_fe_silo_2
+		building_doa_silo_1
+		building_doa_silo_2
+		building_doa_silo_3
     }
 
     zone_sets = {
@@ -2681,7 +2767,7 @@ zone_xhk_worldark_utilbay = {
 	}
 
 	max_buildings = 6
-	districts_per_building = 2.0
+	districts_per_building = 2
 
 	# cosmetic tooltip only
 	triggered_planet_modifier = {

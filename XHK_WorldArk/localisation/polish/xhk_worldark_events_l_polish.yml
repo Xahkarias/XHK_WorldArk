@@ -17,6 +17,10 @@
   xhk_worldark_situation_main_stage:99 "Normal Stage"
   xhk_worldark_situation_main_approach:99 "Standard Approach"
   xhk_worldark_situation_main_approach_tt:99 "We roam the void."
+  xhk_worldark_alert_expansion_ready:99 "§I$xhk_worldark_size_harvest$§! is available."
+  xhk_worldark_situation_main_finisher_desc:99 "[Owner.xhk_worldark_getExpansionFinisherDesc]"
+  xhk_worldark_finisher_expansion_ready:99 "§I$xhk_worldark_size_harvest$§! IS §GAVAILABLE§!.\n§RUSE IT BECAUSE IT HAS A LONG COOLDOWN.§!"
+  xhk_worldark_finisher_expansion_cooldown:99 "§I$xhk_worldark_size_harvest$§! is on cooldown."
   
   #######################################################################################################################
   #######################################################################################################################
@@ -103,7 +107,7 @@
   # DISTRICTS + ZONES
   xhk_worldark_docs_districts:99 "C) Districts and Zones"
   xhk_worldark_docs_districts_desc:99 "$xhk_worldark_docs_districts_desc_1$$xhk_worldark_docs_districts_desc_group_city$$xhk_worldark_docs_districts_desc_group_manufactured$$xhk_worldark_docs_districts_desc_group_raw$$xhk_worldark_docs_districts_desc_group_intellectual$$xhk_worldark_docs_districts_desc_group_warfare$"
-  xhk_worldark_docs_districts_desc_1:99 "The $xhk_pc_worldark$ contains many different districts and zones. Almost all zones §Rreduce housing§!. Some districts gain extra features from civics, listed in the §YCivic Integration§! section. The districts available to your empire are listed below (ignoring tech requirements):"
+  xhk_worldark_docs_districts_desc_1:99 "The $xhk_pc_worldark$ contains many different districts and zones. Almost all zones §Rreduce housing§!. Some districts gain extra features from civics and traditions, listed in the §YCivics and Traditions§! section. The districts available to your empire are listed below (ignoring tech requirements):"
   xhk_worldark_docs_districts_2:99 "C2) Districts and Zones (continued)"
   xhk_worldark_docs_districts_2_desc:99 "$xhk_worldark_docs_districts_desc_group_strategicresource$$xhk_worldark_docs_districts_desc_group_utility$$xhk_worldark_docs_districts_desc_group_civic$"
   
@@ -172,7 +176,7 @@
   
   # UNITY
   xhk_worldark_docs_districts_desc_admn:99 "$xhk_worldark_docs_districts_district_admn$$xhk_worldark_docs_districts_zone_unity$"
-  xhk_worldark_docs_districts_desc_spir:99 "$xhk_worldark_docs_districts_district_spir$$xhk_worldark_docs_districts_zone_spiritualist$"
+  xhk_worldark_docs_districts_desc_spir:99 "$xhk_worldark_docs_districts_district_spir$$xhk_worldark_docs_districts_zone_spiritualist$$xhk_worldark_docs_districts_zone_pilgrim$"
   xhk_worldark_docs_districts_desc_hive:99 "$xhk_worldark_docs_districts_district_hive$$xhk_worldark_docs_districts_zone_unity$$xhk_worldark_docs_districts_zone_museum_gestalt$"
   xhk_worldark_docs_districts_desc_mach:99 "$xhk_worldark_docs_districts_district_mach$$xhk_worldark_docs_districts_zone_unity$$xhk_worldark_docs_districts_zone_museum_gestalt$"
   xhk_worldark_docs_districts_desc_serv:99 "$xhk_worldark_docs_districts_district_serv$$xhk_worldark_docs_districts_zone_servitor$$xhk_worldark_docs_districts_zone_museum_servitor$"
@@ -183,6 +187,7 @@
   xhk_worldark_docs_districts_district_serv:99 "\n£unity£§H$district_xhk_worldark_unity_servitor$§!: Provides §Y$job_bio_trophy$§! jobs."
   xhk_worldark_docs_districts_zone_unity:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_unity$§!: Adds §Y[GetBureaucrat]§! jobs."
   xhk_worldark_docs_districts_zone_spiritualist:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_spiritualist$§!: Adds §Y[GetPriest]§! jobs."
+  xhk_worldark_docs_districts_zone_pilgrim:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_pilgrim$§!: Adds §G$mod_colony_ideological_reach_mult$§! per §Y[GetPriest]§!."
   xhk_worldark_docs_districts_zone_servitor:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_servitor$§!: Adds §Y$job_bio_trophy$§! jobs."
   xhk_worldark_docs_districts_zone_museum_servitor:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_museum_servitor$§!: Adds §Y$job_bio_trophy$§! jobs and §G$mod_specimens_produces_mult$§! per district."
   xhk_worldark_docs_districts_zone_museum_gestalt:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_museum_gestalt$§!: Adds §Y[GetBureaucrat]§! jobs and §G$mod_specimens_produces_mult$§! per §Y[GetBureaucrat]§!."
@@ -274,7 +279,7 @@
   # STORAGE
   xhk_worldark_docs_districts_desc_storage:99 "$xhk_worldark_docs_districts_district_storage$$xhk_worldark_docs_districts_zone_storage$"
   xhk_worldark_docs_districts_district_storage:99 "\n£mod_country_resource_max_add£§H$district_xhk_worldark_storage$§!: Provides §GMaximum Resource Storage§! and §G$mod_situation_nomad_economy_max_progress_add$§!."
-  xhk_worldark_docs_districts_zone_storage:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_storage$§!: Holds storage buildings. With the §YFE silo§! techs, also adds §G£minor_artifacts£$minor_artifacts$ Storage§!."
+  xhk_worldark_docs_districts_zone_storage:99 "$TABBED_NEW_LINE$- §C$zone_xhk_worldark_storage$§!: §RCan only hold§! storage buildings. With §YFE silo§! techs, adds §G$minor_artifacts$ Storage§!."
   
   # MBRAIN
   xhk_worldark_docs_districts_desc_mbrain:99 "$xhk_worldark_docs_districts_district_mbrain$$xhk_worldark_docs_districts_zone_mbrain$"
@@ -340,12 +345,14 @@
   xhk_worldark_docs_ship_upgrade_type_5:99 "\n§H$tech_arkship_construction$§!: Unlocks the §Y$xhk_worldark_add_logistics_ship$§! decision."
   
   ####################
-  # CIVICS
-  xhk_worldark_docs_special_civic:99 "F) Civic Integration"
+  # CIVICS + TRADITIONS
+  xhk_worldark_docs_special_civic:99 "F) Civics and Traditions"
   xhk_worldark_docs_special_civic_desc:99 "$xhk_worldark_docs_special_civic_desc_1$[Owner.xhk_worldark_getCivicDocumentation]"
-  xhk_worldark_docs_special_civic_desc_1:99 "The $xhk_pc_worldark$ has special integration with specific civics to better fit their fantasy and compensate for the one-planet playstyle."
+  xhk_worldark_docs_special_civic_desc_1:99 "The $xhk_pc_worldark$ has special integration with specific civics and traditions to better fit their fantasy and compensate for the one-planet playstyle."
+  xhk_worldark_docs_special_label_civics:99 "\n£council£§lCivics:§!"
+  xhk_worldark_docs_special_label_traditions:99 "\n\n£traditions£§lTraditions:§!"
   
-  xhk_worldark_docs_special_civic_desc_norm:99 "\n\n§l------ INDIVIDUALIST EMPIRE ------------------------§!$xhk_worldark_docs_special_civic_desc_norm_dystopia$$xhk_worldark_docs_special_civic_desc_norm_vampire$$xhk_worldark_docs_special_civic_desc_norm_tankbound$$xhk_worldark_docs_special_civic_desc_norm_death$$xhk_worldark_docs_special_civic_desc_norm_experiment$$xhk_worldark_docs_special_civic_desc_norm_noble$$xhk_worldark_docs_special_civic_desc_norm_agrarian$$xhk_worldark_docs_special_civic_desc_norm_deep_sleep$$xhk_worldark_docs_special_civic_desc_norm_mutagenic$"
+  xhk_worldark_docs_special_civic_desc_norm:99 "\n\n§l------ INDIVIDUALIST EMPIRE ------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_norm_dystopia$$xhk_worldark_docs_special_civic_desc_norm_vampire$$xhk_worldark_docs_special_civic_desc_norm_tankbound$$xhk_worldark_docs_special_civic_desc_norm_death$$xhk_worldark_docs_special_civic_desc_norm_experiment$$xhk_worldark_docs_special_civic_desc_norm_noble$$xhk_worldark_docs_special_civic_desc_norm_agrarian$$xhk_worldark_docs_special_civic_desc_norm_deep_sleep$$xhk_worldark_docs_special_civic_desc_norm_mutagenic$$xhk_worldark_docs_special_label_traditions$$xhk_worldark_docs_special_trad_desc_norm_imperious$"
   xhk_worldark_docs_special_civic_desc_norm_dystopia:99 "\n§H$civic_dystopian_society$§!$xhk_worldark_special_civic_doc_dystopia$"
   xhk_worldark_docs_special_civic_desc_norm_vampire:99 "\n§H$civic_entropy_drinkers$§!$xhk_worldark_special_civic_doc_vampire_norm$"
   xhk_worldark_docs_special_civic_desc_norm_tankbound:99 "\n§H$civic_tankbound$§!$xhk_worldark_special_civic_doc_tankbound$"
@@ -355,27 +362,29 @@
   xhk_worldark_docs_special_civic_desc_norm_agrarian:99 "\n§H$civic_agrarian_idyll$§!$xhk_worldark_special_civic_doc_agrarian$"
   xhk_worldark_docs_special_civic_desc_norm_deep_sleep:99 "\n§H$civic_deep_sleep$§!$xhk_worldark_special_civic_doc_deep_sleep$"
   xhk_worldark_docs_special_civic_desc_norm_mutagenic:99 "\n§H$civic_toxic_baths$§!$xhk_worldark_special_civic_doc_mutagenic_norm$"
+  xhk_worldark_docs_special_trad_desc_norm_imperious:99 "\n§H$tr_domination_imperious_architecture$§!$xhk_worldark_special_trad_doc_imperious$"
   
-  xhk_worldark_docs_special_civic_desc_corp:99 "\n\n§l------ MEGACORP EMPIRE -----------------------------§!$xhk_worldark_docs_special_civic_desc_corp_vampire$$xhk_worldark_docs_special_civic_desc_corp_tankbound$$xhk_worldark_docs_special_civic_desc_corp_death$$xhk_worldark_docs_special_civic_desc_corp_experiment$$xhk_worldark_docs_special_civic_desc_corp_deep_sleep$$xhk_worldark_docs_special_civic_desc_corp_mutagenic$"
+  xhk_worldark_docs_special_civic_desc_corp:99 "\n\n§l------ MEGACORP EMPIRE -----------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_corp_vampire$$xhk_worldark_docs_special_civic_desc_corp_tankbound$$xhk_worldark_docs_special_civic_desc_corp_death$$xhk_worldark_docs_special_civic_desc_corp_experiment$$xhk_worldark_docs_special_civic_desc_corp_deep_sleep$$xhk_worldark_docs_special_civic_desc_corp_mutagenic$$xhk_worldark_docs_special_label_traditions$$xhk_worldark_docs_special_trad_desc_corp_imperious$"
   xhk_worldark_docs_special_civic_desc_corp_vampire:99 "\n§H$civic_entropy_drinkers_corporate$§!$xhk_worldark_special_civic_doc_vampire_norm$"
   xhk_worldark_docs_special_civic_desc_corp_tankbound:99 "\n§H$civic_tankbound_corporate$§!$xhk_worldark_special_civic_doc_tankbound$"
   xhk_worldark_docs_special_civic_desc_corp_death:99 "\n§H$civic_death_cult_corporate$§!$xhk_worldark_special_civic_doc_death$"
   xhk_worldark_docs_special_civic_desc_corp_experiment:99 "\n§H$civic_twisted_experimenters_corporate$§!$xhk_worldark_special_civic_doc_experiment_norm$"
   xhk_worldark_docs_special_civic_desc_corp_deep_sleep:99 "\n§H$civic_corporate_deep_sleep$§!$xhk_worldark_special_civic_doc_deep_sleep$"
   xhk_worldark_docs_special_civic_desc_corp_mutagenic:99 "\n§H$civic_corporate_toxic_baths$§!$xhk_worldark_special_civic_doc_mutagenic_norm$"
+  xhk_worldark_docs_special_trad_desc_corp_imperious:99 "\n§H$tr_domination_imperious_architecture$§!$xhk_worldark_special_trad_doc_imperious$"
   
-  xhk_worldark_docs_special_civic_desc_hive:99 "\n\n§l------ GESTALT HIVE EMPIRE -------------------------§!$xhk_worldark_docs_special_civic_desc_hive_vampire$$xhk_worldark_docs_special_civic_desc_hive_experiment$$xhk_worldark_docs_special_civic_desc_hive_deep_sleep$$xhk_worldark_docs_special_civic_desc_hive_mutagenic$"
+  xhk_worldark_docs_special_civic_desc_hive:99 "\n\n§l------ GESTALT HIVE EMPIRE -------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_hive_vampire$$xhk_worldark_docs_special_civic_desc_hive_experiment$$xhk_worldark_docs_special_civic_desc_hive_deep_sleep$$xhk_worldark_docs_special_civic_desc_hive_mutagenic$"
   xhk_worldark_docs_special_civic_desc_hive_vampire:99 "\n§H$civic_entropy_drinkers_hive_mind$§!$xhk_worldark_special_civic_doc_vampire_gest$"
   xhk_worldark_docs_special_civic_desc_hive_experiment:99 "\n§H$civic_twisted_experimenters_hive_mind$§!$xhk_worldark_special_civic_doc_experiment_gest$"
   xhk_worldark_docs_special_civic_desc_hive_deep_sleep:99 "\n§H$civic_hive_deep_sleep$§!$xhk_worldark_special_civic_doc_deep_sleep$"
   xhk_worldark_docs_special_civic_desc_hive_mutagenic:99 "\n§H$civic_hive_toxic_baths$§!$xhk_worldark_special_civic_doc_mutagenic_hive$"
   
-  xhk_worldark_docs_special_civic_desc_machine:99 "\n\n§l------ GESTALT MACHINE EMPIRE ----------------------§!$xhk_worldark_docs_special_civic_desc_machine_vampire$$xhk_worldark_docs_special_civic_desc_machine_deep_sleep$$xhk_worldark_docs_special_civic_desc_machine_mutagenic$"
+  xhk_worldark_docs_special_civic_desc_machine:99 "\n\n§l------ GESTALT MACHINE EMPIRE ----------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_machine_vampire$$xhk_worldark_docs_special_civic_desc_machine_deep_sleep$$xhk_worldark_docs_special_civic_desc_machine_mutagenic$"
   xhk_worldark_docs_special_civic_desc_machine_vampire:99 "\n§H$civic_entropy_drinkers_machine$§!$xhk_worldark_special_civic_doc_vampire_gest$"
   xhk_worldark_docs_special_civic_desc_machine_deep_sleep:99 "\n§H$civic_machine_deep_sleep$§!$xhk_worldark_special_civic_doc_deep_sleep$"
   xhk_worldark_docs_special_civic_desc_machine_mutagenic:99 "\n§H$civic_machine_toxic_baths$§!$xhk_worldark_special_civic_doc_mutagenic_machine$"
   
-  # shared civic effects (one key per effect, reused across empire types)
+  # shared civic effects
   xhk_worldark_special_civic_doc_dystopia:99 "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_amenities_plural$§!: Replaces §Y$job_entertainer_plural$§! with §G+50 $job_politician_plural$§!, §Rcapped by population§!."
   xhk_worldark_special_civic_doc_noble:99 "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §G+25 $job_noble_plural$§!."
   xhk_worldark_special_civic_doc_tankbound:99 "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §G+100 $job_production_overseer_plural$§!."
@@ -389,6 +398,9 @@
   xhk_worldark_special_civic_doc_mutagenic_hive:99 "$TABBED_NEW_LINE$- §BUnlocks:§! §Y$sm_xhk_worldark_mutagenic_spa$§! system, providing §G+200 $job_bath_attendant_hive_plural$§!."
   xhk_worldark_special_civic_doc_mutagenic_machine:99 "$TABBED_NEW_LINE$- §BUnlocks:§! §Y$sm_xhk_worldark_mutagenic_spa$§! system, providing §G+200 $job_bath_attendant_machine_plural$§!."
   xhk_worldark_special_civic_doc_agrarian:99 "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §R-200 Housing§!, §Rno§! housing bonus from §Y$tech_housing_2$§! (Tech).$TABBED_NEW_LINE$- §Y$district_xhk_worldark_generator$§!: §G+300 Housing§!.$TABBED_NEW_LINE$- §Y$district_xhk_worldark_farming$§!: §G+400 Housing§!"
+  
+  # shared tradition effects
+  xhk_worldark_special_trad_doc_imperious:99 "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §G+25 $job_politician_plural$§!."
   
   ####################
   # MEGAS

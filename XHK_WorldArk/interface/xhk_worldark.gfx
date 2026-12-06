@@ -117,6 +117,10 @@ spriteTypes = {
 		name = "GFX_zone_xhk_worldark_empty"
 		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_empty.dds"
 	}
+	spriteType = {
+		name = "GFX_zone_xhk_worldark_propaganda"
+		texturefile = "gfx/interface/icons/districts/district_specialization_icons/zone_xhk_worldark_propaganda.dds"
+	}
 	
     ####################################################################################################################
     # background

@@ -1,5 +1,17 @@
 triggered_name = {
 	trigger = {
+		xhk_worldark_is_pilgrim_zone = yes
+	}
+	text = zone_xhk_worldark_pilgrim
+}
+triggered_flavor_desc = {
+	trigger = {
+		xhk_worldark_is_pilgrim_zone = yes
+	}
+	text = zone_xhk_worldark_pilgrim_desc
+}
+triggered_name = {
+	trigger = {
 		exists = owner
 		owner = {
 			is_spiritualist = yes

@@ -218,6 +218,11 @@
  zone_xhk_worldark_spiritualist: "$zone_unity_spiritualist$"
  zone_xhk_worldark_spiritualist_desc: "$zone_unity_spiritualist_desc$"
 
+ zone_xhk_worldark_pilgrim: "Pilgrim Quarters"
+ zone_xhk_worldark_pilgrim_desc: "Let it be known that our halls are always open for those willing to spread our word."
+ zone_xhk_worldark_pilgrim_tt: "§ISpecial Effect:§!\n- Per §Y100§! [GetBureaucratPlural]: §G+$@xhk_worldark_pilgrim_reach_per_100|%2$§! $mod_colony_ideological_reach_mult$"
+ zone_xhk_worldark_pilgrim_dtt: "§IFrom Zone:§!$TABBED_NEW_LINE$ - $mod_colony_ideological_reach_mult$: §G+[xhk_worldark_GetPilgrimReachBonus]%§!"
+
  zone_xhk_worldark_servitor: "$zone_unity_bio_trophy$"
  zone_xhk_worldark_servitor_desc: "$zone_unity_bio_trophy_desc$"
 
@@ -253,13 +258,13 @@
  zone_xhk_worldark_research: "$zone_research$"
  zone_xhk_worldark_research_desc: "$zone_research_desc$"
 
- zone_xhk_worldark_physics: "$zone_research_physics$"
+ zone_xhk_worldark_physics: "$district_ark_generator_physics_name$"
  zone_xhk_worldark_physics_desc: "$zone_research_physics_desc$"
 
- zone_xhk_worldark_society: "$zone_research_society$"
+ zone_xhk_worldark_society: "$district_ark_basic_society_name$"
  zone_xhk_worldark_society_desc: "$zone_research_society_desc$"
 
- zone_xhk_worldark_engineering: "$zone_research_engineering$"
+ zone_xhk_worldark_engineering: "$district_ark_military_engineering_name$"
  zone_xhk_worldark_engineering_desc: "$zone_research_engineering_desc$"
 
  ##################################################################
@@ -469,6 +474,7 @@
 
  district_xhk_worldark_storage: "Storage Hold"
  district_xhk_worldark_storage_plural: "Storage Holds"
+ district_xhk_worldark_storage_dtt: "\nGains §G1 Building Slot§! per §Y4§! $district_xhk_worldark_storage_plural$, up to §G3§!."
  district_xhk_worldark_storage_desc: "A large storage complex that would take up the size of a city on a terrestrial planet."
  district_xhk_worldark_storage_effect: "§IFrom Zone:§!$TABBED_NEW_LINE$ - Resource Storage Capacity: §G+[xhk_worldark_GetStorageResourceMax]§!$TABBED_NEW_LINE$ - $mod_situation_nomad_economy_max_progress_add$: §G+[xhk_worldark_GetStorageNomadReserves]§![xhk_worldark_GetStorageMinorArtifactsLine]"
  district_xhk_worldark_storage_effect_artifacts: "$TABBED_NEW_LINE$ - $mod_country_resource_max_minor_artifacts_add$: §G+[xhk_worldark_GetStorageMinorArtifacts]§!"
@@ -582,9 +588,8 @@
 
  xhk_worldark_alloy_expansion_decision: "Expand $xhk_pc_worldark$ with Alloys"
  xhk_worldark_alloy_expansion_decision_desc: "Expand the $xhk_pc_worldark$ with the tried and true method of building stuff in space: with alloys."
- xhk_worldark_alloy_expansion_tt: "§G+$@xhk_worldark_alloy_build_size|0$§! £districtadd£Maximum Districts §R(No increase in growth jobs)§!\n\nCost §RIncreases§! per use:[xhk_worldark_alloyExpansion_GetScalingCost]\n\nUpkeep §RIncreases§! per use:[xhk_worldark_alloyExpansion_GetScalingUpkeep]"
- xhk_worldark_alloy_expansion_tt_cost_normal:  "$TABBED_NEW_LINE$+250 £alloys£§IAlloys§!"
- xhk_worldark_alloy_expansion_tt_cost_tensile: "$TABBED_NEW_LINE$+200 £alloys£§IAlloys§!$TABBED_NEW_LINE$+5 £giga_sr_amb_megaconstruction£§ISupertensile Materials§!"
+ xhk_worldark_alloy_expansion_tt: "§G+$@xhk_worldark_alloy_build_size|0$§! £districtadd£Maximum Districts §R(No increase in growth jobs)§!\n\nCost §RIncreases§! per use:$xhk_worldark_alloy_expansion_tt_cost$\n\nUpkeep §RIncreases§! per use:[xhk_worldark_alloyExpansion_GetScalingUpkeep]"
+ xhk_worldark_alloy_expansion_tt_cost:  "$TABBED_NEW_LINE$+200 £alloys£§IAlloys§!"
  xhk_worldark_alloy_expansion_tt_upkeep_normal:  "$TABBED_NEW_LINE$+1.5 £alloys£§IAlloys§!"
  xhk_worldark_alloy_expansion_tt_upkeep_tensile: "$TABBED_NEW_LINE$+0.25 £giga_sr_amb_megaconstruction£§ISupertensile Materials§!"
 

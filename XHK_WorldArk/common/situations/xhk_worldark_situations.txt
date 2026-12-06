@@ -38,6 +38,23 @@ xhk_worldark_situation_main = {
     }
 
     #############################################################################################
+    # persistent alert when expansion is off cd
+    triggered_blocked_desc = {
+        trigger = {
+            owner.capital_scope.carrier.starbase? = {
+                xhk_is_worldark_starbase = yes
+                fleet = {
+                    NOT = { has_fleet_flag = xhk_expand_harvest_cooldown }
+                }
+            }
+        }
+        text = xhk_worldark_alert_expansion_ready
+    }
+
+    # warning for when expansion is off cd
+    override_finisher_desc = xhk_worldark_situation_main_finisher_desc
+
+    #############################################################################################
     # empire modifiers
     triggered_modifier = {
         nomadic_constructor_limit_add = 1
