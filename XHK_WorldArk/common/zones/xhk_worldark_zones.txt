@@ -1166,7 +1166,7 @@ zone_xhk_worldark_museum_gestalt = {
             always = yes
         }
         modifier = {
-            planet_bureaucrats_energy_upkeep_add = 0.15
+            planet_bureaucrats_energy_upkeep_add = 0.25
         }
     }
 
@@ -1461,7 +1461,7 @@ zone_xhk_worldark_museum = {
             always = yes
         }
         modifier = {
-            planet_entertainers_consumer_goods_upkeep_add = 0.25
+            planet_entertainers_consumer_goods_upkeep_add = 0.5
         }
     }
 
