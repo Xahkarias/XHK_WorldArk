@@ -2633,6 +2633,9 @@ zone_xhk_worldark_storage = {
         building_resource_silo
         building_fe_silo_1
         building_fe_silo_2
+		building_doa_silo_1
+		building_doa_silo_2
+		building_doa_silo_3
     }
 
     zone_sets = {
