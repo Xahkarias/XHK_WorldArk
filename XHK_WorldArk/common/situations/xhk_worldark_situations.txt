@@ -38,8 +38,7 @@ xhk_worldark_situation_main = {
     }
 
     #############################################################################################
-    # persistent top-left alert (uses vanilla alert_situation_blocked)
-    # shows while the world ark's expansion action is off cooldown
+    # persistent alert when expansion is off cd
     triggered_blocked_desc = {
         trigger = {
             owner.capital_scope.carrier.starbase? = {
@@ -51,6 +50,9 @@ xhk_worldark_situation_main = {
         }
         text = xhk_worldark_alert_expansion_ready
     }
+
+    # warning for when expansion is off cd
+    override_finisher_desc = xhk_worldark_situation_main_finisher_desc
 
     #############################################################################################
     # empire modifiers
