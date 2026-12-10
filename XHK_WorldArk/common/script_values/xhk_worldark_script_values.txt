@@ -378,57 +378,23 @@ xhk_worldark_compensation_militia_hull = {
 
 # nerfing half of the zone bonuses
 # bonuses are hardcoded in vanilla jobs, so the compensation deposit cancels half of them
+# planet scope, workforce / 100 (including bonus workforce), same as d_giga_job_upkeep
 xhk_worldark_compensation_technicians = {
 	base = 0
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = technician }
-		mode = add
-	}
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = technician_drone }
-		mode = add
-	}
-	divide = 100
+	add = value:count_owned_job_workforce|JOB|technician|
+	add = value:count_owned_job_workforce|JOB|technician_drone|
 }
 xhk_worldark_compensation_metallurgists = {
 	base = 0
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = foundry }
-		mode = add
-	}
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = fabricator }
-		mode = add
-	}
-	divide = 100
+	add = value:count_owned_job_workforce|JOB|foundry|
+	add = value:count_owned_job_workforce|JOB|fabricator|
 }
 xhk_worldark_compensation_soldiers = {
 	base = 0
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = soldier }
-		mode = add
-	}
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = warrior_drone }
-		mode = add
-	}
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = knight }
-		mode = add
-	}
-	complex_trigger_modifier = {
-		trigger = num_assigned_jobs
-		parameters = { job = battle_thrall }
-		mode = add
-	}
-	divide = 100
+	add = value:count_owned_job_workforce|JOB|soldier|
+	add = value:count_owned_job_workforce|JOB|warrior_drone|
+	add = value:count_owned_job_workforce|JOB|knight|
+	add = value:count_owned_job_workforce|JOB|battle_thrall|
 }
 
 
