@@ -528,7 +528,7 @@ d_xhk_worldark_artifact_pile = {
 d_xhk_worldark_compensation = {
 	is_for_colonizable = yes
 	icon = d_frameworld_core
-	category = deposit_cat_rare
+	category = deposit_cat_energy
 
 	drop_weight = { weight = 0 }
 	potential = { always = no }
@@ -547,6 +547,85 @@ d_xhk_worldark_compensation = {
 		}
 		ship_hull_mult = -1
 		multiplier = value:xhk_worldark_compensation_militia_hull
+	}
+
+	########################################################################################################
+	# ARK ZONE JOB BONUSES - HALVED
+	# vanilla hardcodes these in the jobs, so cancel half on the ark
+	########################################################################################################
+
+	# Engine Booster (technicians): +5% speed per job -> -2.5%
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				has_zone = { zone = zone_xhk_worldark_reactspeed }
+				has_zone = { zone = zone_xhk_worldark_reactspeed_penrose }
+			}
+		}
+		ship_speed_mult = -0.025
+		multiplier = value:xhk_worldark_compensation_technicians
+	}
+	# Shield Tuner (technicians): +2% shield / +2% regen per job -> -1% each
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				has_zone = { zone = zone_xhk_worldark_reactshield }
+				has_zone = { zone = zone_xhk_worldark_reactshield_penrose }
+			}
+		}
+		ship_shield_mult = -0.01
+		ship_shield_regen_mult = -0.01
+		multiplier = value:xhk_worldark_compensation_technicians
+	}
+	# Voidforge (metallurgists): armor / hardening per job
+	triggered_planet_modifier = {
+		potential = {
+			has_zone = { zone = zone_xhk_worldark_voidforge }
+		}
+		ship_armor_mult = @[arkship_zone_armor_from_metallurgists * -0.5]
+		ship_armor_hardening_add = @[arkship_zone_hardening_from_metallurgists * -0.5]
+		multiplier = value:xhk_worldark_compensation_metallurgists
+	}
+	# Ordnance weapon zones (soldiers): weapon damage per job
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				has_zone = { zone = zone_xhk_worldark_ordinance_missile_silos }
+				has_zone = { zone = zone_xhk_worldark_ordinance_full_batteries }
+			}
+		}
+		weapon_type_explosive_weapon_damage_mult = @[arkship_zone_weapon_damage_from_soldiers * -0.5]
+		multiplier = value:xhk_worldark_compensation_soldiers
+	}
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				has_zone = { zone = zone_xhk_worldark_ordinance_ammunition_lines }
+				has_zone = { zone = zone_xhk_worldark_ordinance_full_batteries }
+			}
+		}
+		weapon_type_kinetic_weapon_damage_mult = @[arkship_zone_weapon_damage_from_soldiers * -0.5]
+		multiplier = value:xhk_worldark_compensation_soldiers
+	}
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				has_zone = { zone = zone_xhk_worldark_ordinance_laser_capacitors }
+				has_zone = { zone = zone_xhk_worldark_ordinance_full_batteries }
+			}
+		}
+		weapon_type_energy_weapon_damage_mult = @[arkship_zone_weapon_damage_from_soldiers * -0.5]
+		multiplier = value:xhk_worldark_compensation_soldiers
+	}
+	triggered_planet_modifier = {
+		potential = {
+			OR = {
+				has_zone = { zone = zone_xhk_worldark_ordinance_flight_decks }
+				has_zone = { zone = zone_xhk_worldark_ordinance_full_batteries }
+			}
+		}
+		weapon_type_strike_craft_weapon_damage_mult = @[arkship_zone_weapon_damage_from_soldiers * -0.5]
+		multiplier = value:xhk_worldark_compensation_soldiers
 	}
 }
 

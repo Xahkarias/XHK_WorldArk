@@ -45,6 +45,9 @@
  zone_xhk_worldark_voidforge: "$zone_ark_military_eco$"
  zone_xhk_worldark_voidforge_desc: "$zone_ark_military_eco_desc$"
 
+ # shared by voidforge, engine booster, shield tuner and the ordnance weapon zones
+ zone_xhk_worldark_compensation_halved_tt: "§MNOTE:§!\n§RTO AVOID THE OVERWRITING THE VANILLA JOBS, THE §Y$d_xhk_worldark_compensation$§! PLANETARY FEATURE APPLIES A COUNTER EFFECT TO MAKE THE JOB PRODUCTION MATCH THE §BZONE TOOLTIP§!. §BJOB TOOLTIPS§! SHOW THE UNCOMPENSATED VALUE.§!"
+
  ##################################################################
  # Factory
  ##################################################################

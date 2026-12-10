@@ -464,10 +464,11 @@
  ####################
  # ONE-ARK COMPENSATION
  xhk_worldark_docs_nerfs: "J) One-Ark Compensation"
- xhk_worldark_docs_nerfs_desc: "$xhk_worldark_docs_nerfs_init$$xhk_worldark_docs_nerfs_militia$"
- xhk_worldark_docs_nerfs_init: "Some effects scale with job counts, and become far stronger when every pop is on a single $xhk_pc_worldark$. This is separate from HDS, but similar. The following are reduced to compensate:\n"
+ xhk_worldark_docs_nerfs_desc: "$xhk_worldark_docs_nerfs_init$$xhk_worldark_docs_nerfs_zones$$xhk_worldark_docs_nerfs_militia$"
+ xhk_worldark_docs_nerfs_init: "Some effects scale with job counts, and become far stronger when every pop is on a single $xhk_pc_worldark$ or because the $xhk_pc_worldark$ has so many stats that can be multiplied. This is separate from HDS, but similar. The following are reduced to compensate:\n"
 
- xhk_worldark_docs_nerfs_militia: "\n§H$tenet_militia_conscription$§! / §H$tenet_militia_conscription_hive$§! / §H$tenet_militia_conscription_machine$§! (Tenet)$TABBED_NEW_LINE$- Effective §Y$mod_tenet_militia_conscription_arkship_hull_modifier$§! from civilians: §R-95%§!"
+ xhk_worldark_docs_nerfs_zones: "\n§C(Zones):§! §H$zone_xhk_worldark_voidforge$§! / §H$zone_xhk_worldark_reactspeed$§! / §H$zone_xhk_worldark_reactshield$§! / Ordnance Weapon Zones$TABBED_NEW_LINE$- $xhk_pc_worldark$ Ship bonuses granted per job by these zones: §R-50%§!"
+ xhk_worldark_docs_nerfs_militia: "\n\n§C(Tenets):§!§H$tenet_militia_conscription$§! / §H$tenet_militia_conscription_hive$§! / §H$tenet_militia_conscription_machine$§!$TABBED_NEW_LINE$- Effective §Y$mod_tenet_militia_conscription_arkship_hull_modifier$§! from civilians: §R-95%§!"
 
 
 
