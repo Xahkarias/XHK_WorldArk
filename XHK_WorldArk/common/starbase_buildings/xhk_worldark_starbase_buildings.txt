@@ -399,7 +399,7 @@ xhk_worldark_mutagenic_spa = {
 				is_gestalt = no
 			}
 		}
-		job_bath_attendant_add = 200
+		job_bath_attendant_add = 100
 	}
 	triggered_planet_modifier = {
 		potential = {
@@ -408,7 +408,7 @@ xhk_worldark_mutagenic_spa = {
 				is_gestalt = yes
 			}
 		}
-		job_bath_attendant_machine_add = 200
+		job_bath_attendant_machine_add = 100
 	}
 
 
