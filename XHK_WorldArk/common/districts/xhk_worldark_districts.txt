@@ -980,7 +980,7 @@ district_xhk_worldark_amenities_dystopian = {
 
     inline_script = {
         script = jobs/politician_add
-        AMOUNT = 100
+        AMOUNT = 150
     }
 
     triggered_name = {
