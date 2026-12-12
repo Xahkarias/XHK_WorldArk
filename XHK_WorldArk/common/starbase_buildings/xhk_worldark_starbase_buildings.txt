@@ -213,8 +213,11 @@ xhk_worldark_penal_system = {
 	}
 	triggered_country_modifier = {
 		potential = {
-			owner? = {
-				is_twisted_experimenters_empire = no
+			# default tt
+			NOT = {
+				owner? = {
+					is_twisted_experimenters_empire = yes
+				}
 			}
 		}
 		planet_crime_mult = -0.15
@@ -272,8 +275,11 @@ xhk_worldark_penal_system_gestalt = {
 
 	triggered_country_modifier = {
 		potential = {
-			owner? = {
-				is_twisted_experimenters_empire = no
+			# default tt
+			NOT = {
+				owner? = {
+					is_twisted_experimenters_empire = yes
+				}
 			}
 		}
 		planet_crime_no_happiness_mult = -0.15
