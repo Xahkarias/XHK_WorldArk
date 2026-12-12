@@ -135,7 +135,7 @@ district_xhk_worldark_city = {
 			owner = { has_valid_civic = civic_aristocratic_elite }
 		}
 		modifier = {
-			job_politician_add = 25
+			job_politician_add = 20
 		}
 	}
 

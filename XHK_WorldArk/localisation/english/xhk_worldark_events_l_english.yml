@@ -350,7 +350,6 @@
  xhk_worldark_docs_special_civic_desc: "$xhk_worldark_docs_special_civic_desc_1$[Owner.xhk_worldark_getCivicDocumentation]"
  xhk_worldark_docs_special_civic_desc_1: "The $xhk_pc_worldark$ has special integration with specific civics and traditions to better fit their fantasy and compensate for the one-planet playstyle."
  xhk_worldark_docs_special_label_civics: "\n£council£§lCivics:§!"
- xhk_worldark_docs_special_label_traditions: "\n\n£traditions£§lTraditions:§!"
 
  xhk_worldark_docs_special_civic_desc_norm: "\n\n§l------ INDIVIDUALIST EMPIRE ------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_norm_dystopia$$xhk_worldark_docs_special_civic_desc_norm_vampire$$xhk_worldark_docs_special_civic_desc_norm_tankbound$$xhk_worldark_docs_special_civic_desc_norm_death$$xhk_worldark_docs_special_civic_desc_norm_experiment$$xhk_worldark_docs_special_civic_desc_norm_noble$$xhk_worldark_docs_special_civic_desc_norm_agrarian$$xhk_worldark_docs_special_civic_desc_norm_deep_sleep$$xhk_worldark_docs_special_civic_desc_norm_mutagenic$"
  xhk_worldark_docs_special_civic_desc_norm_dystopia: "\n§H$civic_dystopian_society$§!$xhk_worldark_special_civic_doc_dystopia$"
@@ -384,7 +383,7 @@
 
  # shared civic effects
  xhk_worldark_special_civic_doc_dystopia: "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_amenities_plural$§!: Replaces §Y$job_entertainer_plural$§! with §G+50 $job_politician_plural$§!, §Rcapped by population§!."
- xhk_worldark_special_civic_doc_noble: "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §G+25 $job_noble_plural$§!."
+ xhk_worldark_special_civic_doc_noble: "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §G+20 $job_noble_plural$§!."
  xhk_worldark_special_civic_doc_tankbound: "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §G+100 $job_production_overseer_plural$§!."
  xhk_worldark_special_civic_doc_death: "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_unity_spiritualist$§!: §G+50 $job_mortal_initiate_plural$§!.$TABBED_NEW_LINE$- §BRequires:§! §Y$building_sacrificial_temple_1$§! (Building)"
  xhk_worldark_special_civic_doc_experiment_norm: "$TABBED_NEW_LINE$- §Y$sm_xhk_worldark_penal_system$§!: Reduces §Y$job_test_subject_plural$§! deaths instead of crime.$TABBED_NEW_LINE$- §Y$district_xhk_worldark_research$§!: §G+25 $job_experiment_engineer_plural$§! and §G+25 $job_test_subject_plural$§!.$TABBED_NEW_LINE$- §BRequires:§! §Y$building_experimentation_chambers_1$§! (Building)"
