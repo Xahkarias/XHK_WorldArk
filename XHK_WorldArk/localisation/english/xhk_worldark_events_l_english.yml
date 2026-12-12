@@ -352,7 +352,7 @@
  xhk_worldark_docs_special_label_civics: "\n£council£§lCivics:§!"
  xhk_worldark_docs_special_label_traditions: "\n\n£traditions£§lTraditions:§!"
 
- xhk_worldark_docs_special_civic_desc_norm: "\n\n§l------ INDIVIDUALIST EMPIRE ------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_norm_dystopia$$xhk_worldark_docs_special_civic_desc_norm_vampire$$xhk_worldark_docs_special_civic_desc_norm_tankbound$$xhk_worldark_docs_special_civic_desc_norm_death$$xhk_worldark_docs_special_civic_desc_norm_experiment$$xhk_worldark_docs_special_civic_desc_norm_noble$$xhk_worldark_docs_special_civic_desc_norm_agrarian$$xhk_worldark_docs_special_civic_desc_norm_deep_sleep$$xhk_worldark_docs_special_civic_desc_norm_mutagenic$$xhk_worldark_docs_special_label_traditions$$xhk_worldark_docs_special_trad_desc_norm_imperious$"
+ xhk_worldark_docs_special_civic_desc_norm: "\n\n§l------ INDIVIDUALIST EMPIRE ------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_norm_dystopia$$xhk_worldark_docs_special_civic_desc_norm_vampire$$xhk_worldark_docs_special_civic_desc_norm_tankbound$$xhk_worldark_docs_special_civic_desc_norm_death$$xhk_worldark_docs_special_civic_desc_norm_experiment$$xhk_worldark_docs_special_civic_desc_norm_noble$$xhk_worldark_docs_special_civic_desc_norm_agrarian$$xhk_worldark_docs_special_civic_desc_norm_deep_sleep$$xhk_worldark_docs_special_civic_desc_norm_mutagenic$"
  xhk_worldark_docs_special_civic_desc_norm_dystopia: "\n§H$civic_dystopian_society$§!$xhk_worldark_special_civic_doc_dystopia$"
  xhk_worldark_docs_special_civic_desc_norm_vampire: "\n§H$civic_entropy_drinkers$§!$xhk_worldark_special_civic_doc_vampire_norm$"
  xhk_worldark_docs_special_civic_desc_norm_tankbound: "\n§H$civic_tankbound$§!$xhk_worldark_special_civic_doc_tankbound$"
@@ -362,16 +362,14 @@
  xhk_worldark_docs_special_civic_desc_norm_agrarian: "\n§H$civic_agrarian_idyll$§!$xhk_worldark_special_civic_doc_agrarian$"
  xhk_worldark_docs_special_civic_desc_norm_deep_sleep: "\n§H$civic_deep_sleep$§!$xhk_worldark_special_civic_doc_deep_sleep$"
  xhk_worldark_docs_special_civic_desc_norm_mutagenic: "\n§H$civic_toxic_baths$§!$xhk_worldark_special_civic_doc_mutagenic_norm$"
- xhk_worldark_docs_special_trad_desc_norm_imperious: "\n§H$tr_domination_imperious_architecture$§!$xhk_worldark_special_trad_doc_imperious$"
 
- xhk_worldark_docs_special_civic_desc_corp: "\n\n§l------ MEGACORP EMPIRE -----------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_corp_vampire$$xhk_worldark_docs_special_civic_desc_corp_tankbound$$xhk_worldark_docs_special_civic_desc_corp_death$$xhk_worldark_docs_special_civic_desc_corp_experiment$$xhk_worldark_docs_special_civic_desc_corp_deep_sleep$$xhk_worldark_docs_special_civic_desc_corp_mutagenic$$xhk_worldark_docs_special_label_traditions$$xhk_worldark_docs_special_trad_desc_corp_imperious$"
+ xhk_worldark_docs_special_civic_desc_corp: "\n\n§l------ MEGACORP EMPIRE -----------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_corp_vampire$$xhk_worldark_docs_special_civic_desc_corp_tankbound$$xhk_worldark_docs_special_civic_desc_corp_death$$xhk_worldark_docs_special_civic_desc_corp_experiment$$xhk_worldark_docs_special_civic_desc_corp_deep_sleep$$xhk_worldark_docs_special_civic_desc_corp_mutagenic$"
  xhk_worldark_docs_special_civic_desc_corp_vampire: "\n§H$civic_entropy_drinkers_corporate$§!$xhk_worldark_special_civic_doc_vampire_norm$"
  xhk_worldark_docs_special_civic_desc_corp_tankbound: "\n§H$civic_tankbound_corporate$§!$xhk_worldark_special_civic_doc_tankbound$"
  xhk_worldark_docs_special_civic_desc_corp_death: "\n§H$civic_death_cult_corporate$§!$xhk_worldark_special_civic_doc_death$"
  xhk_worldark_docs_special_civic_desc_corp_experiment: "\n§H$civic_twisted_experimenters_corporate$§!$xhk_worldark_special_civic_doc_experiment_norm$"
  xhk_worldark_docs_special_civic_desc_corp_deep_sleep: "\n§H$civic_corporate_deep_sleep$§!$xhk_worldark_special_civic_doc_deep_sleep$"
  xhk_worldark_docs_special_civic_desc_corp_mutagenic: "\n§H$civic_corporate_toxic_baths$§!$xhk_worldark_special_civic_doc_mutagenic_norm$"
- xhk_worldark_docs_special_trad_desc_corp_imperious: "\n§H$tr_domination_imperious_architecture$§!$xhk_worldark_special_trad_doc_imperious$"
 
  xhk_worldark_docs_special_civic_desc_hive: "\n\n§l------ GESTALT HIVE EMPIRE -------------------------§!$xhk_worldark_docs_special_label_civics$$xhk_worldark_docs_special_civic_desc_hive_vampire$$xhk_worldark_docs_special_civic_desc_hive_experiment$$xhk_worldark_docs_special_civic_desc_hive_deep_sleep$$xhk_worldark_docs_special_civic_desc_hive_mutagenic$"
  xhk_worldark_docs_special_civic_desc_hive_vampire: "\n§H$civic_entropy_drinkers_hive_mind$§!$xhk_worldark_special_civic_doc_vampire_gest$"
@@ -399,8 +397,6 @@
  xhk_worldark_special_civic_doc_mutagenic_machine: "$TABBED_NEW_LINE$- §BUnlocks:§! §Y$sm_xhk_worldark_mutagenic_spa$§! system, providing §G+200 $job_bath_attendant_machine_plural$§!."
  xhk_worldark_special_civic_doc_agrarian: "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §R-200 Housing§!, §Rno§! housing bonus from §Y$tech_housing_2$§! (Tech).$TABBED_NEW_LINE$- §Y$district_xhk_worldark_generator$§!: §G+300 Housing§!.$TABBED_NEW_LINE$- §Y$district_xhk_worldark_farming$§!: §G+400 Housing§!"
 
- # shared tradition effects
- xhk_worldark_special_trad_doc_imperious: "$TABBED_NEW_LINE$- §Y$district_xhk_worldark_city$§!: §G+25 $job_politician_plural$§!."
 
  ####################
  # MEGAS
