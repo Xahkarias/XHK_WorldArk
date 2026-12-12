@@ -1705,7 +1705,7 @@ district_xhk_worldark_mbrain = {
 			owner = { is_gestalt = no }
 		}
 		modifier = {
-			job_clerk_add = 25
+			job_technician_add = 25
 		}
 	}
 	triggered_planet_modifier = {
@@ -1714,7 +1714,7 @@ district_xhk_worldark_mbrain = {
 			owner = { is_gestalt = yes }
 		}
 		modifier = {
-			job_evaluator_add = 25
+			job_technician_drone_add = 25
 		}
 	}
 
@@ -1874,7 +1874,7 @@ district_xhk_worldark_utilbay = {
 		potential = {
 			owner? = { is_gestalt = no}
 		}
-		job_clerk_add = 50
+		job_technician_add = 50
 	}
 	triggered_planet_modifier = {
 		potential = {
