@@ -548,8 +548,8 @@
  d_xhk_worldark_base_desc: "Where the great $xhk_pc_worldark$ is helmed."
  d_xhk_worldark_specialization: "$xhk_pc_worldark$ Specialization"
  d_xhk_worldark_specialization_desc: "The dedicated systems that define the specialized Arkship bonuses."
- d_xhk_worldark_compensation: "$xhk_pc_worldark$ Compensation"
- d_xhk_worldark_compensation_desc: "With every soul aboard a single vessel, some measures that would empower a scattered empire are far less effective here.\n\n§YCHECK THE DOCUMENTATION SECTION J§!\n\nYeah I copied the HDS description lol"
+ d_xhk_worldark_compensation: "$xhk_pc_worldark$ Compensation Nerfs"
+ d_xhk_worldark_compensation_desc: "§YCHECK THE DOCUMENTATION SECTION J§!"
 
  d_xhk_worldark_harvest_size: "Planetary Harvest Expansion"
  d_xhk_worldark_harvest_size_desc: "The $xhk_pc_worldark$ has expanded by consuming those boring celestial bodies which boorishly move around their parent for eons."
