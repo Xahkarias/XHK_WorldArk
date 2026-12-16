@@ -367,14 +367,6 @@ xhk_worldark_utilbay_building_slots = {
 }
 
 ##### COMPENSATION
-# Militia Conscription
-xhk_worldark_compensation_militia_hull = {
-	base = 0
-	add = owner.value:count_owned_job_workforce|JOB|civilian|
-	add = owner.value:count_owned_job_workforce|JOB|maintenance_drone|
-	mult = owner.modifier:tenet_militia_conscription_arkship_hull_modifier
-	mult = 0.95
-}
 
 # nerfing half of the zone bonuses
 # bonuses are hardcoded in vanilla jobs, so the compensation deposit cancels half of them

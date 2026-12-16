@@ -537,16 +537,9 @@ d_xhk_worldark_compensation = {
 	# HDS but NOT, specifically for the wark
 	########################################################################################################
 
-	# Militia Conscription: cancel 90% of the arkship hull it grants per civilian / maintenance drone job
-	triggered_planet_modifier = {
-		potential = {
-			exists = owner
-			owner = {
-				has_active_tenet = tenet_militia_conscription
-			}
-		}
-		ship_hull_mult = -1
-		multiplier = value:xhk_worldark_compensation_militia_hull
+	# Militia Conscription: weakened by 95%
+	country_modifier = {
+		tenet_militia_conscription_arkship_hull_modifier = @[tenet_militia_conscription_arkship_hull * -0.95]
 	}
 
 	########################################################################################################
