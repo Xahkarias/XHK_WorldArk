@@ -172,10 +172,8 @@ district_xhk_worldark_mindlink = {
 	}
 
 	potential = {
-		OR = {
-			NOT = { exists = owner } #this condition is needed for galaxy generation
-			uses_district_set = xhk_pc_worldark
-		}
+        exists = owner
+        uses_district_set = xhk_pc_worldark
 		is_capital = yes
 		owner = {
 			has_menace_perk = menp_behemoth_mind_meld

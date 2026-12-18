@@ -304,3 +304,12 @@ giga_cultivator_hull_buff_trigger = {
         }
 	}
 }
+
+giga_no_vanilla_mindlink_district = {
+    OR = {
+        is_planet_class = pc_birch
+        is_planet_class = pc_giga_frameworld
+        is_planet_class = xhk_pc_worldark
+        giga_no_vanilla_mindlink_district_compat = yes
+    }
+}
