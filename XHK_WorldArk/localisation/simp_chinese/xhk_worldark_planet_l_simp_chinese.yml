@@ -45,6 +45,9 @@
   zone_xhk_worldark_voidforge:99 "$zone_ark_military_eco$"
   zone_xhk_worldark_voidforge_desc:99 "$zone_ark_military_eco_desc$"
   
+  # shared by voidforge, engine booster, shield tuner and the ordnance weapon zones
+  zone_xhk_worldark_compensation_halved_tt:99 "§MNOTE:§!\n§RTO AVOID THE OVERWRITING THE VANILLA JOBS, THE §Y$d_xhk_worldark_compensation$§! PLANETARY FEATURE APPLIES A COUNTER EFFECT TO MAKE THE JOB PRODUCTION MATCH THE §BZONE TOOLTIP§!. §BJOB TOOLTIPS§! SHOW THE UNCOMPENSATED VALUE.§!"
+  
   ##################################################################
   # Factory
   ##################################################################
@@ -545,8 +548,8 @@
   d_xhk_worldark_base_desc:99 "Where the great $xhk_pc_worldark$ is helmed."
   d_xhk_worldark_specialization:99 "$xhk_pc_worldark$ Specialization"
   d_xhk_worldark_specialization_desc:99 "The dedicated systems that define the specialized Arkship bonuses."
-  d_xhk_worldark_compensation:99 "$xhk_pc_worldark$ Compensation"
-  d_xhk_worldark_compensation_desc:99 "With every soul aboard a single vessel, some measures that would empower a scattered empire are far less effective here.\n\n§YCHECK THE DOCUMENTATION SECTION J§!\n\nYeah I copied the HDS description lol"
+  d_xhk_worldark_compensation:99 "$xhk_pc_worldark$ Compensation Nerfs"
+  d_xhk_worldark_compensation_desc:99 "§YCHECK THE DOCUMENTATION SECTION J§!"
   
   d_xhk_worldark_harvest_size:99 "Planetary Harvest Expansion"
   d_xhk_worldark_harvest_size_desc:99 "The $xhk_pc_worldark$ has expanded by consuming those boring celestial bodies which boorishly move around their parent for eons."
