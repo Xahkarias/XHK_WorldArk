@@ -111,8 +111,9 @@ zone_xhk_worldark_voidforge = {
 
     planet_modifier = {
         planet_metallurgists_alloys_produces_add = 0.75
-        ship_armor_from_metallurgists = 0.02
-        ship_hardening_from_metallurgists = 0.01
+        # display only
+        ship_armor_from_metallurgists = @[arkship_zone_armor_from_metallurgists * 0.5]
+        ship_hardening_from_metallurgists = @[arkship_zone_hardening_from_metallurgists * 0.5]
     }
 
 	# Non-catalytic empires pay the extra foundry upkeep in minerals
@@ -132,6 +133,11 @@ zone_xhk_worldark_voidforge = {
 		modifier = {
 			planet_metallurgists_food_upkeep_add = 2.25
 		}
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
 	}
 
     # doubled
@@ -504,7 +510,7 @@ zone_xhk_worldark_reactspeed = {
     }
     planet_modifier = {
 		planet_technician_energy_produces_add = -2
-        ship_speed_from_technicians = 0.05 #does nothing by itself, check the technician job script
+        ship_speed_from_technicians = 0.025 #display only, vanilla 0.05
     }
     inline_script = {
         script = jobs/zone_technicians_add
@@ -530,6 +536,11 @@ zone_xhk_worldark_reactspeed = {
     zone_sets = {
         xhk_worldark_generator
     }
+
+    triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
+	}
 
     swap_type =  district_xhk_worldark_generator_speed
     swap_type_weight = 5
@@ -559,7 +570,7 @@ zone_xhk_worldark_reactspeed_penrose = {
 	}
 	planet_modifier = {
 		planet_technician_energy_produces_add = -2
-		ship_speed_from_technicians = 0.05 #does nothing by itself, check the technician job script
+		ship_speed_from_technicians = 0.025 #display only, vanilla 0.05
 	}
 	inline_script = {
 		script = jobs/zone_technicians_add
@@ -584,6 +595,11 @@ zone_xhk_worldark_reactspeed_penrose = {
 
     zone_sets = {
 		xhk_worldark_generator
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
 	}
 
 	swap_type =  district_xhk_worldark_penrose_speed
@@ -617,8 +633,8 @@ zone_xhk_worldark_reactshield = {
     planet_modifier = {
         planet_technician_exotic_gases_upkeep_add = 0.02
         planet_technician_energy_produces_add = -1
-        ship_shield_from_technicians = 0.02 #does nothing by itself, check the technician job script
-        ship_shield_regen_from_technicians = 0.02
+        ship_shield_from_technicians = 0.01 #display only, vanilla 0.02
+        ship_shield_regen_from_technicians = 0.01
     }
     inline_script = {
         script = jobs/zone_technicians_add
@@ -644,6 +660,11 @@ zone_xhk_worldark_reactshield = {
     zone_sets = {
         xhk_worldark_generator
     }
+
+    triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
+	}
 
     swap_type =  district_xhk_worldark_generator_shield
     swap_type_weight = 5
@@ -674,8 +695,8 @@ zone_xhk_worldark_reactshield_penrose = {
 	planet_modifier = {
 		planet_technician_exotic_gases_upkeep_add = 0.02
 		planet_technician_energy_produces_add = -1
-		ship_shield_from_technicians = 0.02 #does nothing by itself, check the technician job script
-		ship_shield_regen_from_technicians = 0.02
+		ship_shield_from_technicians = 0.01 #display only, vanilla 0.02 from the technician job halved by d_xhk_worldark_compensation
+		ship_shield_regen_from_technicians = 0.01
 	}
 	inline_script = {
 		script = jobs/zone_technicians_add
@@ -700,6 +721,11 @@ zone_xhk_worldark_reactshield_penrose = {
 
     zone_sets = {
 		xhk_worldark_generator
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
 	}
 
 	swap_type =  district_xhk_worldark_penrose_shield
@@ -2371,12 +2397,17 @@ zone_xhk_worldark_ordinance_missile_silos = {
     planet_modifier = {
         planet_soldiers_alloys_upkeep_add = 0.25
 		planet_soldiers_volatile_motes_upkeep_add = 0.15
-		weapon_explosive_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
+		weapon_explosive_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
 	}
 
     zone_sets = {
         xhk_worldark_ordinance
     }
+
+    triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
+	}
 
     swap_type =  district_xhk_worldark_ordinance_missile
     swap_type_weight = 5
@@ -2407,12 +2438,17 @@ zone_xhk_worldark_ordinance_ammunition_lines = {
     planet_modifier = {
         planet_soldiers_alloys_upkeep_add = 0.25
 		planet_soldiers_volatile_motes_upkeep_add = 0.15
-        weapon_kinetic_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
+        weapon_kinetic_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
     }
 
     zone_sets = {
         xhk_worldark_ordinance
     }
+
+    triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
+	}
 
     swap_type =  district_xhk_worldark_ordinance_kinetic
     swap_type_weight = 5
@@ -2443,12 +2479,17 @@ zone_xhk_worldark_ordinance_laser_capacitors = {
     planet_modifier = {
         planet_soldiers_alloys_upkeep_add = 0.25
 		planet_soldiers_rare_crystals_upkeep_add = 0.15
-        weapon_energy_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
+        weapon_energy_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
     }
 
     zone_sets = {
         xhk_worldark_ordinance
     }
+
+    triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
+	}
 
     swap_type =  district_xhk_worldark_ordinance_energy
     swap_type_weight = 5
@@ -2479,12 +2520,17 @@ zone_xhk_worldark_ordinance_flight_decks = {
     planet_modifier = {
         planet_soldiers_alloys_upkeep_add = 0.25
 		planet_soldiers_exotic_gases_upkeep_add = 0.15
-        weapon_strike_craft_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
+        weapon_strike_craft_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
     }
 
     zone_sets = {
         xhk_worldark_ordinance
     }
+
+    triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
+	}
 
     swap_type =  district_xhk_worldark_ordinance_fighter
     swap_type_weight = 5
@@ -2533,14 +2579,19 @@ zone_xhk_worldark_ordinance_full_batteries = {
 		planet_soldiers_rare_crystals_upkeep_add = 0.15
 		planet_soldiers_exotic_gases_upkeep_add = 0.15
 		planet_soldiers_volatile_motes_upkeep_add = 0.15
-		weapon_kinetic_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
-		weapon_explosive_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
-		weapon_energy_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
-		weapon_strike_craft_from_soldiers = @arkship_zone_weapon_damage_from_soldiers
+		weapon_kinetic_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
+		weapon_explosive_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
+		weapon_energy_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
+		weapon_strike_craft_from_soldiers = @[arkship_zone_weapon_damage_from_soldiers * 0.5]
 	}
 
 	zone_sets = {
 		xhk_worldark_ordinance
+	}
+
+	triggered_desc = {
+		trigger = { always = yes }
+		text = zone_xhk_worldark_compensation_halved_tt
 	}
 
 	swap_type =  district_xhk_worldark_full_batteries

@@ -1,6 +1,9 @@
 # shared body
 
     included_building_sets = {
+        mining
+        fallen_empire_mining
+        mining_automation
         harvest
         research
     }

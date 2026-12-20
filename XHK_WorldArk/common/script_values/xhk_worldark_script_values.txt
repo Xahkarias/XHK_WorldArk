@@ -367,13 +367,26 @@ xhk_worldark_utilbay_building_slots = {
 }
 
 ##### COMPENSATION
-# Militia Conscription
-xhk_worldark_compensation_militia_hull = {
+
+# nerfing half of the zone bonuses
+# bonuses are hardcoded in vanilla jobs, so the compensation deposit cancels half of them
+# planet scope, workforce / 100 (including bonus workforce), same as d_giga_job_upkeep
+xhk_worldark_compensation_technicians = {
 	base = 0
-	add = owner.value:count_owned_job_workforce|JOB|civilian|
-	add = owner.value:count_owned_job_workforce|JOB|maintenance_drone|
-	mult = owner.modifier:tenet_militia_conscription_arkship_hull_modifier
-	mult = 0.95
+	add = value:count_owned_job_workforce|JOB|technician|
+	add = value:count_owned_job_workforce|JOB|technician_drone|
+}
+xhk_worldark_compensation_metallurgists = {
+	base = 0
+	add = value:count_owned_job_workforce|JOB|foundry|
+	add = value:count_owned_job_workforce|JOB|fabricator|
+}
+xhk_worldark_compensation_soldiers = {
+	base = 0
+	add = value:count_owned_job_workforce|JOB|soldier|
+	add = value:count_owned_job_workforce|JOB|warrior_drone|
+	add = value:count_owned_job_workforce|JOB|knight|
+	add = value:count_owned_job_workforce|JOB|battle_thrall|
 }
 
 
